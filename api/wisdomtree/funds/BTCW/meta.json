@@ -35,18 +35,18 @@
     "asOfDate": "Nov 30 2026"
   },
   "marketPrice": {
-    "display": "$63.23",
-    "value": 63.23,
-    "asOfDate": "Nov 27 2026"
+    "display": "$61.48",
+    "value": 61.48,
+    "asOfDate": "Nov 30 2026"
   },
   "premiumDiscount": {
-    "display": "0.27%",
-    "value": 0.265
+    "display": "0.30%",
+    "value": 0.304
   },
   "aum": {
-    "display": "$120.13 M",
-    "value": 120134248,
-    "asOfDate": "Nov 27 2026",
+    "display": "$116.76 M",
+    "value": 116763792,
+    "asOfDate": "Nov 30 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -143,8 +143,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 724,
-    "asOf": "Nov 30 2026",
+    "totalRows": 725,
+    "asOf": "Dec 01 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

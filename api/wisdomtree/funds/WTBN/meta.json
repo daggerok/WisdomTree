@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/wtbn",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/wtbn",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Oct 31 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,9 +44,9 @@
     "value": 0.053
   },
   "aum": {
-    "display": "$103.91 M",
-    "value": 103905824,
-    "asOfDate": "Nov 27 2026",
+    "display": "$103.93 M",
+    "value": 103932368,
+    "asOfDate": "Nov 30 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -534,8 +534,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 738,
-    "asOf": "Nov 30 2026",
+    "totalRows": 739,
+    "asOf": "Dec 01 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/qsig",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/qsig",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Oct 31 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,9 +44,9 @@
     "value": 0.036
   },
   "aum": {
-    "display": "$47.53 M",
-    "value": 47525568,
-    "asOfDate": "Nov 27 2026",
+    "display": "$47.52 M",
+    "value": 47518372,
+    "asOfDate": "Nov 30 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -1468,8 +1468,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2664,
-    "asOf": "Nov 30 2026",
+    "totalRows": 2665,
+    "asOf": "Dec 01 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

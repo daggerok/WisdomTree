@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/megatrends/wdrn",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/megatrends/wdrn",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Oct 31 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -35,18 +35,18 @@
     "asOfDate": "Nov 30 2026"
   },
   "marketPrice": {
-    "display": "$20.84",
-    "value": 20.835,
-    "asOfDate": "Nov 27 2026"
+    "display": "$21.46",
+    "value": 21.459,
+    "asOfDate": "Nov 30 2026"
   },
   "premiumDiscount": {
-    "display": "0.14%",
-    "value": 0.137
+    "display": "0.37%",
+    "value": 0.366
   },
   "aum": {
-    "display": "$14.56 M",
-    "value": 14564494,
-    "asOfDate": "Nov 27 2026",
+    "display": "$14.97 M",
+    "value": 14966049,
+    "asOfDate": "Nov 30 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -55,8 +55,8 @@
     "dividendYieldBasis": null,
     "dividendYieldKind": "indicated (latest distribution x inferred frequency / market price)",
     "distributionRate": 0,
-    "secYield": 0.36,
-    "secYieldText": "0.36%",
+    "secYield": 0.31,
+    "secYieldText": "0.31%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -143,8 +143,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 138,
-    "asOf": "Nov 30 2026",
+    "totalRows": 139,
+    "asOf": "Dec 01 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

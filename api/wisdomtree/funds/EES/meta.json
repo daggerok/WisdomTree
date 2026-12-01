@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/ees",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/ees",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Oct 31 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,9 +44,9 @@
     "value": -0.002
   },
   "aum": {
-    "display": "$670.18 M",
-    "value": 670179072,
-    "asOfDate": "Nov 27 2026",
+    "display": "$667.46 M",
+    "value": 667456000,
+    "asOfDate": "Nov 30 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -991,8 +991,8 @@
       "history/005.json"
     ],
     "pageSize": 1000,
-    "totalRows": 4974,
-    "asOf": "Nov 30 2026",
+    "totalRows": 4975,
+    "asOf": "Dec 01 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

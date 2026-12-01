@@ -2,7 +2,7 @@
   "ticker": "XSOE",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2998,
+  "totalRows": 2999,
   "headers": [
     "Date",
     "Close",
@@ -5997,6 +5997,12 @@
       "Close": "41.93000030517578",
       "Adj Close": "41.93",
       "Volume": "184200"
+    },
+    {
+      "Date": "Dec 01 2026",
+      "Close": "42.31999969482422",
+      "Adj Close": "42.32",
+      "Volume": "31421"
     }
   ]
 }

@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/dls",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/dls",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Oct 31 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -35,18 +35,18 @@
     "asOfDate": "Nov 30 2026"
   },
   "marketPrice": {
-    "display": "$82.68",
-    "value": 82.68,
-    "asOfDate": "Nov 27 2026"
+    "display": "$82.03",
+    "value": 82.03,
+    "asOfDate": "Nov 30 2026"
   },
   "premiumDiscount": {
-    "display": "0.32%",
-    "value": 0.318
+    "display": "-0.27%",
+    "value": -0.266
   },
   "aum": {
-    "display": "$947.79 M",
-    "value": 947794368,
-    "asOfDate": "Nov 27 2026",
+    "display": "$945.85 M",
+    "value": 945850752,
+    "asOfDate": "Nov 30 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -54,9 +54,9 @@
     "dividendYieldText": "3.69%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 2.98,
-    "secYield": 3.52,
-    "secYieldText": "3.52%",
+    "distributionRate": 2.92,
+    "secYield": 3.47,
+    "secYieldText": "3.47%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -933,8 +933,8 @@
       "history/006.json"
     ],
     "pageSize": 1000,
-    "totalRows": 5146,
-    "asOf": "Nov 30 2026",
+    "totalRows": 5147,
+    "asOf": "Dec 01 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

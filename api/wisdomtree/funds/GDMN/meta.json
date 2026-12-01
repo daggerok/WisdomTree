@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/capital-efficient/gdmn",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/capital-efficient/gdmn",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Oct 31 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,9 +44,9 @@
     "value": 0.515
   },
   "aum": {
-    "display": "$116.76 M",
-    "value": 116758544,
-    "asOfDate": "Nov 27 2026",
+    "display": "$115.86 M",
+    "value": 115862568,
+    "asOfDate": "Nov 30 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -241,8 +241,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1243,
-    "asOf": "Nov 30 2026",
+    "totalRows": 1244,
+    "asOf": "Dec 01 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

@@ -44,9 +44,9 @@
     "value": 0.009
   },
   "aum": {
-    "display": "$3.51 M",
-    "value": 3510360,
-    "asOfDate": "Nov 27 2026",
+    "display": "$3.52 M",
+    "value": 3518715,
+    "asOfDate": "Nov 30 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -147,8 +147,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 35,
-    "asOf": "Nov 30 2026",
+    "totalRows": 36,
+    "asOf": "Dec 01 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

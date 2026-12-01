@@ -2,7 +2,7 @@
   "ticker": "DEM",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4877,
+  "totalRows": 4878,
   "headers": [
     "Date",
     "Close",
@@ -5271,6 +5271,12 @@
       "Close": "51.90999984741211",
       "Adj Close": "51.91",
       "Volume": "494100"
+    },
+    {
+      "Date": "Dec 01 2026",
+      "Close": "52.25",
+      "Adj Close": "52.25",
+      "Volume": "97033"
     }
   ]
 }
