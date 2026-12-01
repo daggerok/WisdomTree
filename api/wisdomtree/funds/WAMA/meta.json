@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://wisdomtree.com/us/products/equity/wama",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/wama",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Oct 31 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -31,8 +31,8 @@
   },
   "nav": {
     "display": "$25.26",
-    "value": 25.262,
-    "asOfDate": "Nov 27 2026"
+    "value": 25.263,
+    "asOfDate": "Nov 30 2026"
   },
   "marketPrice": {
     "display": "$25.26",
@@ -55,8 +55,8 @@
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred frequency / market price)",
     "distributionRate": 0.71,
-    "secYield": 0.73,
-    "secYieldText": "0.73%",
+    "secYield": 0.8,
+    "secYieldText": "0.80%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
