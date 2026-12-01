@@ -30,9 +30,9 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$63.06",
-    "value": 63.063,
-    "asOfDate": "Nov 27 2026"
+    "display": "$61.29",
+    "value": 61.293,
+    "asOfDate": "Nov 30 2026"
   },
   "marketPrice": {
     "display": "$63.23",
@@ -143,8 +143,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 723,
-    "asOf": "Nov 27 2026",
+    "totalRows": 724,
+    "asOf": "Nov 30 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

@@ -2,7 +2,7 @@
   "ticker": "OPPE",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2953,
+  "totalRows": 2954,
   "headers": [
     "Date",
     "Close",
@@ -5727,6 +5727,12 @@
       "Close": "58.0099983215332",
       "Adj Close": "58.01",
       "Volume": "2300"
+    },
+    {
+      "Date": "Nov 30 2026",
+      "Close": "57.9900016784668",
+      "Adj Close": "57.99",
+      "Volume": "8000"
     }
   ]
 }

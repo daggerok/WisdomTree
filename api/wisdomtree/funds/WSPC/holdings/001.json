@@ -2,7 +2,7 @@
   "ticker": "WSPC",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 10,
+  "totalRows": 51,
   "headers": [
     "Name",
     "Ticker",
@@ -14,94 +14,463 @@
   ],
   "rows": [
     {
-      "Name": "Space Exploration Techn-Cl A",
+      "Name": "LEONARDO SPA",
       "Ticker": "-",
-      "Identifier": "-",
-      "Weight": "16.49",
-      "Market Value": "-",
-      "Shares Held": "-",
-      "Asset Category": "-"
+      "Identifier": "IT0003856405",
+      "Weight": "0.9811813",
+      "Market Value": "13023.66",
+      "Shares Held": "234",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SAFRAN SA",
+      "Ticker": "-",
+      "Identifier": "FR0000073272",
+      "Weight": "0.97293175",
+      "Market Value": "12914.16",
+      "Shares Held": "34",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "TELEDYNE TECHNOLOGIES INC",
+      "Ticker": "TDY",
+      "Identifier": "879360105",
+      "Weight": "2.51438415",
+      "Market Value": "33374.55",
+      "Shares Held": "55",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "AST SPACEMOBILE INC",
+      "Ticker": "ASTS",
+      "Identifier": "00217D100",
+      "Weight": "2.64734657",
+      "Market Value": "35139.42",
+      "Shares Held": "597",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "THALES SA",
+      "Ticker": "-",
+      "Identifier": "FR0000121329",
+      "Weight": "1.36399212",
+      "Market Value": "18104.88",
+      "Shares Held": "71",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "MITSUBISHI HEAVY INDUSTRIES LTD",
+      "Ticker": "-",
+      "Identifier": "JP3900000005",
+      "Weight": "2.76091238",
+      "Market Value": "36646.83",
+      "Shares Held": "1500",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "QPS HOLDINGS INC",
+      "Ticker": "-",
+      "Identifier": "JP3244860007",
+      "Weight": "1.20821422",
+      "Market Value": "16037.17",
+      "Shares Held": "1500",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "MOOG INC",
+      "Ticker": "MOG-A",
+      "Identifier": "615394202",
+      "Weight": "2.44284283",
+      "Market Value": "32424.95",
+      "Shares Held": "85",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "PLANET LABS PBC",
+      "Ticker": "PL",
+      "Identifier": "72703X106",
+      "Weight": "2.61529763",
+      "Market Value": "34714.02",
+      "Shares Held": "2118",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SATREC INITIATIVE CO LTD",
+      "Ticker": "-",
+      "Identifier": "KR7099320004",
+      "Weight": "1.25067794",
+      "Market Value": "16600.81",
+      "Shares Held": "298",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "FREQUENCY ELECTRONICS INC",
+      "Ticker": "FEIM",
+      "Identifier": "358010106",
+      "Weight": "1.33735398",
+      "Market Value": "17751.3",
+      "Shares Held": "210",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "FIREFLY AEROSPACE INC",
+      "Ticker": "FLY",
+      "Identifier": "31816X106",
+      "Weight": "4.15440626",
+      "Market Value": "55143.3",
+      "Shares Held": "2382",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "KRATOS DEFENSE & SECURITY SOLUTIONS INC",
+      "Ticker": "KTOS",
+      "Identifier": "50077B207",
+      "Weight": "0.78153537",
+      "Market Value": "10373.67",
+      "Shares Held": "243",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "MDA SPACE LTD",
+      "Ticker": "MDA",
+      "Identifier": "55293N109",
+      "Weight": "2.91088772",
+      "Market Value": "38637.52",
+      "Shares Held": "1304",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "HAWKEYE 360 INC",
+      "Ticker": "HAWK",
+      "Identifier": "420201105",
+      "Weight": "1.38560821",
+      "Market Value": "18391.8",
+      "Shares Held": "1218",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "MATERION CORP",
+      "Ticker": "MTRN",
+      "Identifier": "576690101",
+      "Weight": "2.19353084",
+      "Market Value": "29115.72",
+      "Shares Held": "108",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "YORK SPACE SYSTEMS INC",
+      "Ticker": "YSS",
+      "Identifier": "987084100",
+      "Weight": "0.93776304",
+      "Market Value": "12447.35",
+      "Shares Held": "1439",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "MORGAN STANLEY GOVT INSTL",
+      "Ticker": "-",
+      "Identifier": "X9X9USDDR",
+      "Weight": "0.0090406",
+      "Market Value": "120",
+      "Shares Held": "120",
+      "Asset Category": "STIV"
+    },
+    {
+      "Name": "BAE SYSTEMS PLC",
+      "Ticker": "-",
+      "Identifier": "GB0002634946",
+      "Weight": "1.45563371",
+      "Market Value": "19321.28",
+      "Shares Held": "743",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "LOCKHEED MARTIN CORP",
+      "Ticker": "LMT",
+      "Identifier": "539830109",
+      "Weight": "1.34281225",
+      "Market Value": "17823.75",
+      "Shares Held": "35",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "EUTELSAT COMMUNICATIONS SA",
+      "Ticker": "-",
+      "Identifier": "FR0010221234",
+      "Weight": "0.98906169",
+      "Market Value": "13128.26",
+      "Shares Held": "7306",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "AIRBUS SE",
+      "Ticker": "-",
+      "Identifier": "NL0000235190",
+      "Weight": "0.91346868",
+      "Market Value": "12124.88",
+      "Shares Held": "56",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "VOYAGER TECHNOLOGIES INC",
+      "Ticker": "VOYG",
+      "Identifier": "92892B103",
+      "Weight": "2.50004726",
+      "Market Value": "33184.25",
+      "Shares Held": "1097",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SYNSPECTIVE INC",
+      "Ticker": "-",
+      "Identifier": "JP3376720003",
+      "Weight": "2.6215364",
+      "Market Value": "34796.83",
+      "Shares Held": "3900",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "IRIDIUM COMMUNICATIONS INC",
+      "Ticker": "IRDM",
+      "Identifier": "46269C102",
+      "Weight": "1.19087359",
+      "Market Value": "15807",
+      "Shares Held": "330",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "REDWIRE CORP",
+      "Ticker": "RDW",
+      "Identifier": "75776W103",
+      "Weight": "3.1830973",
+      "Market Value": "42250.68",
+      "Shares Held": "4047",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "DREYFUS TRSY OBLIG CASH M",
+      "Ticker": "-",
+      "Identifier": "X9USDDRET",
+      "Weight": "0.02456709",
+      "Market Value": "326.09",
+      "Shares Held": "326.09",
+      "Asset Category": "STIV"
+    },
+    {
+      "Name": "SATELLOGIC INC",
+      "Ticker": "SATL",
+      "Identifier": "80401C100",
+      "Weight": "0.43661899",
+      "Market Value": "5795.44",
+      "Shares Held": "1048",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "NORTHROP GRUMMAN CORP",
+      "Ticker": "NOC",
+      "Identifier": "666807102",
+      "Weight": "0.94703945",
+      "Market Value": "12570.48",
+      "Shares Held": "26",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "TELESAT CORP",
+      "Ticker": "TSAT",
+      "Identifier": "879512309",
+      "Weight": "0.77169694",
+      "Market Value": "10243.08",
+      "Shares Held": "222",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SKY PERFECT JSAT CORP",
+      "Ticker": "-",
+      "Identifier": "JP3396350005",
+      "Weight": "1.05584463",
+      "Market Value": "14014.7",
+      "Shares Held": "1100",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "ISPACE INC",
+      "Ticker": "-",
+      "Identifier": "JP3102360009",
+      "Weight": "0.86914712",
+      "Market Value": "11536.58",
+      "Shares Held": "4400",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "KARMAN HOLDINGS INC",
+      "Ticker": "KRMN",
+      "Identifier": "485924104",
+      "Weight": "1.94664852",
+      "Market Value": "25838.74",
+      "Shares Held": "797",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SPIRE GLOBAL INC",
+      "Ticker": "SPIR",
+      "Identifier": "848560306",
+      "Weight": "0.64603103",
+      "Market Value": "8575.06",
+      "Shares Held": "767",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "ASTROSCALE HOLDINGS INC",
+      "Ticker": "-",
+      "Identifier": "JP3119820003",
+      "Weight": "1.45215835",
+      "Market Value": "19275.15",
+      "Shares Held": "2400",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "RTX CORP",
+      "Ticker": "RTX",
+      "Identifier": "75513E101",
+      "Weight": "0.88115379",
+      "Market Value": "11695.95",
+      "Shares Held": "63",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "FILTRONIC PLC",
+      "Ticker": "-",
+      "Identifier": "GB0003362992",
+      "Weight": "0.96386477",
+      "Market Value": "12793.81",
+      "Shares Held": "4055",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "BOEING COMPANY (THE)",
+      "Ticker": "BA",
+      "Identifier": "097023105",
+      "Weight": "0.8129688",
+      "Market Value": "10790.9",
+      "Shares Held": "58",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "ECHOSTAR CORP",
+      "Ticker": "ECHO",
+      "Identifier": "278768106",
+      "Weight": "2.32392122",
+      "Market Value": "30846.45",
+      "Shares Held": "345",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "INTELLIAN TECHNOLOGIES INC",
+      "Ticker": "-",
+      "Identifier": "KR7189300007",
+      "Weight": "1.7935263",
+      "Market Value": "23806.28",
+      "Shares Held": "486",
+      "Asset Category": "EC"
     },
     {
       "Name": "AVIO SPA",
-      "Ticker": "AVVSY",
-      "Identifier": "-",
-      "Weight": "5.49",
-      "Market Value": "-",
-      "Shares Held": "-",
-      "Asset Category": "-"
+      "Ticker": "-",
+      "Identifier": "IT0005119810",
+      "Weight": "3.5324707",
+      "Market Value": "46888.07",
+      "Shares Held": "1406",
+      "Asset Category": "EC"
     },
     {
-      "Name": "Rocket Lab Corp",
+      "Name": "SES SA",
+      "Ticker": "-",
+      "Identifier": "LU0088087324",
+      "Weight": "0.70751769",
+      "Market Value": "9391.2",
+      "Shares Held": "1913",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "ROCKET LAB CORP",
       "Ticker": "RKLB",
-      "Identifier": "-",
-      "Weight": "4.53",
-      "Market Value": "-",
-      "Shares Held": "-",
-      "Asset Category": "-"
+      "Identifier": "773121108",
+      "Weight": "5.49105809",
+      "Market Value": "72885.28",
+      "Shares Held": "1046",
+      "Asset Category": "EC"
     },
     {
-      "Name": "Firefly Aerospace Inc",
-      "Ticker": "FLY",
-      "Identifier": "-",
-      "Weight": "4.01",
-      "Market Value": "-",
-      "Shares Held": "-",
-      "Asset Category": "-"
-    },
-    {
-      "Name": "Mda Space Ltd",
-      "Ticker": "MDA",
-      "Identifier": "-",
-      "Weight": "3.32",
-      "Market Value": "-",
-      "Shares Held": "-",
-      "Asset Category": "-"
-    },
-    {
-      "Name": "Teledyne Technologies Inc",
-      "Ticker": "TDY",
-      "Identifier": "-",
-      "Weight": "3.27",
-      "Market Value": "-",
-      "Shares Held": "-",
-      "Asset Category": "-"
-    },
-    {
-      "Name": "L3Harris Technologies Inc",
-      "Ticker": "LHX",
-      "Identifier": "-",
-      "Weight": "3.18",
-      "Market Value": "-",
-      "Shares Held": "-",
-      "Asset Category": "-"
-    },
-    {
-      "Name": "EchoStar Corp",
-      "Ticker": "ECHO",
-      "Identifier": "-",
-      "Weight": "2.75",
-      "Market Value": "-",
-      "Shares Held": "-",
-      "Asset Category": "-"
-    },
-    {
-      "Name": "Intuitive Machines Inc",
+      "Name": "INTUITIVE MACHINES INC",
       "Ticker": "LUNR",
-      "Identifier": "-",
-      "Weight": "2.75",
-      "Market Value": "-",
-      "Shares Held": "-",
-      "Asset Category": "-"
+      "Identifier": "46125A100",
+      "Weight": "3.5102617",
+      "Market Value": "46593.28",
+      "Shares Held": "3272",
+      "Asset Category": "EC"
     },
     {
-      "Name": "Moog Inc",
-      "Ticker": "MOG-A",
-      "Identifier": "-",
-      "Weight": "2.67",
-      "Market Value": "-",
-      "Shares Held": "-",
-      "Asset Category": "-"
+      "Name": "BLACKSKY TECHNOLOGY INC",
+      "Ticker": "BKSY",
+      "Identifier": "09263B207",
+      "Weight": "1.82540874",
+      "Market Value": "24229.47",
+      "Shares Held": "1137",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SPACE EXPLORATION TECHNOLOGIES CORP",
+      "Ticker": "SPCX",
+      "Identifier": "84615Q103",
+      "Weight": "15.80947487",
+      "Market Value": "209846.26",
+      "Shares Held": "1391",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "VIASAT INC",
+      "Ticker": "VSAT",
+      "Identifier": "92552V100",
+      "Weight": "1.09757908",
+      "Market Value": "14568.66",
+      "Shares Held": "207",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "HANWHA AEROSPACE CO LTD",
+      "Ticker": "-",
+      "Identifier": "KR7012450003",
+      "Weight": "1.00892766",
+      "Market Value": "13391.95",
+      "Shares Held": "18",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "HONEYWELL AEROSPACE INC",
+      "Ticker": "HONA",
+      "Identifier": "43849R105",
+      "Weight": "1.54112468",
+      "Market Value": "20456.04",
+      "Shares Held": "132",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "L3HARRIS TECHNOLOGIES INC",
+      "Ticker": "LHX",
+      "Identifier": "502431109",
+      "Weight": "2.37253631",
+      "Market Value": "31491.74",
+      "Shares Held": "133",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "KONGSBERG GRUPPEN ASA",
+      "Ticker": "-",
+      "Identifier": "NO0013536151",
+      "Weight": "1.54850483",
+      "Market Value": "20554",
+      "Shares Held": "616",
+      "Asset Category": "EC"
     }
   ]
 }

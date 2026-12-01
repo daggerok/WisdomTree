@@ -11,7 +11,7 @@
     "holdingsDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/QSML",
-    "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-036279, report period 2026-06-30)",
+    "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-048704, report period 2026-09-30)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "WisdomTree official product page Recent Distributions table (Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown)",
     "provider": "WisdomTree U.S. product catalog + official WisdomTree product page + SEC EDGAR Form N-PORT-P + Yahoo Finance public chart API"
@@ -195,18 +195,18 @@
       "holdings/002.json"
     ],
     "pageSize": 250,
-    "totalRows": 378,
-    "asOfDate": "2026-06-30",
-    "asOf": "Jun 30 2026",
-    "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-036279, report period 2026-06-30)"
+    "totalRows": 379,
+    "asOfDate": "2026-09-30",
+    "asOf": "Sep 30 2026",
+    "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-048704, report period 2026-09-30)"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 714,
-    "asOf": "Nov 27 2026",
+    "totalRows": 715,
+    "asOf": "Nov 30 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

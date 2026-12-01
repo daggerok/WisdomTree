@@ -6,12 +6,12 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/hedj",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/hedj",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Oct 31 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/HEDJ",
-    "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-036253, report period 2026-06-30)",
+    "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-048933, report period 2026-09-30)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "WisdomTree official product page Recent Distributions table (4 most recent ex-dates; Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown) plus Yahoo Finance dividend events for 55 earlier ex-dates the official table does not cover (ex-date and total amount only)",
     "provider": "WisdomTree U.S. product catalog + official WisdomTree product page + SEC EDGAR Form N-PORT-P + Yahoo Finance public chart API"
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$56.63",
-    "value": 56.626,
-    "asOfDate": "Nov 27 2026"
+    "display": "$56.59",
+    "value": 56.586,
+    "asOfDate": "Nov 30 2026"
   },
   "marketPrice": {
-    "display": "$55.92",
-    "value": 55.92,
-    "asOfDate": "Nov 25 2026"
+    "display": "$56.73",
+    "value": 56.726,
+    "asOfDate": "Nov 27 2026"
   },
   "premiumDiscount": {
-    "display": "1.36%",
-    "value": 1.36
+    "display": "0.17%",
+    "value": 0.175
   },
   "aum": {
     "display": "$1.75 B",
@@ -754,10 +754,10 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 139,
-    "asOfDate": "2026-06-30",
-    "asOf": "Jun 30 2026",
-    "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-036253, report period 2026-06-30)"
+    "totalRows": 140,
+    "asOfDate": "2026-09-30",
+    "asOf": "Sep 30 2026",
+    "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-048933, report period 2026-09-30)"
   },
   "history": {
     "pages": [
@@ -768,8 +768,8 @@
       "history/005.json"
     ],
     "pageSize": 1000,
-    "totalRows": 4243,
-    "asOf": "Nov 27 2026",
+    "totalRows": 4244,
+    "asOf": "Nov 30 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

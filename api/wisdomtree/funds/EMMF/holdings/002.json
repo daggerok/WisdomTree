@@ -2,7 +2,7 @@
   "ticker": "EMMF",
   "page": 2,
   "pageSize": 250,
-  "totalRows": 265,
+  "totalRows": 292,
   "headers": [
     "Name",
     "Ticker",
@@ -14,138 +14,381 @@
   ],
   "rows": [
     {
-      "Name": "SOCIEDAD QUIMICA Y MINERA DE CHILE SA",
+      "Name": "NOVOLIPETSK STEEL PJSC",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.301851594742",
-      "Market Value": "540342.97",
-      "Shares Held": "7279.00000000",
-      "Asset Category": "EP"
-    },
-    {
-      "Name": "INDUS TOWERS LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.1848418978",
-      "Market Value": "330884.52",
-      "Shares Held": "79962.00000000",
+      "Identifier": "RU0009046452",
+      "Weight": "0",
+      "Market Value": "0",
+      "Shares Held": "3110",
       "Asset Category": "EC"
     },
     {
-      "Name": "PHARMAESSENTIA CORP",
+      "Name": "MORGAN STANLEY & CO. LLC",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.399465821675",
-      "Market Value": "715081.69",
-      "Shares Held": "17000.00000000",
-      "Asset Category": "EC"
+      "Identifier": "CCTCNY__00039938",
+      "Weight": "0.00050418",
+      "Market Value": "928.04",
+      "Shares Held": "1",
+      "Asset Category": "DFE"
     },
     {
-      "Name": "ALCHIP TECHNOLOGIES LTD",
+      "Name": "CG POWER AND INDUSTRIAL SOLUTIONS LTD",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.51309789303",
-      "Market Value": "918493.87",
-      "Shares Held": "7000.00000000",
+      "Identifier": "INE067A01029",
+      "Weight": "0.23231283",
+      "Market Value": "427619.24",
+      "Shares Held": "47972",
       "Asset Category": "EC"
     },
     {
       "Name": "HSBC BANK PLC",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.000002687008",
-      "Market Value": "4.81",
-      "Shares Held": "1.00000000",
+      "Identifier": "CCTUSD__00039563",
+      "Weight": "0.00068269",
+      "Market Value": "1256.63",
+      "Shares Held": "1",
       "Asset Category": "DFE"
+    },
+    {
+      "Name": "HSBC BANK PLC",
+      "Ticker": "-",
+      "Identifier": "CCTUSD__00039555",
+      "Weight": "0.00114751",
+      "Market Value": "2112.22",
+      "Shares Held": "1",
+      "Asset Category": "DFE"
+    },
+    {
+      "Name": "NORTHAM PLATINUM HOLDINGS LTD",
+      "Ticker": "-",
+      "Identifier": "ZAE000298253",
+      "Weight": "0.31078737",
+      "Market Value": "572067.67",
+      "Shares Held": "35716",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "MMC NORILSK NICKEL PJSC",
+      "Ticker": "-",
+      "Identifier": "RU0007288411",
+      "Weight": "0",
+      "Market Value": "0",
+      "Shares Held": "2900",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "COUPANG INC",
+      "Ticker": "CPNG",
+      "Identifier": "22266T109",
+      "Weight": "1.25171801",
+      "Market Value": "2304042.79",
+      "Shares Held": "166117",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "X5 RETAIL GROUP NV",
+      "Ticker": "FIVE",
+      "Identifier": "98387E205",
+      "Weight": "0",
+      "Market Value": "0",
+      "Shares Held": "223",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "GOLD CIRCUIT ELECTRONICS LTD",
+      "Ticker": "-",
+      "Identifier": "TW0002368008",
+      "Weight": "0.61172206",
+      "Market Value": "1125999.47",
+      "Shares Held": "32000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "LG ELECTRONICS INC",
+      "Ticker": "-",
+      "Identifier": "KR7066570003",
+      "Weight": "0.42791817",
+      "Market Value": "787670.85",
+      "Shares Held": "5017",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "LPP SA",
+      "Ticker": "-",
+      "Identifier": "PLLPP0000011",
+      "Weight": "0.3795175",
+      "Market Value": "698579.52",
+      "Shares Held": "108",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SBERBANK OF RUSSIA OJSC",
+      "Ticker": "-",
+      "Identifier": "RU0009029540",
+      "Weight": "0",
+      "Market Value": "0",
+      "Shares Held": "2556",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "GOLDMAN SACHS & CO. LLC",
+      "Ticker": "-",
+      "Identifier": "CCTMXN__00039956",
+      "Weight": "-0.0017378",
+      "Market Value": "-3198.78",
+      "Shares Held": "1",
+      "Asset Category": "DFE"
+    },
+    {
+      "Name": "LITE-ON TECHNOLOGY CORP",
+      "Ticker": "-",
+      "Identifier": "TW0002301009",
+      "Weight": "0.3530203",
+      "Market Value": "649806",
+      "Shares Held": "74000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "STATE BANK OF INDIA",
+      "Ticker": "-",
+      "Identifier": "INE062A01020",
+      "Weight": "0.24932626",
+      "Market Value": "458935.93",
+      "Shares Held": "45835",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "DEUTSCHE BANK AKTIENGESELLSCHAFT",
+      "Ticker": "-",
+      "Identifier": "CCTUSD__00039147",
+      "Weight": "0.00278902",
+      "Market Value": "5133.76",
+      "Shares Held": "1",
+      "Asset Category": "DFE"
+    },
+    {
+      "Name": "NEW ORIENTAL EDUCATION & TECHNOLOGY GROUP INC",
+      "Ticker": "-",
+      "Identifier": "KYG6470A1168",
+      "Weight": "0.35421105",
+      "Market Value": "651997.83",
+      "Shares Held": "119200",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "TELEKOM MALAYSIA BHD",
+      "Ticker": "-",
+      "Identifier": "MYL4863OO006",
+      "Weight": "0.20093145",
+      "Market Value": "369855.4",
+      "Shares Held": "188400",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "INNOLUX CORP",
+      "Ticker": "-",
+      "Identifier": "TW0003481008",
+      "Weight": "0.33330489",
+      "Market Value": "613515.76",
+      "Shares Held": "357000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "MERRILL LYNCH, PIERCE, FENNER & SMITH INCORPORATED",
+      "Ticker": "-",
+      "Identifier": "CCTCLP__00039930",
+      "Weight": "-0.00030669",
+      "Market Value": "-564.52",
+      "Shares Held": "1",
+      "Asset Category": "DFE"
+    },
+    {
+      "Name": "BAIDU INC",
+      "Ticker": "-",
+      "Identifier": "KYG070341048",
+      "Weight": "0.72442801",
+      "Market Value": "1333457.8",
+      "Shares Held": "121950",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "CHINA TAIPING INSURANCE HOLDINGS COMPANY LTD",
+      "Ticker": "-",
+      "Identifier": "HK0000055878",
+      "Weight": "0.37955774",
+      "Market Value": "698653.58",
+      "Shares Held": "278000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "CONTEMPORARY AMPEREX TECHNOLOGY CO LTD",
+      "Ticker": "-",
+      "Identifier": "CNE100006WS8",
+      "Weight": "0.16426574",
+      "Market Value": "302364.67",
+      "Shares Held": "4900",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "MORGAN STANLEY & CO. LLC",
+      "Ticker": "-",
+      "Identifier": "CCTCNY__00039931",
+      "Weight": "0.0024069",
+      "Market Value": "4430.4",
+      "Shares Held": "1",
+      "Asset Category": "DFE"
+    },
+    {
+      "Name": "GRUPO MEXICO SAB DE CV",
+      "Ticker": "-",
+      "Identifier": "MXP370841019",
+      "Weight": "0.53393712",
+      "Market Value": "982820.38",
+      "Shares Held": "78120",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "RHB BANK BHD",
+      "Ticker": "-",
+      "Identifier": "MYL1066OO009",
+      "Weight": "0.24336118",
+      "Market Value": "447955.98",
+      "Shares Held": "243700",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "VIBRA ENERGIA SA",
+      "Ticker": "-",
+      "Identifier": "BRVBBRACNOR1",
+      "Weight": "0.36728625",
+      "Market Value": "676065.4",
+      "Shares Held": "94117",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "VEDANTA LTD",
+      "Ticker": "-",
+      "Identifier": "INE205A01025",
+      "Weight": "0.18127347",
+      "Market Value": "333670.87",
+      "Shares Held": "123455",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "PRESS METAL ALUMINIUM HOLDINGS BHD",
+      "Ticker": "-",
+      "Identifier": "MYL8869OO009",
+      "Weight": "0.15028077",
+      "Market Value": "276622.47",
+      "Shares Held": "151500",
+      "Asset Category": "EC"
     },
     {
       "Name": "CITIGROUP INC.",
-      "Ticker": "C",
-      "Identifier": "000000000",
-      "Weight": "0.004154260434",
-      "Market Value": "7436.52",
-      "Shares Held": "1.00000000",
+      "Ticker": "-",
+      "Identifier": "CCTUSD__00039558",
+      "Weight": "0.00000335",
+      "Market Value": "6.16",
+      "Shares Held": "1",
       "Asset Category": "DFE"
     },
     {
-      "Name": "LARSEN & TOUBRO LTD",
+      "Name": "MORGAN STANLEY & CO. LLC",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.357786341898",
-      "Market Value": "640471.47",
-      "Shares Held": "14632.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "LG DISPLAY COMPANY LTD",
-      "Ticker": "LPL",
-      "Identifier": "000000000",
-      "Weight": "0.419116049143",
-      "Market Value": "750257.46",
-      "Shares Held": "100813.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ITAUSA SA",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.227778417149",
-      "Market Value": "407744.96",
-      "Shares Held": "157733.00000000",
-      "Asset Category": "EP"
-    },
-    {
-      "Name": "ALKEM LABORATORIES LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.305967130971",
-      "Market Value": "547710.17",
-      "Shares Held": "9308.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ACCTON TECHNOLOGY CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.700029663389",
-      "Market Value": "1253119.46",
-      "Shares Held": "16000.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "BSE LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.246447540151",
-      "Market Value": "441164.46",
-      "Shares Held": "10803.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ROSNEFT OIL CO PJSC",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "1588.00000000",
-      "Asset Category": "EC"
+      "Identifier": "CCTUSD__00039171",
+      "Weight": "0.07518977",
+      "Market Value": "138402.13",
+      "Shares Held": "1",
+      "Asset Category": "DFE"
     },
     {
       "Name": "NESTLE' INDIA LTD",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.221956870713",
-      "Market Value": "397323.84",
-      "Shares Held": "26765.00000000",
+      "Identifier": "INE239A01024",
+      "Weight": "0.14587565",
+      "Market Value": "268513.94",
+      "Shares Held": "19642",
       "Asset Category": "EC"
     },
     {
-      "Name": "LUKOIL PJSC",
+      "Name": "NMDC LTD",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "67.00000000",
+      "Identifier": "INE584A01023",
+      "Weight": "0.13217777",
+      "Market Value": "243300.19",
+      "Shares Held": "304610",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "LUPIN LTD",
+      "Ticker": "-",
+      "Identifier": "INE326A01037",
+      "Weight": "0.17941346",
+      "Market Value": "330247.14",
+      "Shares Held": "15588",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "BHARAT HEAVY ELECTRICALS LTD",
+      "Ticker": "-",
+      "Identifier": "INE257A01026",
+      "Weight": "0.30159361",
+      "Market Value": "555144.68",
+      "Shares Held": "128034",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "HD HYUNDAI ELECTRIC CO LTD",
+      "Ticker": "-",
+      "Identifier": "KR7267260008",
+      "Weight": "0.27873479",
+      "Market Value": "513068.34",
+      "Shares Held": "1049",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "UBS Securities LLC",
+      "Ticker": "-",
+      "Identifier": "CCTUSD__00039136",
+      "Weight": "0.02873752",
+      "Market Value": "52897.28",
+      "Shares Held": "1",
+      "Asset Category": "DFE"
+    },
+    {
+      "Name": "CHINA GOLD INTERNATIONAL RESOURCES CORP LTD",
+      "Ticker": "-",
+      "Identifier": "16890P103",
+      "Weight": "0.17853509",
+      "Market Value": "328630.32",
+      "Shares Held": "11700",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "IOI CORP BHD",
+      "Ticker": "-",
+      "Identifier": "MYL1961OO001",
+      "Weight": "0.18663296",
+      "Market Value": "343536.1",
+      "Shares Held": "297600",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "MIRAE ASSET SECURITIES CO LTD",
+      "Ticker": "-",
+      "Identifier": "KR7006800007",
+      "Weight": "0.26357385",
+      "Market Value": "485161.54",
+      "Shares Held": "21217",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "VALTERRA PLATINUM LTD",
+      "Ticker": "-",
+      "Identifier": "ZAE000013181",
+      "Weight": "0.20833751",
+      "Market Value": "383487.76",
+      "Shares Held": "4878",
       "Asset Category": "EC"
     }
   ]

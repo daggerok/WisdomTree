@@ -2,7 +2,7 @@
   "ticker": "OPPJ",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 91,
+  "totalRows": 78,
   "headers": [
     "Name",
     "Ticker",
@@ -14,822 +14,705 @@
   ],
   "rows": [
     {
-      "Name": "HANWA CO LTD",
+      "Name": "JAPAN AIRLINES CO LTD",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.869731221805",
-      "Market Value": "5239648.05",
-      "Shares Held": "502700.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ENDO LIGHTING CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.27564541664",
-      "Market Value": "772455.93",
-      "Shares Held": "53400.00000000",
+      "Identifier": "JP3705200008",
+      "Weight": "0.35925509",
+      "Market Value": "1220686.03",
+      "Shares Held": "62500",
       "Asset Category": "EC"
     },
     {
       "Name": "TOKYO ELECTRON LTD",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "3.184569042137",
-      "Market Value": "8924288.57",
-      "Shares Held": "18800.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SHIMOJIMA COMPANY LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.243799068093",
-      "Market Value": "683211.2",
-      "Shares Held": "83300.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "DAIICHI LIFE GROUP INC",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.571725297323",
-      "Market Value": "4404530.07",
-      "Shares Held": "402500.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TOKYO OHKA KOGYO CO LTD",
-      "Ticker": "TKCYY",
-      "Identifier": "000000000",
-      "Weight": "1.083651921327",
-      "Market Value": "3036775.88",
-      "Shares Held": "43600.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "RIGAKU HOLDINGS CORP",
-      "Ticker": "RGKUY",
-      "Identifier": "000000000",
-      "Weight": "1.722462744453",
-      "Market Value": "4826949.7",
-      "Shares Held": "313800.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "NIPPON KAYAKU CO LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.964878837829",
-      "Market Value": "2703931.7",
-      "Shares Held": "220500.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TORAY INDUSTRIES INC",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.792179169496",
-      "Market Value": "2219966.16",
-      "Shares Held": "320000.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "MS & AD INSURANCE GROUP HOLDINGS INC",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.351728161158",
-      "Market Value": "3788020.3",
-      "Shares Held": "145200.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TOKYU CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.204845722097",
-      "Market Value": "574050.15",
-      "Shares Held": "55700.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "MEGMILK SNOW BRAND COMPANY LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.299290252047",
-      "Market Value": "838717.12",
-      "Shares Held": "37500.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "MANAGEMENT SOLUTIONS CO LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.298955858131",
-      "Market Value": "837780.03",
-      "Shares Held": "104900.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TSUBAKIMOTO CHAIN COMPANY",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.307297014603",
-      "Market Value": "861154.9",
-      "Shares Held": "54800.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "KEIO CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.241028504108",
-      "Market Value": "675447.1",
-      "Shares Held": "146800.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "KEIHAN HOLDINGS CO LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.229854475312",
-      "Market Value": "644133.52",
-      "Shares Held": "32900.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "MEITO CO LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.34324543647",
-      "Market Value": "961895.09",
-      "Shares Held": "48400.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "NISSHIN OILLIO GROUP LTD (THE)",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.251016504852",
-      "Market Value": "703437.01",
-      "Shares Held": "62100.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "YAMATANE CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.187441273306",
-      "Market Value": "525276.73",
-      "Shares Held": "42200.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "MIRAI INDUSTRY CO LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.216074112341",
-      "Market Value": "605516.07",
-      "Shares Held": "31900.00000000",
+      "Identifier": "JP3571400005",
+      "Weight": "2.40098525",
+      "Market Value": "8158128.36",
+      "Shares Held": "108500",
       "Asset Category": "EC"
     },
     {
       "Name": "ISETAN MITSUKOSHI HOLDINGS LTD",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.403253448682",
-      "Market Value": "1130058.76",
-      "Shares Held": "44600.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "MITSUBISHI GAS CHEMICAL CO INC",
-      "Ticker": "MBSHY",
-      "Identifier": "000000000",
-      "Weight": "0.916897327129",
-      "Market Value": "2569470.54",
-      "Shares Held": "82400.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "JAPAN AIRLINES CO LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.336028438627",
-      "Market Value": "941670.51",
-      "Shares Held": "53700.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "RYOBI LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.256963116981",
-      "Market Value": "720101.52",
-      "Shares Held": "45100.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "WASEDA ACADEMY CO LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.234008583464",
-      "Market Value": "655774.8",
-      "Shares Held": "45900.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "T & D HOLDINGS INC",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.544099697341",
-      "Market Value": "4327113.37",
-      "Shares Held": "146300.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ITOCHU CORP",
-      "Ticker": "ITOCF",
-      "Identifier": "000000000",
-      "Weight": "5.167724161701",
-      "Market Value": "14481790.49",
-      "Shares Held": "1269500.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SURUGA BANK LTD",
-      "Ticker": "SRGBF",
-      "Identifier": "000000000",
-      "Weight": "0.334801966001",
-      "Market Value": "938233.5",
-      "Shares Held": "62700.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SUMITOMO CHEMICAL COMPANY LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.908837541286",
-      "Market Value": "2546884.17",
-      "Shares Held": "806100.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "KURABO INDUSTRIES LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.291433231479",
-      "Market Value": "816698.97",
-      "Shares Held": "13300.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "DAIKOKU DENKI COMPANY LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.221210323531",
-      "Market Value": "619909.55",
-      "Shares Held": "45200.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SUMITOMO CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "7.327142661165",
-      "Market Value": "20533244.73",
-      "Shares Held": "2154400.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "PANASONIC HOLDINGS CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "2.586819361099",
-      "Market Value": "7249182.59",
-      "Shares Held": "261700.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "HIDAY HIDAKA CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.307255078425",
-      "Market Value": "861037.38",
-      "Shares Held": "54900.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TRE HOLDINGS CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.346126090059",
-      "Market Value": "969967.7",
-      "Shares Held": "75500.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "NIPPON YAKIN KOGYO CO LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.839764809384",
-      "Market Value": "2353317.95",
-      "Shares Held": "81900.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TAKEUCHI MANUFACTURING CO LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.225083835403",
-      "Market Value": "630764.5",
-      "Shares Held": "14500.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "KANEKA CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.023190293984",
-      "Market Value": "2867341.02",
-      "Shares Held": "81800.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TOLI CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.292121777703",
-      "Market Value": "818628.52",
-      "Shares Held": "197400.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "HOKUHOKU FINANCIAL GROUP INC",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.32540647435",
-      "Market Value": "911904.01",
-      "Shares Held": "22200.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "MARUBENI CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "6.841626410707",
-      "Market Value": "19172656.51",
-      "Shares Held": "664400.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SANWA HOLDINGS CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.214635325323",
-      "Market Value": "601484.08",
-      "Shares Held": "25800.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ESPEC CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.034623758276",
-      "Market Value": "2899381.63",
-      "Shares Held": "111400.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "DAIICHI SANKYO COMPANY LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.781772484974",
-      "Market Value": "2190802.95",
-      "Shares Held": "136500.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TOKYO TEKKO CO LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.311803522964",
-      "Market Value": "873783.73",
-      "Shares Held": "77900.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "FERROTEC CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.370538028586",
-      "Market Value": "3840732.2",
-      "Shares Held": "65500.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TADANO LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.255450117345",
-      "Market Value": "715861.56",
-      "Shares Held": "91900.00000000",
+      "Identifier": "JP3894900004",
+      "Weight": "0.31197923",
+      "Market Value": "1060050.91",
+      "Shares Held": "102600",
       "Asset Category": "EC"
     },
     {
       "Name": "FUJIFILM HOLDINGS CORP",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.766535394423",
-      "Market Value": "4950456.85",
-      "Shares Held": "231000.00000000",
+      "Identifier": "JP3814000000",
+      "Weight": "1.66736167",
+      "Market Value": "5665403.63",
+      "Shares Held": "265900",
       "Asset Category": "EC"
     },
     {
-      "Name": "AIDA ENGINEERING LTD",
+      "Name": "GOLDMAN SACHS & CO. LLC",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.306038704453",
-      "Market Value": "857628.67",
-      "Shares Held": "121100.00000000",
-      "Asset Category": "EC"
+      "Identifier": "CCTJPY__00110991",
+      "Weight": "-0.02105493",
+      "Market Value": "-71540.98",
+      "Shares Held": "1",
+      "Asset Category": "DFE"
     },
     {
-      "Name": "ASAHI KASEI CORP",
+      "Name": "SUZUKI MOTOR CORP",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.903261439144",
-      "Market Value": "2531257.96",
-      "Shares Held": "229700.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "M UP HOLDINGS INC",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.336421454695",
-      "Market Value": "942771.88",
-      "Shares Held": "214000.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "FAST RETAILING COMPANY LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.781827879196",
-      "Market Value": "4993311.8",
-      "Shares Held": "9800.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "MITSUI & CO. LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "6.205618295974",
-      "Market Value": "17390336.87",
-      "Shares Held": "628500.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "LIFE CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.243173536757",
-      "Market Value": "681458.24",
-      "Shares Held": "42000.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "AD-SOL NISSIN CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.212096752047",
-      "Market Value": "594370.1",
-      "Shares Held": "69000.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TOYODA GOSEI COMPANY LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.328927589581",
-      "Market Value": "921771.42",
-      "Shares Held": "29300.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "NISSHIN SEIFUN GROUP INC",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.24935771348",
-      "Market Value": "698788.49",
-      "Shares Held": "57200.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "MITSUBISHI CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "6.820395221444",
-      "Market Value": "19113159.21",
-      "Shares Held": "714600.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TOPY INDUSTRIES LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.282630998291",
-      "Market Value": "792032",
-      "Shares Held": "47500.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "JFE HOLDINGS INC",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.707296555589",
-      "Market Value": "1982095.06",
-      "Shares Held": "206500.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "COSMOS INITIA COMPANY LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.274584055224",
-      "Market Value": "769481.62",
-      "Shares Held": "96200.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SUMITOMO BAKELITE CO LTD",
-      "Ticker": "SBCLY",
-      "Identifier": "000000000",
-      "Weight": "1.179998737973",
-      "Market Value": "3306773.73",
-      "Shares Held": "72100.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "DREYFUS TRSY OBLIG CASH M",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.111113354233",
-      "Market Value": "311378.91",
-      "Shares Held": "311378.91000000",
-      "Asset Category": "STIV"
-    },
-    {
-      "Name": "HITACHI LTD",
-      "Ticker": "HTHIY",
-      "Identifier": "000000000",
-      "Weight": "1.103387018171",
-      "Market Value": "3092080.6",
-      "Shares Held": "112400.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TOKIO MARINE HOLDINGS INC",
-      "Ticker": "TKOMY",
-      "Identifier": "000000000",
-      "Weight": "3.682811534494",
-      "Market Value": "10320540.22",
-      "Shares Held": "232900.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "MUGEN ESTATE CO LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.161771418654",
-      "Market Value": "453340.72",
-      "Shares Held": "41300.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SHIN-ETSU CHEMICAL COMPANY LTD",
-      "Ticker": "SHECF",
-      "Identifier": "000000000",
-      "Weight": "0.984761260834",
-      "Market Value": "2759649.28",
-      "Shares Held": "64000.00000000",
+      "Identifier": "JP3397200001",
+      "Weight": "1.28229706",
+      "Market Value": "4357021.35",
+      "Shares Held": "344300",
       "Asset Category": "EC"
     },
     {
       "Name": "FUJITSU LTD",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.209107808841",
-      "Market Value": "3388347.64",
-      "Shares Held": "169600.00000000",
+      "Identifier": "JP3818000006",
+      "Weight": "1.44667805",
+      "Market Value": "4915559.23",
+      "Shares Held": "195200",
       "Asset Category": "EC"
     },
     {
-      "Name": "COCA-COLA BOTTLERS JAPAN HOLDINGS INC",
+      "Name": "SUMITOMO BAKELITE CO LTD",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.39673334005",
-      "Market Value": "1111787.11",
-      "Shares Held": "42100.00000000",
+      "Identifier": "JP3409400003",
+      "Weight": "1.3169823",
+      "Market Value": "4474875.74",
+      "Shares Held": "83600",
       "Asset Category": "EC"
     },
     {
-      "Name": "DREY INST PREF GOV MM-M",
+      "Name": "NIKKISO CO LTD",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.105165212747",
-      "Market Value": "3097063.73",
-      "Shares Held": "3097063.73000000",
-      "Asset Category": "STIV"
-    },
-    {
-      "Name": "SYSMEX CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.7525999603",
-      "Market Value": "2109051.22",
-      "Shares Held": "233100.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "WisdomTree Treasury Money Market Digital Fund",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.999160128904",
-      "Market Value": "2800000",
-      "Shares Held": "2800000.00000000",
-      "Asset Category": "STIV"
-    },
-    {
-      "Name": "BANDO CHEMICAL INDUSTRIES LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.261195173897",
-      "Market Value": "731961.24",
-      "Shares Held": "54000.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "MITSUBISHI STEEL MFG CO LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.297673179179",
-      "Market Value": "834185.51",
-      "Shares Held": "63000.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "MAKITA CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.328042537107",
-      "Market Value": "919291.19",
-      "Shares Held": "25800.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "KOMATSU LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.689643783391",
-      "Market Value": "1932625.75",
-      "Shares Held": "50000.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "NCD CO LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.321306816856",
-      "Market Value": "900415.32",
-      "Shares Held": "60000.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TACHI-S CO LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.248913322739",
-      "Market Value": "697543.15",
-      "Shares Held": "53400.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "NISHI-NIPPON RAILROAD CO LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.320066291756",
-      "Market Value": "896938.93",
-      "Shares Held": "50000.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SUZUKI MOTOR CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.276037727658",
-      "Market Value": "3575908.94",
-      "Shares Held": "297200.00000000",
+      "Identifier": "JP3668000007",
+      "Weight": "0.49076423",
+      "Market Value": "1667531.1",
+      "Shares Held": "73500",
       "Asset Category": "EC"
     },
     {
       "Name": "SOMPO HOLDINGS INC",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.425781545723",
-      "Market Value": "3995544.07",
-      "Shares Held": "104100.00000000",
+      "Identifier": "JP3165000005",
+      "Weight": "1.51257702",
+      "Market Value": "5139472.43",
+      "Shares Held": "120500",
       "Asset Category": "EC"
     },
     {
-      "Name": "SAWAI GROUP HOLDINGS CO LTD",
+      "Name": "MEGMILK SNOW BRAND COMPANY LTD",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.202739025081",
-      "Market Value": "568146.44",
-      "Shares Held": "54800.00000000",
+      "Identifier": "JP3947800003",
+      "Weight": "0.28490743",
+      "Market Value": "968065.68",
+      "Shares Held": "43400",
       "Asset Category": "EC"
     },
     {
-      "Name": "TSUGAMI CORP",
+      "Name": "MARUBENI CORP",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "2.515917566665",
-      "Market Value": "7050490.69",
-      "Shares Held": "142700.00000000",
+      "Identifier": "JP3877600001",
+      "Weight": "6.94528718",
+      "Market Value": "23598872.31",
+      "Shares Held": "768700",
       "Asset Category": "EC"
     },
     {
-      "Name": "B-LOT COMPANY LTD",
+      "Name": "CHARM CARE CORP",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.325050345132",
-      "Market Value": "910906.01",
-      "Shares Held": "102100.00000000",
+      "Identifier": "JP3512740006",
+      "Weight": "0.29314597",
+      "Market Value": "996058.8",
+      "Shares Held": "110300",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "KEIO CORP",
+      "Ticker": "-",
+      "Identifier": "JP3277800003",
+      "Weight": "0.23018349",
+      "Market Value": "782123.27",
+      "Shares Held": "162200",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SOFTBANK GROUP CORP",
+      "Ticker": "-",
+      "Identifier": "JP3436100006",
+      "Weight": "1.92086874",
+      "Market Value": "6526776.34",
+      "Shares Held": "159500",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "NOMURA HOLDINGS INC",
+      "Ticker": "-",
+      "Identifier": "JP3762600009",
+      "Weight": "1.39553529",
+      "Market Value": "4741785.09",
+      "Shares Held": "480400",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "NIPPON YAKIN KOGYO CO LTD",
+      "Ticker": "-",
+      "Identifier": "JP3752600001",
+      "Weight": "0.94441597",
+      "Market Value": "3208960.45",
+      "Shares Held": "95500",
       "Asset Category": "EC"
     },
     {
       "Name": "M3 INC",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.889064130219",
-      "Market Value": "2491472.08",
-      "Shares Held": "223100.00000000",
+      "Identifier": "JP3435750009",
+      "Weight": "1.8266813",
+      "Market Value": "6206743.88",
+      "Shares Held": "556200",
       "Asset Category": "EC"
     },
     {
-      "Name": "KENKO MAYONNAISE COMPANY LTD",
+      "Name": "TADANO LTD",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.269418204663",
-      "Market Value": "755005.08",
-      "Shares Held": "61600.00000000",
+      "Identifier": "JP3465000002",
+      "Weight": "0.26949381",
+      "Market Value": "915692.88",
+      "Shares Held": "106900",
       "Asset Category": "EC"
     },
     {
-      "Name": "SOFTBANK GROUP CORP",
-      "Ticker": "SFTBF",
-      "Identifier": "000000000",
-      "Weight": "1.808070570192",
-      "Market Value": "5066853.1",
-      "Shares Held": "138100.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TOHO HOLDINGS COMPANY LTD",
+      "Name": "TSUGAMI CORP",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.192912535003",
-      "Market Value": "540609.14",
-      "Shares Held": "22500.00000000",
+      "Identifier": "JP3531800005",
+      "Weight": "1.63183145",
+      "Market Value": "5544678.14",
+      "Shares Held": "164700",
       "Asset Category": "EC"
     },
     {
-      "Name": "LEC INC",
+      "Name": "MITSUBISHI CORP",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.220154671602",
-      "Market Value": "616951.24",
-      "Shares Held": "108400.00000000",
+      "Identifier": "JP3898400001",
+      "Weight": "7.38416322",
+      "Market Value": "25090096.41",
+      "Shares Held": "826700",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "TOKYU CORP",
+      "Ticker": "-",
+      "Identifier": "JP3574200006",
+      "Weight": "0.19099064",
+      "Market Value": "648952.81",
+      "Shares Held": "63200",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "DAIICHI SANKYO COMPANY LTD",
+      "Ticker": "-",
+      "Identifier": "JP3475350009",
+      "Weight": "0.83121491",
+      "Market Value": "2824323.03",
+      "Shares Held": "158500",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "GOLDMAN SACHS & CO. LLC",
+      "Ticker": "-",
+      "Identifier": "CCTUSD__00110218",
+      "Weight": "-0.05788429",
+      "Market Value": "-196680.72",
+      "Shares Held": "1",
+      "Asset Category": "DFE"
+    },
+    {
+      "Name": "UBS Securities LLC",
+      "Ticker": "-",
+      "Identifier": "CCTUSD__00110433",
+      "Weight": "0.00917641",
+      "Market Value": "31179.83",
+      "Shares Held": "1",
+      "Asset Category": "DFE"
+    },
+    {
+      "Name": "MITSUI & CO. LTD",
+      "Ticker": "-",
+      "Identifier": "JP3893600001",
+      "Weight": "6.71470314",
+      "Market Value": "22815388.04",
+      "Shares Held": "727200",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "ITOCHU CORP",
+      "Ticker": "-",
+      "Identifier": "JP3143600009",
+      "Weight": "6.07528667",
+      "Market Value": "20642762.59",
+      "Shares Held": "1469400",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "YAMATANE CORP",
+      "Ticker": "-",
+      "Identifier": "JP3937600009",
+      "Weight": "0.18128876",
+      "Market Value": "615987.53",
+      "Shares Held": "48300",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "TORAY INDUSTRIES INC",
+      "Ticker": "-",
+      "Identifier": "JP3621000003",
+      "Weight": "0.87587632",
+      "Market Value": "2976074.71",
+      "Shares Held": "371000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "BARCLAYS PLC",
+      "Ticker": "-",
+      "Identifier": "CCTUSD__00110213",
+      "Weight": "-0.05789492",
+      "Market Value": "-196716.83",
+      "Shares Held": "1",
+      "Asset Category": "DFE"
+    },
+    {
+      "Name": "KANEKA CORP",
+      "Ticker": "-",
+      "Identifier": "JP3215800008",
+      "Weight": "1.07121426",
+      "Market Value": "3639798.9",
+      "Shares Held": "94100",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "JPMorgan Chase Bank, National Association",
+      "Ticker": "-",
+      "Identifier": "CCTUSD__00110318",
+      "Weight": "0.02475109",
+      "Market Value": "84099.87",
+      "Shares Held": "1",
+      "Asset Category": "DFE"
+    },
+    {
+      "Name": "ESPEC CORP",
+      "Ticker": "-",
+      "Identifier": "JP3469800001",
+      "Weight": "0.96946667",
+      "Market Value": "3294078.34",
+      "Shares Held": "128600",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "HITACHI LTD",
+      "Ticker": "-",
+      "Identifier": "JP3788600009",
+      "Weight": "1.33134014",
+      "Market Value": "4523661.18",
+      "Shares Held": "129500",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "NIPPON KAYAKU CO LTD",
+      "Ticker": "-",
+      "Identifier": "JP3694400007",
+      "Weight": "1.00078275",
+      "Market Value": "3400484.93",
+      "Shares Held": "253600",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "JPMorgan Chase Bank, National Association",
+      "Ticker": "-",
+      "Identifier": "CCTUSD__00110221",
+      "Weight": "-0.05787366",
+      "Market Value": "-196644.59",
+      "Shares Held": "1",
+      "Asset Category": "DFE"
+    },
+    {
+      "Name": "MANAGEMENT SOLUTIONS CO LTD",
+      "Ticker": "-",
+      "Identifier": "JP3869980007",
+      "Weight": "0.3492704",
+      "Market Value": "1186759.79",
+      "Shares Held": "120700",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "DREY INST PREF GOV MM-M",
+      "Ticker": "-",
+      "Identifier": "BYM4CH2D2",
+      "Weight": "0.54038533",
+      "Market Value": "1836134.93",
+      "Shares Held": "1836134.93",
+      "Asset Category": "STIV"
+    },
+    {
+      "Name": "PANASONIC HOLDINGS CORP",
+      "Ticker": "-",
+      "Identifier": "JP3866800000",
+      "Weight": "1.49521665",
+      "Market Value": "5080484.93",
+      "Shares Held": "177800",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "MS & AD INSURANCE GROUP HOLDINGS INC",
+      "Ticker": "-",
+      "Identifier": "JP3890310000",
+      "Weight": "1.54427743",
+      "Market Value": "5247184.9",
+      "Shares Held": "168200",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "DAIICHI LIFE GROUP INC",
+      "Ticker": "-",
+      "Identifier": "JP3476480003",
+      "Weight": "2.61555744",
+      "Market Value": "8887207.18",
+      "Shares Held": "744200",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "TOKIO MARINE HOLDINGS INC",
+      "Ticker": "-",
+      "Identifier": "JP3910660004",
+      "Weight": "4.06660611",
+      "Market Value": "13817617.02",
+      "Shares Held": "4039500",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "KEIHAN HOLDINGS CO LTD",
+      "Ticker": "-",
+      "Identifier": "JP3279400000",
+      "Weight": "0.21469843",
+      "Market Value": "729507.75",
+      "Shares Held": "36600",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "TRE HOLDINGS CORP",
+      "Ticker": "-",
+      "Identifier": "JP3538540000",
+      "Weight": "0.28237052",
+      "Market Value": "959445.7",
+      "Shares Held": "87500",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "CITIGROUP INC.",
+      "Ticker": "-",
+      "Identifier": "CCTUSD__00110216",
+      "Weight": "-0.05823251",
+      "Market Value": "-197863.91",
+      "Shares Held": "1",
+      "Asset Category": "DFE"
+    },
+    {
+      "Name": "DREYFUS TRSY OBLIG CASH M",
+      "Ticker": "-",
+      "Identifier": "X9USDDRET",
+      "Weight": "0.08070022",
+      "Market Value": "274205.26",
+      "Shares Held": "274205.26",
+      "Asset Category": "STIV"
+    },
+    {
+      "Name": "KIOXIA HOLDINGS CORP",
+      "Ticker": "-",
+      "Identifier": "JP3236330001",
+      "Weight": "6.557912",
+      "Market Value": "22282639.13",
+      "Shares Held": "193500",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "MAKITA CORP",
+      "Ticker": "-",
+      "Identifier": "JP3862400003",
+      "Weight": "0.30273754",
+      "Market Value": "1028649.25",
+      "Shares Held": "30400",
       "Asset Category": "EC"
     },
     {
       "Name": "AGC INC",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.912961242855",
-      "Market Value": "2558440.24",
-      "Shares Held": "59700.00000000",
+      "Identifier": "JP3112000009",
+      "Weight": "0.75023963",
+      "Market Value": "2549183.19",
+      "Shares Held": "69700",
       "Asset Category": "EC"
     },
     {
-      "Name": "KIOXIA HOLDINGS CORP",
-      "Ticker": "KXIAY",
-      "Identifier": "000000000",
-      "Weight": "7.009749315448",
-      "Market Value": "19643796.34",
-      "Shares Held": "35600.00000000",
+      "Name": "MEITO CO LTD",
+      "Ticker": "-",
+      "Identifier": "JP3920200007",
+      "Weight": "0.34979202",
+      "Market Value": "1188532.15",
+      "Shares Held": "56000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "TOLI CORP",
+      "Ticker": "-",
+      "Identifier": "JP3620600001",
+      "Weight": "0.29789634",
+      "Market Value": "1012199.7",
+      "Shares Held": "233900",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "KENKO MAYONNAISE COMPANY LTD",
+      "Ticker": "-",
+      "Identifier": "JP3281850002",
+      "Weight": "0.25959078",
+      "Market Value": "882044.1",
+      "Shares Held": "70000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SUMITOMO CHEMICAL COMPANY LTD",
+      "Ticker": "-",
+      "Identifier": "JP3401400001",
+      "Weight": "1.02272048",
+      "Market Value": "3475025.49",
+      "Shares Held": "941300",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SUMITOMO CORP",
+      "Ticker": "-",
+      "Identifier": "JP3404600003",
+      "Weight": "8.26293737",
+      "Market Value": "28076017.44",
+      "Shares Held": "2492500",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "TOYODA GOSEI COMPANY LTD",
+      "Ticker": "-",
+      "Identifier": "JP3634200004",
+      "Weight": "0.33163237",
+      "Market Value": "1126828.84",
+      "Shares Held": "170500",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "TSUBAKIMOTO CHAIN COMPANY",
+      "Ticker": "-",
+      "Identifier": "JP3535400000",
+      "Weight": "0.31320807",
+      "Market Value": "1064226.3",
+      "Shares Held": "63200",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "HANWA CO LTD",
+      "Ticker": "-",
+      "Identifier": "JP3777800008",
+      "Weight": "2.05805534",
+      "Market Value": "6992912.46",
+      "Shares Held": "581700",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SHIN-ETSU CHEMICAL COMPANY LTD",
+      "Ticker": "-",
+      "Identifier": "JP3371200001",
+      "Weight": "0.83510128",
+      "Market Value": "2837528.24",
+      "Shares Held": "75000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "STANDARD CHARTERED BANK",
+      "Ticker": "-",
+      "Identifier": "CCTUSD__00110534",
+      "Weight": "0.02252055",
+      "Market Value": "76520.9",
+      "Shares Held": "1",
+      "Asset Category": "DFE"
+    },
+    {
+      "Name": "T & D HOLDINGS INC",
+      "Ticker": "-",
+      "Identifier": "JP3539220008",
+      "Weight": "2.51469313",
+      "Market Value": "8544487.86",
+      "Shares Held": "275300",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "DEUTSCHE BANK AKTIENGESELLSCHAFT",
+      "Ticker": "-",
+      "Identifier": "CCTUSD__00110212",
+      "Weight": "-0.05790032",
+      "Market Value": "-196735.18",
+      "Shares Held": "1",
+      "Asset Category": "DFE"
+    },
+    {
+      "Name": "SYSMEX CORP",
+      "Ticker": "-",
+      "Identifier": "JP3351100007",
+      "Weight": "0.93404638",
+      "Market Value": "3173726.41",
+      "Shares Held": "270300",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "WisdomTree Treasury Money Market Digital Fund",
+      "Ticker": "-",
+      "Identifier": "BYM5QN7Q7",
+      "Weight": "1.11836239",
+      "Market Value": "3800000",
+      "Shares Held": "3800000",
+      "Asset Category": "STIV"
+    },
+    {
+      "Name": "FAST RETAILING COMPANY LTD",
+      "Ticker": "-",
+      "Identifier": "JP3802300008",
+      "Weight": "1.51297596",
+      "Market Value": "5140827.95",
+      "Shares Held": "11400",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "M UP HOLDINGS INC",
+      "Ticker": "-",
+      "Identifier": "JP3167310006",
+      "Weight": "0.37572487",
+      "Market Value": "1276647.47",
+      "Shares Held": "249200",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "ASAHI KASEI CORP",
+      "Ticker": "-",
+      "Identifier": "JP3111200006",
+      "Weight": "0.81956517",
+      "Market Value": "2784739.24",
+      "Shares Held": "264000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "KOMATSU LTD",
+      "Ticker": "-",
+      "Identifier": "JP3304200003",
+      "Weight": "0.836329",
+      "Market Value": "2841699.81",
+      "Shares Held": "58500",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "TOKYO OHKA KOGYO CO LTD",
+      "Ticker": "-",
+      "Identifier": "JP3571800006",
+      "Weight": "0.81502982",
+      "Market Value": "2769328.92",
+      "Shares Held": "50500",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "TOKYO TEKKO CO LTD",
+      "Ticker": "-",
+      "Identifier": "JP3584600005",
+      "Weight": "0.33810332",
+      "Market Value": "1148815.99",
+      "Shares Held": "89900",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SURUGA BANK LTD",
+      "Ticker": "-",
+      "Identifier": "JP3411000007",
+      "Weight": "0.40307368",
+      "Market Value": "1369573.93",
+      "Shares Held": "73200",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "AIDA ENGINEERING LTD",
+      "Ticker": "-",
+      "Identifier": "JP3102400003",
+      "Weight": "0.31491583",
+      "Market Value": "1070028.96",
+      "Shares Held": "138500",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "HOKUHOKU FINANCIAL GROUP INC",
+      "Ticker": "-",
+      "Identifier": "JP3842400008",
+      "Weight": "0.44689732",
+      "Market Value": "1518479.01",
+      "Shares Held": "261000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "B-LOT COMPANY LTD",
+      "Ticker": "-",
+      "Identifier": "JP3799770007",
+      "Weight": "0.3240193",
+      "Market Value": "1100960.96",
+      "Shares Held": "118900",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "MITSUBISHI GAS CHEMICAL CO INC",
+      "Ticker": "-",
+      "Identifier": "JP3896800004",
+      "Weight": "0.68962593",
+      "Market Value": "2343228.43",
+      "Shares Held": "94800",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "RIGAKU HOLDINGS CORP",
+      "Ticker": "-",
+      "Identifier": "JP3969750003",
+      "Weight": "1.18103689",
+      "Market Value": "4012957.01",
+      "Shares Held": "362400",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "JFE HOLDINGS INC",
+      "Ticker": "-",
+      "Identifier": "JP3386030005",
+      "Weight": "0.78125549",
+      "Market Value": "2654569.64",
+      "Shares Held": "236600",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "FERROTEC CORP",
+      "Ticker": "-",
+      "Identifier": "JP3802720007",
+      "Weight": "1.51147011",
+      "Market Value": "5135711.33",
+      "Shares Held": "75000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "HIDAY HIDAKA CORP",
+      "Ticker": "-",
+      "Identifier": "JP3765180009",
+      "Weight": "0.34225826",
+      "Market Value": "1162933.78",
+      "Shares Held": "63100",
       "Asset Category": "EC"
     }
   ]

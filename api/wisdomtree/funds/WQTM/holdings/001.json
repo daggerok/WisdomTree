@@ -2,7 +2,7 @@
   "ticker": "WQTM",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 49,
+  "totalRows": 51,
   "headers": [
     "Name",
     "Ticker",
@@ -14,444 +14,462 @@
   ],
   "rows": [
     {
-      "Name": "INTERNATIONAL BUSINESS MACHINES CORP",
-      "Ticker": "IBM",
-      "Identifier": "459200101",
-      "Weight": "3.553905672739",
-      "Market Value": "11676401.62",
-      "Shares Held": "41522.00000000",
+      "Name": "HORIZON QUANTUM HOLDINGS LTD",
+      "Ticker": "HQ",
+      "Identifier": "SGXZ31642911",
+      "Weight": "0.95680732",
+      "Market Value": "3370307.44",
+      "Shares Held": "226804",
       "Asset Category": "EC"
     },
     {
-      "Name": "ADVANCED MICRO DEVICES INC",
-      "Ticker": "AMD",
-      "Identifier": "007903107",
-      "Weight": "2.502916024109",
-      "Market Value": "8223361.96",
-      "Shares Held": "14156.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ASML HOLDING NV",
-      "Ticker": "ASML",
-      "Identifier": "000000000",
-      "Weight": "1.831792977238",
-      "Market Value": "6018378.78",
-      "Shares Held": "3058.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "XANADU QUANTUM TECHNOLOGIES LTD",
-      "Ticker": "XNDU",
-      "Identifier": "98390R102",
-      "Weight": "2.197793517135",
-      "Market Value": "7220878.14",
-      "Shares Held": "596274.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "LAM RESEARCH CORP",
-      "Ticker": "LRCX",
-      "Identifier": "512807306",
-      "Weight": "2.163278512566",
-      "Market Value": "7107478.66",
-      "Shares Held": "16402.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "KEYSIGHT TECHNOLOGIES INC",
-      "Ticker": "KEYS",
-      "Identifier": "49338L103",
-      "Weight": "1.444492737721",
-      "Market Value": "4745898.99",
-      "Shares Held": "13557.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ALPHABET INC",
-      "Ticker": "GOOGL",
-      "Identifier": "02079K305",
-      "Weight": "2.464435005142",
-      "Market Value": "8096932.09",
-      "Shares Held": "22657.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "HITACHI LTD",
-      "Ticker": "HTHIY",
-      "Identifier": "000000000",
-      "Weight": "1.979219369773",
-      "Market Value": "6502750.04",
-      "Shares Held": "236381.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "GLOBALFOUNDRIES INC",
-      "Ticker": "GFS",
-      "Identifier": "000000000",
-      "Weight": "1.66803424401",
-      "Market Value": "5480347.41",
-      "Shares Held": "66501.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LTD",
-      "Ticker": "TSM",
-      "Identifier": "000000000",
-      "Weight": "1.565758466067",
-      "Market Value": "5144319.06",
-      "Shares Held": "68000.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "NTT INC",
+      "Name": "STMICROELECTRONICS NV",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.991342342865",
-      "Market Value": "6542580.22",
-      "Shares Held": "7333330.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "NVIDIA CORP",
-      "Ticker": "NVDA",
-      "Identifier": "67066G104",
-      "Weight": "2.331156843536",
-      "Market Value": "7659045.02",
-      "Shares Held": "38278.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "CORNING INC",
-      "Ticker": "-",
-      "Identifier": "219350105",
-      "Weight": "1.813619940476",
-      "Market Value": "5958671.04",
-      "Shares Held": "23328.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "APPLIED MATERIALS INC",
-      "Ticker": "-",
-      "Identifier": "038222105",
-      "Weight": "2.450554647184",
-      "Market Value": "8051328",
-      "Shares Held": "11136.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "CREOTECH QUANTUM SA",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.334201129901",
-      "Market Value": "1098022",
-      "Shares Held": "13850.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "DELL TECHNOLOGIES INC",
-      "Ticker": "DELL",
-      "Identifier": "24703L202",
-      "Weight": "2.589669380656",
-      "Market Value": "8508391.2",
-      "Shares Held": "19720.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "INTEL CORP",
-      "Ticker": "INTC",
-      "Identifier": "458140100",
-      "Weight": "3.048856489515",
-      "Market Value": "10017056.2",
-      "Shares Held": "71740.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SES SA",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.734923022689",
-      "Market Value": "2414598.8",
-      "Shares Held": "294760.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "QUANTUM COMPUTING INC",
-      "Ticker": "QUBT",
-      "Identifier": "74766W108",
-      "Weight": "2.785098372036",
-      "Market Value": "9150475.6",
-      "Shares Held": "943348.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "NOKIA OYJ (NOKIA CORP)",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.835709653824",
-      "Market Value": "6031247.07",
-      "Shares Held": "456538.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SYNOPSYS INC",
-      "Ticker": "SNPS",
-      "Identifier": "871607107",
-      "Weight": "1.292111398325",
-      "Market Value": "4245248.19",
-      "Shares Held": "9517.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "RIGETTI COMPUTING INC",
-      "Ticker": "RGTI",
-      "Identifier": "76655K103",
-      "Weight": "5.143075524179",
-      "Market Value": "16897639.08",
-      "Shares Held": "874619.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "FORMFACTOR INC",
-      "Ticker": "FORM",
-      "Identifier": "346375108",
-      "Weight": "1.863173743266",
-      "Market Value": "6121480.68",
-      "Shares Held": "38276.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "WisdomTree Treasury Money Market Digital Fund",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "4.565497730035",
-      "Market Value": "15000000",
-      "Shares Held": "15000000.00000000",
-      "Asset Category": "STIV"
-    },
-    {
-      "Name": "CADENCE DESIGN SYSTEMS INC",
-      "Ticker": "CDNS",
-      "Identifier": "127387108",
-      "Weight": "1.576326564553",
-      "Market Value": "5179040.68",
-      "Shares Held": "13799.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SKYWATER TECHNOLOGY INC",
-      "Ticker": "-",
-      "Identifier": "83089J108",
-      "Weight": "1.437910553115",
-      "Market Value": "4724273.14",
-      "Shares Held": "135677.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "AELUMA INC",
-      "Ticker": "ALMU",
-      "Identifier": "00776X109",
-      "Weight": "0.431322804842",
-      "Market Value": "1417116.48",
-      "Shares Held": "64181.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "CISCO SYSTEMS INC",
-      "Ticker": "CSCO",
-      "Identifier": "17275R102",
-      "Weight": "2.161498863289",
-      "Market Value": "7101631.6",
-      "Shares Held": "60460.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "FUJITSU LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "2.496432070752",
-      "Market Value": "8202058.85",
-      "Shares Held": "410545.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "INFINEON TECHNOLOGIES AG",
-      "Ticker": "IFNNY",
-      "Identifier": "000000000",
-      "Weight": "1.744117697559",
-      "Market Value": "5730320.55",
-      "Shares Held": "61370.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SEALSQ CORP",
-      "Ticker": "LAES",
-      "Identifier": "000000000",
-      "Weight": "1.190959116325",
-      "Market Value": "3912911.1",
-      "Shares Held": "1242194.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "DREY INST PREF GOV MM-M",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "4.96684202191",
-      "Market Value": "16318621.7",
-      "Shares Held": "16318621.70000000",
-      "Asset Category": "STIV"
-    },
-    {
-      "Name": "COHERENT CORP",
-      "Ticker": "COHR",
-      "Identifier": "19247G107",
-      "Weight": "1.444243351973",
-      "Market Value": "4745079.63",
-      "Shares Held": "12029.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "NEC CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.999781969786",
-      "Market Value": "6570308.72",
-      "Shares Held": "272061.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "BTQ TECHNOLOGIES CORP",
-      "Ticker": "BTQ",
-      "Identifier": "055869101",
-      "Weight": "1.252647299863",
-      "Market Value": "4115588.4",
-      "Shares Held": "763560.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "AMAZON.COM INC",
-      "Ticker": "AMZN",
-      "Identifier": "023135106",
-      "Weight": "2.465001464708",
-      "Market Value": "8098793.2",
-      "Shares Held": "33980.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "QUANTUM EMOTION CORP",
-      "Ticker": "QNC",
-      "Identifier": "74767K103",
-      "Weight": "0.750315650028",
-      "Market Value": "2465171.47",
-      "Shares Held": "791281.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "QUANTINUUM INC",
-      "Ticker": "QNT",
-      "Identifier": "74768A104",
-      "Weight": "7.157092770673",
-      "Market Value": "23514717.98",
-      "Shares Held": "287677.00000000",
+      "Identifier": "NL0000226223",
+      "Weight": "1.51091182",
+      "Market Value": "5322113.7",
+      "Shares Held": "99991",
       "Asset Category": "EC"
     },
     {
       "Name": "INFLEQTION INC",
       "Ticker": "INFQ",
       "Identifier": "45676K103",
-      "Weight": "2.618571063154",
-      "Market Value": "8603348.04",
-      "Shares Held": "645897.00000000",
+      "Weight": "4.83231088",
+      "Market Value": "17021581.02",
+      "Shares Held": "1263666",
       "Asset Category": "EC"
     },
     {
-      "Name": "D-WAVE QUANTUM INC",
-      "Ticker": "QBTS",
-      "Identifier": "26740W109",
-      "Weight": "5.528441739723",
-      "Market Value": "18163764.61",
-      "Shares Held": "757139.00000000",
+      "Name": "KEYSIGHT TECHNOLOGIES INC",
+      "Ticker": "KEYS",
+      "Identifier": "49338L103",
+      "Weight": "1.75041313",
+      "Market Value": "6165745.48",
+      "Shares Held": "16937",
       "Asset Category": "EC"
     },
     {
-      "Name": "ARQIT QUANTUM INC",
-      "Ticker": "ARQQ",
-      "Identifier": "000000000",
-      "Weight": "0.89683410203",
-      "Market Value": "2946559.68",
-      "Shares Held": "99144.00000000",
+      "Name": "XANADU QUANTUM TECHNOLOGIES LTD",
+      "Ticker": "XNDU",
+      "Identifier": "98390R102",
+      "Weight": "1.95335493",
+      "Market Value": "6880598.12",
+      "Shares Held": "1502314",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "ADVANCED MICRO DEVICES INC",
+      "Ticker": "AMD",
+      "Identifier": "007903107",
+      "Weight": "1.37341791",
+      "Market Value": "4837798.08",
+      "Shares Held": "7908",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "AELUMA INC",
+      "Ticker": "ALMU",
+      "Identifier": "00776X109",
+      "Weight": "0.31280616",
+      "Market Value": "1101844.56",
+      "Shares Held": "89146",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "ALPHABET INC",
+      "Ticker": "GOOGL",
+      "Identifier": "02079K305",
+      "Weight": "2.84186149",
+      "Market Value": "10010319.44",
+      "Shares Held": "29093",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SK TELECOM CO LTD",
+      "Ticker": "-",
+      "Identifier": "KR7017670001",
+      "Weight": "2.19447441",
+      "Market Value": "7729929.81",
+      "Shares Held": "122225",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "DEUTSCHE TELEKOM AG",
+      "Ticker": "-",
+      "Identifier": "DE0005557508",
+      "Weight": "1.44703094",
+      "Market Value": "5097096.4",
+      "Shares Held": "171868",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SEALSQ CORP",
+      "Ticker": "LAES",
+      "Identifier": "VGG794831062",
+      "Weight": "0.99052217",
+      "Market Value": "3489066.36",
+      "Shares Held": "1491054",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "PASQAL HOLDING SA",
+      "Ticker": "PSQL",
+      "Identifier": "FR0014019QW4",
+      "Weight": "0.39963558",
+      "Market Value": "1407696.96",
+      "Shares Held": "221336",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "NXP SEMICONDUCTORS NV",
+      "Ticker": "NXPI",
+      "Identifier": "NL0009538784",
+      "Weight": "1.47678596",
+      "Market Value": "5201907",
+      "Shares Held": "21900",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "CREOTECH QUANTUM SA",
+      "Ticker": "-",
+      "Identifier": "PLCTHQM00018",
+      "Weight": "0.30553811",
+      "Market Value": "1076243.21",
+      "Shares Held": "17439",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "APPLIED MATERIALS INC",
+      "Ticker": "AMAT",
+      "Identifier": "038222105",
+      "Weight": "1.05166435",
+      "Market Value": "3704436.72",
+      "Shares Held": "7244",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "MICROSOFT CORP",
+      "Ticker": "MSFT",
+      "Identifier": "594918104",
+      "Weight": "3.32905435",
+      "Market Value": "11726432.7",
+      "Shares Held": "22863",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "DELL TECHNOLOGIES INC",
+      "Ticker": "DELL",
+      "Identifier": "24703L202",
+      "Weight": "1.23489667",
+      "Market Value": "4349863.7",
+      "Shares Held": "8086",
       "Asset Category": "EC"
     },
     {
       "Name": "CIENA CORP",
       "Ticker": "CIEN",
       "Identifier": "171779309",
-      "Weight": "1.228522990714",
-      "Market Value": "4036327.68",
-      "Shares Held": "8228.00000000",
+      "Weight": "0.98271244",
+      "Market Value": "3461556.98",
+      "Shares Held": "9839",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "FORMFACTOR INC",
+      "Ticker": "FORM",
+      "Identifier": "346375108",
+      "Weight": "1.26621708",
+      "Market Value": "4460188.32",
+      "Shares Held": "29872",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "CISCO SYSTEMS INC",
+      "Ticker": "CSCO",
+      "Identifier": "17275R102",
+      "Weight": "1.52434898",
+      "Market Value": "5369445.44",
+      "Shares Held": "49888",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "FUJIKURA LTD",
+      "Ticker": "-",
+      "Identifier": "JP3811000003",
+      "Weight": "1.02120391",
+      "Market Value": "3597141.31",
+      "Shares Held": "108200",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SYNOPSYS INC",
+      "Ticker": "SNPS",
+      "Identifier": "871607107",
+      "Weight": "1.60050243",
+      "Market Value": "5637692.28",
+      "Shares Held": "12962",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "RIGETTI COMPUTING INC",
+      "Ticker": "RGTI",
+      "Identifier": "76655K103",
+      "Weight": "5.61979125",
+      "Market Value": "19795442.48",
+      "Shares Held": "1257652",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "D-WAVE QUANTUM INC",
+      "Ticker": "QBTS",
+      "Identifier": "26740W109",
+      "Weight": "5.24628702",
+      "Market Value": "18479791.92",
+      "Shares Held": "1115256",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "DREYFUS TRSY OBLIG CASH M",
+      "Ticker": "-",
+      "Identifier": "X9USDDRET",
+      "Weight": "0.12049751",
+      "Market Value": "424446.64",
+      "Shares Held": "424446.64",
+      "Asset Category": "STIV"
+    },
+    {
+      "Name": "CORNING INC",
+      "Ticker": "GLW",
+      "Identifier": "219350105",
+      "Weight": "1.34424537",
+      "Market Value": "4735039.2",
+      "Shares Held": "30795",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "ULVAC INC",
+      "Ticker": "-",
+      "Identifier": "JP3126190002",
+      "Weight": "0.91715919",
+      "Market Value": "3230648.81",
+      "Shares Held": "64000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "HITACHI LTD",
+      "Ticker": "-",
+      "Identifier": "JP3788600009",
+      "Weight": "1.53494536",
+      "Market Value": "5406770.67",
+      "Shares Held": "154781",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "NTT INC",
+      "Ticker": "-",
+      "Identifier": "JP3735400008",
+      "Weight": "1.69421309",
+      "Market Value": "5967783.55",
+      "Shares Held": "5464730",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "FUJITSU LTD",
+      "Ticker": "-",
+      "Identifier": "JP3818000006",
+      "Weight": "3.67993567",
+      "Market Value": "12962395.17",
+      "Shares Held": "514745",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "LAM RESEARCH CORP",
+      "Ticker": "LRCX",
+      "Identifier": "512807306",
+      "Weight": "0.89130255",
+      "Market Value": "3139570.07",
+      "Shares Held": "9557",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "QUANTINUUM INC",
+      "Ticker": "QNT",
+      "Identifier": "74768A104",
+      "Weight": "6.31787915",
+      "Market Value": "22254423.3",
+      "Shares Held": "463055",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "DREY INST PREF GOV MM-M",
+      "Ticker": "-",
+      "Identifier": "BYM4CH2D2",
+      "Weight": "2.48469835",
+      "Market Value": "8752229.59",
+      "Shares Held": "8752229.59",
+      "Asset Category": "STIV"
+    },
+    {
+      "Name": "INFINEON TECHNOLOGIES AG",
+      "Ticker": "-",
+      "Identifier": "DE0006231004",
+      "Weight": "1.53715466",
+      "Market Value": "5414552.85",
+      "Shares Held": "80117",
       "Asset Category": "EC"
     },
     {
       "Name": "IONQ INC",
       "Ticker": "IONQ",
       "Identifier": "46222L108",
-      "Weight": "4.752790474861",
-      "Market Value": "15615352.66",
-      "Shares Held": "293191.00000000",
+      "Weight": "6.4561189",
+      "Market Value": "22741366.14",
+      "Shares Held": "518499",
       "Asset Category": "EC"
     },
     {
-      "Name": "SK TELECOM CO LTD",
-      "Ticker": "SKM",
-      "Identifier": "000000000",
-      "Weight": "1.75808558524",
-      "Market Value": "5776212.22",
-      "Shares Held": "101234.00000000",
+      "Name": "QUANTUM COMPUTING INC",
+      "Ticker": "QUBT",
+      "Identifier": "74766W108",
+      "Weight": "2.08467545",
+      "Market Value": "7343168.3",
+      "Shares Held": "869014",
       "Asset Category": "EC"
     },
     {
-      "Name": "DEUTSCHE TELEKOM AG",
-      "Ticker": "DTEGY",
-      "Identifier": "000000000",
-      "Weight": "1.805952734898",
-      "Market Value": "5933480.34",
-      "Shares Held": "217601.00000000",
+      "Name": "BTQ TECHNOLOGIES CORP",
+      "Ticker": "BTQ",
+      "Identifier": "055869101",
+      "Weight": "0.88115026",
+      "Market Value": "3103809.1",
+      "Shares Held": "1070279",
       "Asset Category": "EC"
     },
     {
-      "Name": "NXP SEMICONDUCTORS NV",
+      "Name": "AMAZON.COM INC",
+      "Ticker": "AMZN",
+      "Identifier": "023135106",
+      "Weight": "3.23330061",
+      "Market Value": "11389144.8",
+      "Shares Held": "45712",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "OXFORD INSTRUMENTS PLC",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.415024063016",
-      "Market Value": "4649079.29",
-      "Shares Held": "16543.00000000",
+      "Identifier": "GB0006650450",
+      "Weight": "1.12405888",
+      "Market Value": "3959442.95",
+      "Shares Held": "98692",
       "Asset Category": "EC"
     },
     {
-      "Name": "DREYFUS TRSY OBLIG CASH M",
+      "Name": "INTERNATIONAL BUSINESS MACHINES CORP",
+      "Ticker": "IBM",
+      "Identifier": "459200101",
+      "Weight": "4.95871704",
+      "Market Value": "17466840.6",
+      "Shares Held": "79420",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "WisdomTree Treasury Money Market Digital Fund",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.064333149862",
-      "Market Value": "211367.37",
-      "Shares Held": "211367.37000000",
+      "Identifier": "BYM5QN7Q7",
+      "Weight": "5.6210851",
+      "Market Value": "19800000",
+      "Shares Held": "19800000",
       "Asset Category": "STIV"
     },
     {
-      "Name": "MICROSOFT CORP",
-      "Ticker": "MSFT",
-      "Identifier": "594918104",
-      "Weight": "2.51729353129",
-      "Market Value": "8270599.44",
-      "Shares Held": "22172.00000000",
+      "Name": "QUANTUM EMOTION CORP",
+      "Ticker": "-",
+      "Identifier": "74767K103",
+      "Weight": "0.41195667",
+      "Market Value": "1451097.42",
+      "Shares Held": "976396",
       "Asset Category": "EC"
     },
     {
-      "Name": "STMICROELECTRONICS NV",
+      "Name": "S.O.I.T.E.C. SA",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.700522974158",
-      "Market Value": "5587089.54",
-      "Shares Held": "75741.00000000",
+      "Identifier": "FR0013227113",
+      "Weight": "1.27041679",
+      "Market Value": "4474981.6",
+      "Shares Held": "25263",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "INTEL CORP",
+      "Ticker": "INTC",
+      "Identifier": "458140100",
+      "Weight": "2.44856156",
+      "Market Value": "8624939.51",
+      "Shares Held": "71737",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "NEC CORP",
+      "Ticker": "-",
+      "Identifier": "JP3733000008",
+      "Weight": "0.76488721",
+      "Market Value": "2694278.16",
+      "Shares Held": "88961",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "NVIDIA CORP",
+      "Ticker": "NVDA",
+      "Identifier": "67066G104",
+      "Weight": "3.15230327",
+      "Market Value": "11103835.6",
+      "Shares Held": "48620",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "GLOBALFOUNDRIES INC",
+      "Ticker": "GFS",
+      "Identifier": "KYG393871085",
+      "Weight": "3.4514438",
+      "Market Value": "12157543.6",
+      "Shares Held": "253705",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "TDK CORP",
+      "Ticker": "-",
+      "Identifier": "JP3538800008",
+      "Weight": "0.99205018",
+      "Market Value": "3494448.72",
+      "Shares Held": "184200",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "NOKIA OYJ (NOKIA CORP)",
+      "Ticker": "-",
+      "Identifier": "FI0009000681",
+      "Weight": "1.5404909",
+      "Market Value": "5426304.58",
+      "Shares Held": "529635",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "IQM QUANTUM COMPUTERS OYJ",
+      "Ticker": "IQMX",
+      "Identifier": "462921107",
+      "Weight": "2.23925308",
+      "Market Value": "7887660.51",
+      "Shares Held": "760623",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "HAMAMATSU PHOTONICS KK",
+      "Ticker": "-",
+      "Identifier": "JP3771800004",
+      "Weight": "1.50415376",
+      "Market Value": "5298308.78",
+      "Shares Held": "353900",
       "Asset Category": "EC"
     }
   ]

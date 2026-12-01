@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/capital-efficient/gdmn",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/capital-efficient/gdmn",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Oct 31 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$61.45",
-    "value": 61.452,
-    "asOfDate": "Nov 27 2026"
+    "display": "$60.98",
+    "value": 60.98,
+    "asOfDate": "Nov 30 2026"
   },
   "marketPrice": {
-    "display": "$57.17",
-    "value": 57.17,
-    "asOfDate": "Nov 25 2026"
+    "display": "$61.77",
+    "value": 61.77,
+    "asOfDate": "Nov 27 2026"
   },
   "premiumDiscount": {
-    "display": "1.12%",
-    "value": 1.12
+    "display": "0.52%",
+    "value": 0.515
   },
   "aum": {
     "display": "$116.76 M",
@@ -241,8 +241,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1242,
-    "asOf": "Nov 27 2026",
+    "totalRows": 1243,
+    "asOf": "Nov 30 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

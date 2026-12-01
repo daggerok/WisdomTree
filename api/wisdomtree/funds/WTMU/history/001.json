@@ -2,7 +2,7 @@
   "ticker": "WTMU",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 416,
+  "totalRows": 417,
   "headers": [
     "Date",
     "Close",
@@ -2503,6 +2503,12 @@
     {
       "Date": "Nov 27 2026",
       "Close": "25.059999465942383",
+      "Adj Close": "25.06",
+      "Volume": "100"
+    },
+    {
+      "Date": "Nov 30 2026",
+      "Close": "25.05500030517578",
       "Adj Close": "25.06",
       "Volume": "100"
     }

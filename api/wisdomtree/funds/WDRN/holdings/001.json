@@ -2,7 +2,7 @@
   "ticker": "WDRN",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 64,
+  "totalRows": 58,
   "headers": [
     "Name",
     "Ticker",
@@ -16,577 +16,523 @@
     {
       "Name": "SENSATA TECHNOLOGIES HOLDING PLC",
       "Ticker": "ST",
-      "Identifier": "000000000",
-      "Weight": "0.727423456994",
-      "Market Value": "129232.18",
-      "Shares Held": "2707.00000000",
+      "Identifier": "GB00BFMBMT84",
+      "Weight": "0.79833359",
+      "Market Value": "145044.4",
+      "Shares Held": "3490",
       "Asset Category": "EC"
     },
     {
-      "Name": "HARMONIC DRIVE SYSTEMS INC",
+      "Name": "ROBOTIS CO LTD",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "3.755546558139",
-      "Market Value": "667200.74",
-      "Shares Held": "13920.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TESLA INC",
-      "Ticker": "TSLA",
-      "Identifier": "88160R101",
-      "Weight": "5.729296066571",
-      "Market Value": "1017852",
-      "Shares Held": "2420.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "NVIDIA CORP",
-      "Ticker": "NVDA",
-      "Identifier": "67066G104",
-      "Weight": "4.616575405841",
-      "Market Value": "820168.91",
-      "Shares Held": "4099.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "DOOSAN ROBOTICS INC",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.564902318291",
-      "Market Value": "278016.52",
-      "Shares Held": "4770.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ROCKWELL AUTOMATION INC",
-      "Ticker": "ROK",
-      "Identifier": "773903109",
-      "Weight": "1.811362489649",
-      "Market Value": "321802",
-      "Shares Held": "650.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "AEROVIRONMENT INC",
-      "Ticker": "AVAV",
-      "Identifier": "008073108",
-      "Weight": "1.876878467058",
-      "Market Value": "333441.4",
-      "Shares Held": "2020.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "KUBOTA CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.117959507275",
-      "Market Value": "198613.81",
-      "Shares Held": "12020.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TEXTRON INC",
-      "Ticker": "TXT",
-      "Identifier": "883203101",
-      "Weight": "1.729708149539",
-      "Market Value": "307295.5",
-      "Shares Held": "3350.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "NIDEC CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.64673569623",
-      "Market Value": "114897.4",
-      "Shares Held": "7060.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "BETA TECHNOLOGIES INC",
-      "Ticker": "BETA",
-      "Identifier": "086921103",
-      "Weight": "0.457081931154",
-      "Market Value": "81204",
-      "Shares Held": "4848.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "AURORA INNOVATION INC",
-      "Ticker": "AUR",
-      "Identifier": "051774107",
-      "Weight": "3.269585901928",
-      "Market Value": "580866.22",
-      "Shares Held": "85171.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "RAINBOW ROBOTICS INC",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.587671194657",
-      "Market Value": "282061.58",
-      "Shares Held": "842.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "DEERE & COMPANY",
-      "Ticker": "DE",
-      "Identifier": "244199105",
-      "Weight": "1.867383733149",
-      "Market Value": "331754.59",
-      "Shares Held": "523.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "NABTESCO CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.249204794012",
-      "Market Value": "221930.51",
-      "Shares Held": "7016.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "RED CAT HOLDINGS INC",
-      "Ticker": "RCAT",
-      "Identifier": "75644T100",
-      "Weight": "3.354744626905",
-      "Market Value": "595995.3",
-      "Shares Held": "55962.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "REGAL REXNORD CORP",
-      "Ticker": "RRX",
-      "Identifier": "758750103",
-      "Weight": "1.442621587798",
-      "Market Value": "256292.44",
-      "Shares Held": "1076.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "COGNEX CORP",
-      "Ticker": "CGNX",
-      "Identifier": "192422103",
-      "Weight": "0.744347826799",
-      "Market Value": "132238.92",
-      "Shares Held": "1826.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SCHAEFFLER AG",
-      "Ticker": "SCAFF",
-      "Identifier": "000000000",
-      "Weight": "1.613486327",
-      "Market Value": "286647.83",
-      "Shares Held": "29566.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "AMPRIUS TECHNOLOGIES INC",
-      "Ticker": "AMPX",
-      "Identifier": "03214Q108",
-      "Weight": "4.344126734776",
-      "Market Value": "771766.38",
-      "Shares Held": "55683.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "KAWASAKI HEAVY INDUSTRIES LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.475717177924",
-      "Market Value": "84514.69",
-      "Shares Held": "4700.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SIEMENS AG",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "2.605418229758",
-      "Market Value": "462871.9",
-      "Shares Held": "1440.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "DRAGANFLY INC",
-      "Ticker": "DPRO",
-      "Identifier": "26142Q304",
-      "Weight": "0.351087826232",
-      "Market Value": "62373.36",
-      "Shares Held": "11508.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "THUNDER TIGER CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.001021460248",
-      "Market Value": "181.47",
-      "Shares Held": "94.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "YASKAWA ELECTRIC CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.681684263767",
-      "Market Value": "298763.7",
-      "Shares Held": "6910.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "STMICROELECTRONICS NV",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.30482352127",
-      "Market Value": "231811.59",
-      "Shares Held": "3144.00000000",
+      "Identifier": "KR7108490004",
+      "Weight": "1.27817085",
+      "Market Value": "232223.13",
+      "Shares Held": "1099",
       "Asset Category": "EC"
     },
     {
       "Name": "MOOG INC",
       "Ticker": "MOG-A",
       "Identifier": "615394202",
-      "Weight": "1.984914929596",
-      "Market Value": "352634.88",
-      "Shares Held": "832.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "HYUNDAI MOTOR COMPANY",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "2.665228901091",
-      "Market Value": "473497.71",
-      "Shares Held": "1482.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "FANUC CORP",
-      "Ticker": "FANUF",
-      "Identifier": "000000000",
-      "Weight": "1.222701314428",
-      "Market Value": "217221.97",
-      "Shares Held": "4800.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "LIGHTPATH TECHNOLOGIES INC",
-      "Ticker": "LPTH",
-      "Identifier": "532257805",
-      "Weight": "0.893069331927",
-      "Market Value": "158660.4",
-      "Shares Held": "9704.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ELECTRO OPTIC SYSTEMS HOLDING LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.602052565802",
-      "Market Value": "106959.11",
-      "Shares Held": "14989.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "KRATOS DEFENSE & SECURITY SOLUTIONS INC",
-      "Ticker": "KTOS",
-      "Identifier": "50077B207",
-      "Weight": "1.619645540358",
-      "Market Value": "287742.06",
-      "Shares Held": "5771.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ONDAS INC",
-      "Ticker": "ONDS",
-      "Identifier": "68236H204",
-      "Weight": "2.762336971676",
-      "Market Value": "490749.68",
-      "Shares Held": "59557.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "RBC BEARINGS INC",
-      "Ticker": "RBC",
-      "Identifier": "75524B104",
-      "Weight": "1.366734977273",
-      "Market Value": "242810.62",
-      "Shares Held": "377.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SKF AB",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.058495458096",
-      "Market Value": "188049.58",
-      "Shares Held": "7315.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "UNUSUAL MACHINES INC",
-      "Ticker": "UMAC",
-      "Identifier": "91532F102",
-      "Weight": "2.516976669898",
-      "Market Value": "447159.6",
-      "Shares Held": "20052.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TELEDYNE TECHNOLOGIES INC",
-      "Ticker": "TDY",
-      "Identifier": "879360105",
-      "Weight": "2.060865708561",
-      "Market Value": "366128.1",
-      "Shares Held": "549.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "NOVANTA INC",
-      "Ticker": "NOVT",
-      "Identifier": "67000B104",
-      "Weight": "1.683061183402",
-      "Market Value": "299008.32",
-      "Shares Held": "1843.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "LEONARDO SPA",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.984626115327",
-      "Market Value": "352583.57",
-      "Shares Held": "6572.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "THUNDER TIGER CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.212951088809",
-      "Market Value": "215489.77",
-      "Shares Held": "40500.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "EXAIL TECHNOLOGIES SA",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.002443368714",
-      "Market Value": "178091.51",
-      "Shares Held": "1297.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SAMSARA INC",
-      "Ticker": "IOT",
-      "Identifier": "79589L106",
-      "Weight": "1.987338301398",
-      "Market Value": "353065.41",
-      "Shares Held": "10887.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SERVE ROBOTICS INC",
-      "Ticker": "-",
-      "Identifier": "81758H106",
-      "Weight": "0.307485934021",
-      "Market Value": "54627.16",
-      "Shares Held": "8302.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "NXP SEMICONDUCTORS NV",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.442660539167",
-      "Market Value": "256299.36",
-      "Shares Held": "912.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ELSIGHT LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.86894273017",
-      "Market Value": "154374.13",
-      "Shares Held": "31384.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "KRAKEN ROBOTICS INC",
-      "Ticker": "-",
-      "Identifier": "50077N102",
-      "Weight": "1.606736032247",
-      "Market Value": "285448.59",
-      "Shares Held": "63877.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TE CONNECTIVITY PLC",
-      "Ticker": "TEL",
-      "Identifier": "000000000",
-      "Weight": "0.346121470404",
-      "Market Value": "61491.05",
-      "Shares Held": "305.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "KEYENCE CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.407071863295",
-      "Market Value": "72319.34",
-      "Shares Held": "145.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "NEXT VISION STABILIZED SYS LTD",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "1.709995379568",
-      "Market Value": "303793.38",
-      "Shares Held": "3762.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "DRONESHIELD LTD",
-      "Ticker": "DRSHF",
-      "Identifier": "000000000",
-      "Weight": "1.54385765917",
-      "Market Value": "274277.78",
-      "Shares Held": "163594.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "MOBILEYE GLOBAL INC",
-      "Ticker": "MBLY",
-      "Identifier": "60741F104",
-      "Weight": "1.310028200937",
-      "Market Value": "232736.24",
-      "Shares Held": "24043.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "DAIHEN CORP",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.418840298933",
-      "Market Value": "74410.09",
-      "Shares Held": "670.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "DREYFUS TRSY OBLIG CASH M",
-      "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.135098094975",
-      "Market Value": "24001.18",
-      "Shares Held": "24001.18000000",
-      "Asset Category": "STIV"
-    },
-    {
-      "Name": "DAIFUKU CO LTD",
-      "Ticker": "DFKUY",
-      "Identifier": "000000000",
-      "Weight": "0.648988627649",
-      "Market Value": "115297.65",
-      "Shares Held": "2630.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "RICHTECH ROBOTICS INC",
-      "Ticker": "RR",
-      "Identifier": "765504105",
-      "Weight": "0.46507135226",
-      "Market Value": "82623.38",
-      "Shares Held": "39158.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SYMBOTIC INC",
-      "Ticker": "SYM",
-      "Identifier": "87151X101",
-      "Weight": "0.683646621351",
-      "Market Value": "121454.9",
-      "Shares Held": "2702.00000000",
+      "Weight": "1.93796319",
+      "Market Value": "352096.81",
+      "Shares Held": "923",
       "Asset Category": "EC"
     },
     {
       "Name": "OUSTER INC",
       "Ticker": "OUST",
       "Identifier": "68989M202",
-      "Weight": "1.814816552949",
-      "Market Value": "322415.64",
-      "Shares Held": "5157.00000000",
+      "Weight": "0.98294417",
+      "Market Value": "178585.18",
+      "Shares Held": "4427",
       "Asset Category": "EC"
     },
     {
-      "Name": "DASSAULT SYSTEMES SE",
+      "Name": "RENESAS ELECTRONICS CORP",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.480370909615",
-      "Market Value": "85341.46",
-      "Shares Held": "4190.00000000",
+      "Identifier": "JP3164720009",
+      "Weight": "2.08262611",
+      "Market Value": "378379.74",
+      "Shares Held": "17100",
       "Asset Category": "EC"
     },
     {
-      "Name": "ALLIENT INC",
-      "Ticker": "ALNT",
-      "Identifier": "019330109",
-      "Weight": "2.650054247042",
-      "Market Value": "470801.82",
-      "Shares Held": "4574.00000000",
+      "Name": "LIGHTPATH TECHNOLOGIES INC",
+      "Ticker": "LPTH",
+      "Identifier": "532257805",
+      "Weight": "0.60333298",
+      "Market Value": "109615.92",
+      "Shares Held": "10632",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "ELECTRO OPTIC SYSTEMS HOLDING LTD",
+      "Ticker": "-",
+      "Identifier": "AU000000EOS8",
+      "Weight": "1.45035408",
+      "Market Value": "263506.06",
+      "Shares Held": "33638",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "AMPRIUS TECHNOLOGIES INC",
+      "Ticker": "AMPX",
+      "Identifier": "03214Q108",
+      "Weight": "1.3128028",
+      "Market Value": "238515.2",
+      "Shares Held": "24640",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "DREYFUS TRSY OBLIG CASH M",
+      "Ticker": "-",
+      "Identifier": "X9USDDRET",
+      "Weight": "0.12926772",
+      "Market Value": "23485.87",
+      "Shares Held": "23485.87",
+      "Asset Category": "STIV"
+    },
+    {
+      "Name": "NVIDIA CORP",
+      "Ticker": "NVDA",
+      "Identifier": "67066G104",
+      "Weight": "5.56858982",
+      "Market Value": "1011723.4",
+      "Shares Held": "4430",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SWARMER INC",
+      "Ticker": "SWMR",
+      "Identifier": "86989Y109",
+      "Weight": "0.46350319",
+      "Market Value": "84211.09",
+      "Shares Held": "4723",
       "Asset Category": "EC"
     },
     {
       "Name": "TERADYNE INC",
       "Ticker": "TER",
       "Identifier": "880770102",
-      "Weight": "2.200542503183",
-      "Market Value": "390942.72",
-      "Shares Held": "808.00000000",
+      "Weight": "2.48466999",
+      "Market Value": "451424.66",
+      "Shares Held": "1126",
       "Asset Category": "EC"
     },
     {
-      "Name": "AIRO GROUP HOLDINGS INC",
-      "Ticker": "AIRO",
-      "Identifier": "009422106",
-      "Weight": "0.460602583283",
-      "Market Value": "81829.47",
-      "Shares Held": "11073.00000000",
+      "Name": "AEROVIRONMENT INC",
+      "Ticker": "AVAV",
+      "Identifier": "008073108",
+      "Weight": "1.22741144",
+      "Market Value": "223000.96",
+      "Shares Held": "1568",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "NOVANTA INC",
+      "Ticker": "NOVT",
+      "Identifier": "67000B104",
+      "Weight": "2.38778212",
+      "Market Value": "433821.69",
+      "Shares Held": "3051",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "KRAKEN ROBOTICS INC",
+      "Ticker": "-",
+      "Identifier": "50077N102",
+      "Weight": "1.17629834",
+      "Market Value": "213714.53",
+      "Shares Held": "69752",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "UNUSUAL MACHINES INC",
+      "Ticker": "UMAC",
+      "Identifier": "91532F102",
+      "Weight": "3.07596745",
+      "Market Value": "558853.92",
+      "Shares Held": "22829",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "NABTESCO CORP",
+      "Ticker": "-",
+      "Identifier": "JP3651210001",
+      "Weight": "2.19097712",
+      "Market Value": "398065.38",
+      "Shares Held": "12716",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "HYUNDAI MOBIS COMPANY LTD",
+      "Ticker": "-",
+      "Identifier": "KR7012330007",
+      "Weight": "0.82680104",
+      "Market Value": "150216.48",
+      "Shares Held": "554",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "REGAL REXNORD CORP",
+      "Ticker": "RRX",
+      "Identifier": "758750103",
+      "Weight": "1.51367266",
+      "Market Value": "275010.03",
+      "Shares Held": "1773",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "DASSAULT SYSTEMES SE",
+      "Ticker": "-",
+      "Identifier": "FR0014003TT8",
+      "Weight": "0.71069425",
+      "Market Value": "129121.74",
+      "Shares Held": "5548",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "ROCKWELL AUTOMATION INC",
+      "Ticker": "ROK",
+      "Identifier": "773903109",
+      "Weight": "1.71080394",
+      "Market Value": "310825.62",
+      "Shares Held": "714",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SAMSARA INC",
+      "Ticker": "IOT",
+      "Identifier": "79589L106",
+      "Weight": "2.98414069",
+      "Market Value": "542170.47",
+      "Shares Held": "14219",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "DAIFUKU CO LTD",
+      "Ticker": "-",
+      "Identifier": "JP3497400006",
+      "Weight": "0.88898215",
+      "Market Value": "161513.79",
+      "Shares Held": "4430",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "YASKAWA ELECTRIC CORP",
+      "Ticker": "-",
+      "Identifier": "JP3932000007",
+      "Weight": "1.57576714",
+      "Market Value": "286291.6",
+      "Shares Held": "9710",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "STMICROELECTRONICS NV",
+      "Ticker": "-",
+      "Identifier": "NL0000226223",
+      "Weight": "2.15211524",
+      "Market Value": "391004.8",
+      "Shares Held": "7343",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "AEVEX CORP",
+      "Ticker": "AVEX",
+      "Identifier": "00835T107",
+      "Weight": "1.21230697",
+      "Market Value": "220256.72",
+      "Shares Held": "14548",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "HYUNDAI MOTOR COMPANY",
+      "Ticker": "-",
+      "Identifier": "KR7005380001",
+      "Weight": "2.94761203",
+      "Market Value": "535533.8",
+      "Shares Held": "2101",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SYMBOTIC INC",
+      "Ticker": "SYM",
+      "Identifier": "87151X101",
+      "Weight": "1.41689086",
+      "Market Value": "257426.33",
+      "Shares Held": "6119",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "TELEDYNE TECHNOLOGIES INC",
+      "Ticker": "TDY",
+      "Identifier": "879360105",
+      "Weight": "1.51632403",
+      "Market Value": "275491.74",
+      "Shares Held": "454",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "LEONARDO SPA",
+      "Ticker": "-",
+      "Identifier": "IT0003856405",
+      "Weight": "2.35359264",
+      "Market Value": "427610.01",
+      "Shares Held": "7683",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SIEMENS AG",
+      "Ticker": "-",
+      "Identifier": "DE0007236101",
+      "Weight": "3.68242317",
+      "Market Value": "669037.19",
+      "Shares Held": "2138",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "DEERE & COMPANY",
+      "Ticker": "DE",
+      "Identifier": "244199105",
+      "Weight": "2.48388257",
+      "Market Value": "451281.6",
+      "Shares Held": "672",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "ALLIENT INC",
+      "Ticker": "ALNT",
+      "Identifier": "019330109",
+      "Weight": "1.15971058",
+      "Market Value": "210700.8",
+      "Shares Held": "1888",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "MOBILEYE GLOBAL INC",
+      "Ticker": "MBLY",
+      "Identifier": "60741F104",
+      "Weight": "1.09920199",
+      "Market Value": "199707.36",
+      "Shares Held": "27024",
       "Asset Category": "EC"
     },
     {
       "Name": "ALLEGRO MICROSYSTEMS INC",
       "Ticker": "ALGM",
       "Identifier": "01749D105",
-      "Weight": "2.215677023813",
-      "Market Value": "393631.48",
-      "Shares Held": "5654.00000000",
+      "Weight": "0.86191322",
+      "Market Value": "156595.8",
+      "Shares Held": "4308",
       "Asset Category": "EC"
     },
     {
       "Name": "INTUITIVE SURGICAL INC",
       "Ticker": "ISRG",
       "Identifier": "46120E602",
-      "Weight": "1.24458674898",
-      "Market Value": "221110.08",
-      "Shares Held": "556.00000000",
+      "Weight": "2.34554697",
+      "Market Value": "426148.24",
+      "Shares Held": "1048",
       "Asset Category": "EC"
     },
     {
-      "Name": "ROBOTIS CO LTD",
+      "Name": "SCHAEFFLER AG",
       "Ticker": "-",
-      "Identifier": "000000000",
-      "Weight": "0.458137896012",
-      "Market Value": "81391.6",
-      "Shares Held": "485.00000000",
+      "Identifier": "DE000SHA0100",
+      "Weight": "1.87152788",
+      "Market Value": "340026.58",
+      "Shares Held": "46848",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "FANUC CORP",
+      "Ticker": "-",
+      "Identifier": "JP3802400006",
+      "Weight": "1.49881742",
+      "Market Value": "272311.07",
+      "Shares Held": "7200",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "TESLA INC",
+      "Ticker": "TSLA",
+      "Identifier": "88160R101",
+      "Weight": "5.08534317",
+      "Market Value": "923925.24",
+      "Shares Held": "2604",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "KAWASAKI HEAVY INDUSTRIES LTD",
+      "Ticker": "-",
+      "Identifier": "JP3224200000",
+      "Weight": "1.19264811",
+      "Market Value": "216685.02",
+      "Shares Held": "14400",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "RAINBOW ROBOTICS INC",
+      "Ticker": "-",
+      "Identifier": "KR7277810008",
+      "Weight": "2.52592393",
+      "Market Value": "458919.84",
+      "Shares Held": "1486",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "ELSIGHT LTD",
+      "Ticker": "-",
+      "Identifier": "AU000000ELS4",
+      "Weight": "0.72393604",
+      "Market Value": "131527.56",
+      "Shares Held": "38981",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "THUNDER TIGER CORP",
+      "Ticker": "-",
+      "Identifier": "TW0008033002",
+      "Weight": "1.28527918",
+      "Market Value": "233514.6",
+      "Shares Held": "42594",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "TE CONNECTIVITY PLC",
+      "Ticker": "TEL",
+      "Identifier": "IE000IVNQZ81",
+      "Weight": "0.61923818",
+      "Market Value": "112505.64",
+      "Shares Held": "533",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "KUBOTA CORP",
+      "Ticker": "-",
+      "Identifier": "JP3266400005",
+      "Weight": "1.2603204",
+      "Market Value": "228979.99",
+      "Shares Held": "13020",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "QUALCOMM INC",
+      "Ticker": "QCOM",
+      "Identifier": "747525103",
+      "Weight": "1.24696342",
+      "Market Value": "226553.24",
+      "Shares Held": "1231",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "DAIHEN CORP",
+      "Ticker": "-",
+      "Identifier": "JP3497800007",
+      "Weight": "0.62395555",
+      "Market Value": "113362.71",
+      "Shares Held": "6750",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "ONDAS INC",
+      "Ticker": "ONDS",
+      "Identifier": "68236H204",
+      "Weight": "2.23223663",
+      "Market Value": "405561.57",
+      "Shares Held": "55329",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "HARMONIC DRIVE SYSTEMS INC",
+      "Ticker": "-",
+      "Identifier": "JP3765150002",
+      "Weight": "3.66999681",
+      "Market Value": "666779.52",
+      "Shares Held": "16320",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "KRATOS DEFENSE & SECURITY SOLUTIONS INC",
+      "Ticker": "KTOS",
+      "Identifier": "50077B207",
+      "Weight": "1.3458994",
+      "Market Value": "244528.32",
+      "Shares Held": "5728",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "NXP SEMICONDUCTORS NV",
+      "Ticker": "NXPI",
+      "Identifier": "NL0009538784",
+      "Weight": "1.92315627",
+      "Market Value": "349406.63",
+      "Shares Held": "1471",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "RED CAT HOLDINGS INC",
+      "Ticker": "RCAT",
+      "Identifier": "75644T100",
+      "Weight": "1.40564524",
+      "Market Value": "255383.18",
+      "Shares Held": "39533",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "NEXT VISION STABILIZED SYS LTD",
+      "Ticker": "-",
+      "Identifier": "IL0011765935",
+      "Weight": "1.38866856",
+      "Market Value": "252298.79",
+      "Shares Held": "3232",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "KEYENCE CORP",
+      "Ticker": "-",
+      "Identifier": "JP3236200006",
+      "Weight": "1.36722572",
+      "Market Value": "248402.97",
+      "Shares Held": "485",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "AURORA INNOVATION INC",
+      "Ticker": "AUR",
+      "Identifier": "051774107",
+      "Weight": "2.21214025",
+      "Market Value": "401910.38",
+      "Shares Held": "72547",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "DRONESHIELD LTD",
+      "Ticker": "-",
+      "Identifier": "AU000000DRO2",
+      "Weight": "0.85915024",
+      "Market Value": "156093.81",
+      "Shares Held": "131982",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "NIDEC CORP",
+      "Ticker": "-",
+      "Identifier": "JP3734800000",
+      "Weight": "0.94533562",
+      "Market Value": "171752.31",
+      "Shares Held": "11460",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "DOOSAN ROBOTICS INC",
+      "Ticker": "-",
+      "Identifier": "KR7454910001",
+      "Weight": "2.03560561",
+      "Market Value": "369836.87",
+      "Shares Held": "7297",
       "Asset Category": "EC"
     }
   ]

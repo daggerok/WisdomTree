@@ -11,7 +11,7 @@
     "holdingsDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/DIM",
-    "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-036246, report period 2026-06-30)",
+    "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-048693, report period 2026-09-30)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "WisdomTree official product page Recent Distributions table (4 most recent ex-dates; Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown) plus Yahoo Finance dividend events for 71 earlier ex-dates the official table does not cover (ex-date and total amount only)",
     "provider": "WisdomTree U.S. product catalog + official WisdomTree product page + SEC EDGAR Form N-PORT-P + Yahoo Finance public chart API"
@@ -30,9 +30,9 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$84.22",
-    "value": 84.218,
-    "asOfDate": "Nov 27 2026"
+    "display": "$84.27",
+    "value": 84.265,
+    "asOfDate": "Nov 30 2026"
   },
   "marketPrice": {
     "display": "$84.38",
@@ -916,10 +916,10 @@
       "holdings/003.json"
     ],
     "pageSize": 250,
-    "totalRows": 598,
-    "asOfDate": "2026-06-30",
-    "asOf": "Jun 30 2026",
-    "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-036246, report period 2026-06-30)"
+    "totalRows": 596,
+    "asOfDate": "2026-09-30",
+    "asOf": "Sep 30 2026",
+    "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-048693, report period 2026-09-30)"
   },
   "history": {
     "pages": [
@@ -931,8 +931,8 @@
       "history/006.json"
     ],
     "pageSize": 1000,
-    "totalRows": 5145,
-    "asOf": "Nov 27 2026",
+    "totalRows": 5146,
+    "asOf": "Nov 30 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

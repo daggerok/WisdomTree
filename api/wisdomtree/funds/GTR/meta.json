@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/alternative/gtr",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/alternative/gtr",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Oct 31 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$26.24",
-    "value": 26.236,
-    "asOfDate": "Nov 27 2026"
+    "display": "$26.41",
+    "value": 26.412,
+    "asOfDate": "Nov 30 2026"
   },
   "marketPrice": {
-    "display": "$25.87",
-    "value": 25.87,
-    "asOfDate": "Nov 25 2026"
+    "display": "$26.25",
+    "value": 26.25,
+    "asOfDate": "Nov 27 2026"
   },
   "premiumDiscount": {
-    "display": "-0.09%",
-    "value": -0.094
+    "display": "0.05%",
+    "value": 0.054
   },
   "aum": {
     "display": "$70.18 M",
@@ -311,8 +311,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1291,
-    "asOf": "Nov 27 2026",
+    "totalRows": 1292,
+    "asOf": "Nov 30 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

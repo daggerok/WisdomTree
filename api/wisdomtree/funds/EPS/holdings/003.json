@@ -2,7 +2,7 @@
   "ticker": "EPS",
   "page": 3,
   "pageSize": 250,
-  "totalRows": 506,
+  "totalRows": 505,
   "headers": [
     "Name",
     "Ticker",
@@ -14,57 +14,48 @@
   ],
   "rows": [
     {
-      "Name": "WESTERN DIGITAL CORP",
-      "Ticker": "WDC",
-      "Identifier": "958102105",
-      "Weight": "0.51613593503",
-      "Market Value": "8151983.36",
-      "Shares Held": "12763.00000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "BLOCK INC",
-      "Ticker": "XYZ",
-      "Identifier": "852234103",
-      "Weight": "0.051299407394",
-      "Market Value": "810236",
-      "Shares Held": "10661.00000000",
+      "Name": "WILLIS TOWERS WATSON PLC",
+      "Ticker": "WTW",
+      "Identifier": "IE00BDB6Q211",
+      "Weight": "0.03788338",
+      "Market Value": "624882.64",
+      "Shares Held": "2168",
       "Asset Category": "EC"
     },
     {
       "Name": "CASEY'S GENERAL STORES INC",
       "Ticker": "CASY",
       "Identifier": "147528103",
-      "Weight": "0.018115724506",
-      "Market Value": "286124.4",
-      "Shares Held": "360.00000000",
+      "Weight": "0.01353781",
+      "Market Value": "223304.82",
+      "Shares Held": "367",
       "Asset Category": "EC"
     },
     {
-      "Name": "EOG RESOURCES INC",
-      "Ticker": "EOG",
-      "Identifier": "26875P101",
-      "Weight": "0.220662266965",
-      "Market Value": "3485196.45",
-      "Shares Held": "26865.00000000",
+      "Name": "NRG ENERGY INC",
+      "Ticker": "NRG",
+      "Identifier": "629377508",
+      "Weight": "0.02538698",
+      "Market Value": "418755.7",
+      "Shares Held": "4378",
       "Asset Category": "EC"
     },
     {
-      "Name": "HEWLETT PACKARD ENTERPRISE COMPANY",
-      "Ticker": "HPE",
-      "Identifier": "42824C109",
-      "Weight": "0.262992683653",
-      "Market Value": "4153773.91",
-      "Shares Held": "92081.00000000",
+      "Name": "APPLIED MATERIALS INC",
+      "Ticker": "AMAT",
+      "Identifier": "038222105",
+      "Weight": "0.5871837",
+      "Market Value": "9685537.2",
+      "Shares Held": "18940",
       "Asset Category": "EC"
     },
     {
       "Name": "SHERWIN-WILLIAMS COMPANY (THE)",
       "Ticker": "SHW",
       "Identifier": "824348106",
-      "Weight": "0.091299780882",
-      "Market Value": "1442012.16",
-      "Shares Held": "4188.00000000",
+      "Weight": "0.08344904",
+      "Market Value": "1376483.66",
+      "Shares Held": "4258",
       "Asset Category": "EC"
     }
   ]

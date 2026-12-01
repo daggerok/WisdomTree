@@ -2,7 +2,7 @@
   "ticker": "EMMF",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2086,
+  "totalRows": 2087,
   "headers": [
     "Date",
     "Close",
@@ -525,6 +525,12 @@
       "Close": "32.279998779296875",
       "Adj Close": "32.28",
       "Volume": "27500"
+    },
+    {
+      "Date": "Nov 30 2026",
+      "Close": "33.31999969482422",
+      "Adj Close": "33.32",
+      "Volume": "109700"
     }
   ]
 }

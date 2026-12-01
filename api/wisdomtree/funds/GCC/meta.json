@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/alternative/gcc",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/alternative/gcc",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Oct 31 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$17.67",
-    "value": 17.669,
-    "asOfDate": "Nov 27 2026"
+    "display": "$17.56",
+    "value": 17.562,
+    "asOfDate": "Nov 30 2026"
   },
   "marketPrice": {
-    "display": "$17.47",
-    "value": 17.47,
-    "asOfDate": "Nov 25 2026"
+    "display": "$17.65",
+    "value": 17.65,
+    "asOfDate": "Nov 27 2026"
   },
   "premiumDiscount": {
-    "display": "0.99%",
-    "value": 0.986
+    "display": "-0.11%",
+    "value": -0.106
   },
   "aum": {
     "display": "$177.57 M",
@@ -75,8 +75,8 @@
       "yr3Text": "18.46%",
       "yr5": 11.71,
       "yr5Text": "11.71%",
-      "yr10": 6.38,
-      "yr10Text": "6.38%",
+      "yr10": 6.48,
+      "yr10Text": "6.48%",
       "sinceInception": 13.93,
       "sinceInceptionText": "13.93%",
       "navReturns": {
@@ -254,8 +254,8 @@
       "history/005.json"
     ],
     "pageSize": 1000,
-    "totalRows": 4742,
-    "asOf": "Nov 27 2026",
+    "totalRows": 4743,
+    "asOf": "Nov 30 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

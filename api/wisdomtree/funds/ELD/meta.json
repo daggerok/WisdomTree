@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/eld",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/eld",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Oct 31 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,9 +30,9 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$27.04",
-    "value": 27.038,
-    "asOfDate": "Nov 27 2026"
+    "display": "$27.03",
+    "value": 27.029,
+    "asOfDate": "Nov 30 2026"
   },
   "marketPrice": {
     "display": "$26.84",
@@ -55,8 +55,8 @@
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 6.48,
-    "secYield": 6.91,
-    "secYieldText": "6.91%",
+    "secYield": 6.95,
+    "secYieldText": "6.95%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -2084,8 +2084,8 @@
       "history/005.json"
     ],
     "pageSize": 1000,
-    "totalRows": 4102,
-    "asOf": "Nov 27 2026",
+    "totalRows": 4103,
+    "asOf": "Nov 30 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

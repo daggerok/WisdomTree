@@ -2,7 +2,7 @@
   "ticker": "QIG",
   "page": 3,
   "pageSize": 250,
-  "totalRows": 504,
+  "totalRows": 511,
   "headers": [
     "Name",
     "Ticker",
@@ -16,48 +16,125 @@
   ],
   "rows": [
     {
-      "Name": "UNITEDHEALTH GROUP INC",
-      "Ticker": "UNH",
-      "Identifier": "91324PER9",
-      "Weight": "0.144654549888",
-      "Market Value": "25671.02",
-      "Shares Held": "25000.00000000",
+      "Name": "CITIZENS FINANCIAL GROUP INC",
+      "Ticker": "-",
+      "Identifier": "174610AT2",
+      "Weight": "0.22373508",
+      "Market Value": "37698.54",
+      "Shares Held": "41000",
       "Asset Category": "DBT",
-      "Coupon": "5.35000000",
-      "Maturity": "2033-02-15"
+      "Coupon": "3.25",
+      "Maturity": "2030-04-30"
+    },
+    {
+      "Name": "DELL INTERNATIONAL LLC / EMC CORP",
+      "Ticker": "-",
+      "Identifier": "24703DBF7",
+      "Weight": "0.03322571",
+      "Market Value": "5598.41",
+      "Shares Held": "8000",
+      "Asset Category": "DBT",
+      "Coupon": "3.375",
+      "Maturity": "2041-12-15"
+    },
+    {
+      "Name": "CITIGROUP INC",
+      "Ticker": "-",
+      "Identifier": "172967LW9",
+      "Weight": "0.21536831",
+      "Market Value": "36288.77",
+      "Shares Held": "37000",
+      "Asset Category": "DBT",
+      "Coupon": "4.075",
+      "Maturity": "2029-04-23"
+    },
+    {
+      "Name": "CIGNA GROUP (THE)",
+      "Ticker": "-",
+      "Identifier": "125523CQ1",
+      "Weight": "0.04437717",
+      "Market Value": "7477.39",
+      "Shares Held": "12000",
+      "Asset Category": "DBT",
+      "Coupon": "3.4",
+      "Maturity": "2051-03-15"
+    },
+    {
+      "Name": "MPLX LP",
+      "Ticker": "-",
+      "Identifier": "55336VAR1",
+      "Weight": "0.1574261",
+      "Market Value": "26525.72",
+      "Shares Held": "27000",
+      "Asset Category": "DBT",
+      "Coupon": "4",
+      "Maturity": "2028-03-15"
+    },
+    {
+      "Name": "ANHEUSER-BUSCH COMPANIES LLC / ANHEUSER-BUSCH INBEV WORLDWIDE INC",
+      "Ticker": "-",
+      "Identifier": "03522AAH3",
+      "Weight": "0.09745797",
+      "Market Value": "16421.31",
+      "Shares Held": "18000",
+      "Asset Category": "DBT",
+      "Coupon": "4.7",
+      "Maturity": "2036-02-01"
+    },
+    {
+      "Name": "ENTERPRISE PRODUCTS OPERATING LLC",
+      "Ticker": "-",
+      "Identifier": "29379VBX0",
+      "Weight": "0.33848851",
+      "Market Value": "57034.07",
+      "Shares Held": "62000",
+      "Asset Category": "DBT",
+      "Coupon": "2.8",
+      "Maturity": "2030-01-31"
+    },
+    {
+      "Name": "META PLATFORMS INC",
+      "Ticker": "-",
+      "Identifier": "30303MAH5",
+      "Weight": "0.24325041",
+      "Market Value": "40986.8",
+      "Shares Held": "44000",
+      "Asset Category": "DBT",
+      "Coupon": "5.25",
+      "Maturity": "2036-05-15"
+    },
+    {
+      "Name": "AT&T INC",
+      "Ticker": "-",
+      "Identifier": "00206RLJ9",
+      "Weight": "0.45967922",
+      "Market Value": "77454.26",
+      "Shares Held": "135000",
+      "Asset Category": "DBT",
+      "Coupon": "3.55",
+      "Maturity": "2055-09-15"
     },
     {
       "Name": "MOODY'S CORP",
       "Ticker": "-",
       "Identifier": "615369AE5",
-      "Weight": "0.181092805957",
-      "Market Value": "32137.51",
-      "Shares Held": "34000.00000000",
+      "Weight": "0.17534548",
+      "Market Value": "29545.07",
+      "Shares Held": "34000",
       "Asset Category": "DBT",
-      "Coupon": "5.25000000",
+      "Coupon": "5.25",
       "Maturity": "2044-07-15"
     },
     {
-      "Name": "INTERNATIONAL PAPER COMPANY",
+      "Name": "BERKSHIRE HATHAWAY ENERGY COMPANY",
       "Ticker": "-",
-      "Identifier": "460146CK7",
-      "Weight": "0.014586594838",
-      "Market Value": "2588.6",
-      "Shares Held": "3000.00000000",
+      "Identifier": "59562VAM9",
+      "Weight": "0.08905684",
+      "Market Value": "15005.75",
+      "Shares Held": "15000",
       "Asset Category": "DBT",
-      "Coupon": "4.80000000",
-      "Maturity": "2044-06-15"
-    },
-    {
-      "Name": "MPLX LP",
-      "Ticker": "MPLX",
-      "Identifier": "55336VAR1",
-      "Weight": "0.150696722509",
-      "Market Value": "26743.29",
-      "Shares Held": "27000.00000000",
-      "Asset Category": "DBT",
-      "Coupon": "4.00000000",
-      "Maturity": "2028-03-15"
+      "Coupon": "6.125",
+      "Maturity": "2036-04-01"
     }
   ]
 }

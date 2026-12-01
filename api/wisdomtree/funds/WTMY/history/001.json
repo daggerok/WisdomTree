@@ -2,7 +2,7 @@
   "ticker": "WTMY",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 416,
+  "totalRows": 417,
   "headers": [
     "Date",
     "Close",
@@ -2505,6 +2505,12 @@
       "Close": "24.510000228881836",
       "Adj Close": "24.51",
       "Volume": "200"
+    },
+    {
+      "Date": "Nov 30 2026",
+      "Close": "24.4950008392334",
+      "Adj Close": "24.5",
+      "Volume": "600"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "NTSI",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1387,
+  "totalRows": 1388,
   "headers": [
     "Date",
     "Close",
@@ -2331,6 +2331,12 @@
       "Close": "45.334999084472656",
       "Adj Close": "45.33",
       "Volume": "43000"
+    },
+    {
+      "Date": "Nov 30 2026",
+      "Close": "45.34000015258789",
+      "Adj Close": "45.34",
+      "Volume": "11300"
     }
   ]
 }
