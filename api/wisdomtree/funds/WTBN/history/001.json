@@ -2,7 +2,7 @@
   "ticker": "WTBN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 739,
+  "totalRows": 740,
   "headers": [
     "Date",
     "Close",
@@ -4443,6 +4443,12 @@
       "Close": "24.084999084472656",
       "Adj Close": "24.08",
       "Volume": "11200"
+    },
+    {
+      "Date": "Dec 02 2026",
+      "Close": "24.045799255371094",
+      "Adj Close": "24.05",
+      "Volume": "6687"
     }
   ]
 }

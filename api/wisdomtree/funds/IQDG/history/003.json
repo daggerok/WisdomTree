@@ -2,7 +2,7 @@
   "ticker": "IQDG",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2679,
+  "totalRows": 2680,
   "headers": [
     "Date",
     "Close",
@@ -4083,6 +4083,12 @@
       "Close": "41.369998931884766",
       "Adj Close": "41.37",
       "Volume": "70300"
+    },
+    {
+      "Date": "Dec 02 2026",
+      "Close": "41.66999816894531",
+      "Adj Close": "41.67",
+      "Volume": "64706"
     }
   ]
 }

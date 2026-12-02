@@ -2,7 +2,7 @@
   "ticker": "XC",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1052,
+  "totalRows": 1053,
   "headers": [
     "Date",
     "Close",
@@ -321,6 +321,12 @@
       "Close": "31",
       "Adj Close": "31",
       "Volume": "43200"
+    },
+    {
+      "Date": "Dec 02 2026",
+      "Close": "30.790000915527344",
+      "Adj Close": "30.79",
+      "Volume": "48446"
     }
   ]
 }

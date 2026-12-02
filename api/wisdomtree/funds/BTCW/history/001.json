@@ -2,7 +2,7 @@
   "ticker": "BTCW",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 725,
+  "totalRows": 726,
   "headers": [
     "Date",
     "Close",
@@ -4359,6 +4359,12 @@
       "Close": "63.810001373291016",
       "Adj Close": "63.81",
       "Volume": "7800"
+    },
+    {
+      "Date": "Dec 02 2026",
+      "Close": "62.88999938964844",
+      "Adj Close": "62.89",
+      "Volume": "10319"
     }
   ]
 }

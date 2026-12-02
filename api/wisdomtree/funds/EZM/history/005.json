@@ -2,7 +2,7 @@
   "ticker": "EZM",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4975,
+  "totalRows": 4976,
   "headers": [
     "Date",
     "Close",
@@ -5859,6 +5859,12 @@
       "Close": "74.4800033569336",
       "Adj Close": "74.48",
       "Volume": "164600"
+    },
+    {
+      "Date": "Dec 02 2026",
+      "Close": "74.7499008178711",
+      "Adj Close": "74.75",
+      "Volume": "14235"
     }
   ]
 }

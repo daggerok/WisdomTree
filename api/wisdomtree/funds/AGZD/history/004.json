@@ -2,7 +2,7 @@
   "ticker": "AGZD",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3257,
+  "totalRows": 3258,
   "headers": [
     "Date",
     "Close",
@@ -1551,6 +1551,12 @@
       "Close": "22.5",
       "Adj Close": "22.5",
       "Volume": "228100"
+    },
+    {
+      "Date": "Dec 02 2026",
+      "Close": "22.559099197387695",
+      "Adj Close": "22.56",
+      "Volume": "107565"
     }
   ]
 }
