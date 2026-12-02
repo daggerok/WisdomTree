@@ -50,8 +50,8 @@
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 1.82,
-    "dividendYieldText": "1.82%",
+    "dividendYield": 1.8,
+    "dividendYieldText": "1.80%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 0.33,
@@ -768,8 +768,8 @@
       "history/005.json"
     ],
     "pageSize": 1000,
-    "totalRows": 4245,
-    "asOf": "Dec 01 2026",
+    "totalRows": 4244,
+    "asOf": "Nov 30 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

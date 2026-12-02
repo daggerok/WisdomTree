@@ -2,7 +2,7 @@
   "ticker": "AIVI",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5147,
+  "totalRows": 5146,
   "headers": [
     "Date",
     "Close",
@@ -885,12 +885,6 @@
       "Close": "56.65999984741211",
       "Adj Close": "56.66",
       "Volume": "1100"
-    },
-    {
-      "Date": "Dec 01 2026",
-      "Close": "57.02069854736328",
-      "Adj Close": "57.02",
-      "Volume": "235"
     }
   ]
 }

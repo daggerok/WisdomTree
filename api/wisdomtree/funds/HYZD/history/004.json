@@ -2,7 +2,7 @@
   "ticker": "HYZD",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3257,
+  "totalRows": 3256,
   "headers": [
     "Date",
     "Close",
@@ -1545,12 +1545,6 @@
       "Close": "22.030000686645508",
       "Adj Close": "22.03",
       "Volume": "147300"
-    },
-    {
-      "Date": "Dec 01 2026",
-      "Close": "22.059999465942383",
-      "Adj Close": "22.06",
-      "Volume": "29627"
     }
   ]
 }

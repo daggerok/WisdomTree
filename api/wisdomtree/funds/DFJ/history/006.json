@@ -2,7 +2,7 @@
   "ticker": "DFJ",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5147,
+  "totalRows": 5146,
   "headers": [
     "Date",
     "Close",
@@ -885,12 +885,6 @@
       "Close": "106.69000244140625",
       "Adj Close": "106.69",
       "Volume": "7100"
-    },
-    {
-      "Date": "Dec 01 2026",
-      "Close": "107.59040069580078",
-      "Adj Close": "107.59",
-      "Volume": "1617"
     }
   ]
 }

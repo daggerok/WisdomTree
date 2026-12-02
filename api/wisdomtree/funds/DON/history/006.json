@@ -2,7 +2,7 @@
   "ticker": "DON",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5147,
+  "totalRows": 5146,
   "headers": [
     "Date",
     "Close",
@@ -885,12 +885,6 @@
       "Close": "57.060001373291016",
       "Adj Close": "57.06",
       "Volume": "708300"
-    },
-    {
-      "Date": "Dec 01 2026",
-      "Close": "57.290000915527344",
-      "Adj Close": "57.29",
-      "Volume": "88964"
     }
   ]
 }
