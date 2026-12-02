@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/megatrends/wdrn",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/megatrends/wdrn",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Oct 31 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,23 +30,23 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$21.38",
-    "value": 21.38,
-    "asOfDate": "Nov 30 2026"
+    "display": "$21.96",
+    "value": 21.957,
+    "asOfDate": "Dec 01 2026"
   },
   "marketPrice": {
-    "display": "$21.46",
-    "value": 21.459,
-    "asOfDate": "Nov 30 2026"
+    "display": "$22.11",
+    "value": 22.108,
+    "asOfDate": "Dec 01 2026"
   },
   "premiumDiscount": {
-    "display": "0.37%",
-    "value": 0.366
+    "display": "0.68%",
+    "value": 0.683
   },
   "aum": {
-    "display": "$14.97 M",
-    "value": 14966049,
-    "asOfDate": "Nov 30 2026",
+    "display": "$15.37 M",
+    "value": 15369596,
+    "asOfDate": "Dec 01 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -143,8 +143,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 138,
-    "asOf": "Nov 30 2026",
+    "totalRows": 139,
+    "asOf": "Dec 01 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

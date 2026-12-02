@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/alternative/wtpi",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/alternative/wtpi",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Oct 31 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,33 +30,33 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$31.21",
-    "value": 31.208,
-    "asOfDate": "Nov 30 2026"
+    "display": "$31.43",
+    "value": 31.434,
+    "asOfDate": "Dec 01 2026"
   },
   "marketPrice": {
-    "display": "$31.11",
-    "value": 31.11,
-    "asOfDate": "Nov 27 2026"
+    "display": "$31.41",
+    "value": 31.41,
+    "asOfDate": "Dec 01 2026"
   },
   "premiumDiscount": {
-    "display": "0.10%",
-    "value": 0.103
+    "display": "-0.08%",
+    "value": -0.076
   },
   "aum": {
-    "display": "$547.70 M",
-    "value": 547702080,
-    "asOfDate": "Nov 30 2026",
+    "display": "$551.66 M",
+    "value": 551664128,
+    "asOfDate": "Dec 01 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 10.46,
-    "dividendYieldText": "10.46%",
+    "dividendYield": 10.39,
+    "dividendYieldText": "10.39%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 11.64,
-    "secYield": 3.87,
-    "secYieldText": "3.87%",
+    "distributionRate": 11.44,
+    "secYield": 3.9,
+    "secYieldText": "3.90%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {

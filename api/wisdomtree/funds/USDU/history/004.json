@@ -2,7 +2,7 @@
   "ticker": "USDU",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3256,
+  "totalRows": 3257,
   "headers": [
     "Date",
     "Close",
@@ -1545,6 +1545,12 @@
       "Close": "27.81999969482422",
       "Adj Close": "27.82",
       "Volume": "532200"
+    },
+    {
+      "Date": "Dec 01 2026",
+      "Close": "27.850000381469727",
+      "Adj Close": "27.85",
+      "Volume": "1753900"
     }
   ]
 }

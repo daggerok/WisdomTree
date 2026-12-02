@@ -2,7 +2,7 @@
   "ticker": "DGRW",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3402,
+  "totalRows": 3403,
   "headers": [
     "Date",
     "Close",
@@ -2421,6 +2421,12 @@
       "Close": "94.93000030517578",
       "Adj Close": "94.93",
       "Volume": "899300"
+    },
+    {
+      "Date": "Dec 01 2026",
+      "Close": "95.56999969482422",
+      "Adj Close": "95.57",
+      "Volume": "636600"
     }
   ]
 }
