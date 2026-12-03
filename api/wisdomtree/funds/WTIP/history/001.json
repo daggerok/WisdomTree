@@ -2,7 +2,7 @@
   "ticker": "WTIP",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 367,
+  "totalRows": 368,
   "headers": [
     "Date",
     "Close",
@@ -2210,7 +2210,13 @@
       "Date": "Dec 02 2026",
       "Close": "32.03499984741211",
       "Adj Close": "32.03",
-      "Volume": "1225"
+      "Volume": "1200"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "31.81999969482422",
+      "Adj Close": "31.82",
+      "Volume": "633"
     }
   ]
 }

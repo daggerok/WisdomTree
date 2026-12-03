@@ -2,7 +2,7 @@
   "ticker": "DTD",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5148,
+  "totalRows": 5149,
   "headers": [
     "Date",
     "Close",
@@ -897,6 +897,12 @@
       "Close": "94.94999694824219",
       "Adj Close": "94.95",
       "Volume": "25700"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "94.70020294189453",
+      "Adj Close": "94.7",
+      "Volume": "8097"
     }
   ]
 }

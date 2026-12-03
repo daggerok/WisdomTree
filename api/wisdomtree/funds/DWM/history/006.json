@@ -2,7 +2,7 @@
   "ticker": "DWM",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5148,
+  "totalRows": 5149,
   "headers": [
     "Date",
     "Close",
@@ -894,9 +894,15 @@
     },
     {
       "Date": "Dec 02 2026",
-      "Close": "72.26229858398438",
+      "Close": "72.26000213623047",
       "Adj Close": "72.26",
-      "Volume": "11705"
+      "Volume": "11700"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "72.11000061035156",
+      "Adj Close": "72.11",
+      "Volume": "6595"
     }
   ]
 }

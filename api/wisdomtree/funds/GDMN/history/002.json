@@ -2,7 +2,7 @@
   "ticker": "GDMN",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1245,
+  "totalRows": 1246,
   "headers": [
     "Date",
     "Close",
@@ -1478,7 +1478,13 @@
       "Date": "Dec 02 2026",
       "Close": "62.41999816894531",
       "Adj Close": "62.42",
-      "Volume": "50189"
+      "Volume": "50200"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "64.7300033569336",
+      "Adj Close": "64.73",
+      "Volume": "31660"
     }
   ]
 }

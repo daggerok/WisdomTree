@@ -2,7 +2,7 @@
   "ticker": "DLS",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5148,
+  "totalRows": 5149,
   "headers": [
     "Date",
     "Close",
@@ -896,7 +896,13 @@
       "Date": "Dec 02 2026",
       "Close": "83.08999633789062",
       "Adj Close": "83.09",
-      "Volume": "14103"
+      "Volume": "14100"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "83.00460052490234",
+      "Adj Close": "83",
+      "Volume": "4853"
     }
   ]
 }

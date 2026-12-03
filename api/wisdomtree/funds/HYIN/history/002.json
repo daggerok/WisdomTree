@@ -2,7 +2,7 @@
   "ticker": "HYIN",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1401,
+  "totalRows": 1402,
   "headers": [
     "Date",
     "Close",
@@ -2412,9 +2412,15 @@
     },
     {
       "Date": "Dec 02 2026",
-      "Close": "11.502799987792969",
+      "Close": "11.503000259399414",
       "Adj Close": "11.5",
-      "Volume": "16510"
+      "Volume": "16500"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "11.369999885559082",
+      "Adj Close": "11.37",
+      "Volume": "13161"
     }
   ]
 }
