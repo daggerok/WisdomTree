@@ -2,7 +2,7 @@
   "ticker": "GDE",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1183,
+  "totalRows": 1185,
   "headers": [
     "Date",
     "Close",
@@ -1107,6 +1107,18 @@
       "Close": "47.130001068115234",
       "Adj Close": "47.13",
       "Volume": "143600"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "48",
+      "Adj Close": "48",
+      "Volume": "42900"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "48.150001525878906",
+      "Adj Close": "48.15",
+      "Volume": "62960"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "QIG",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2666,
+  "totalRows": 2668,
   "headers": [
     "Date",
     "Close",
@@ -4005,6 +4005,18 @@
       "Close": "42.505001068115234",
       "Adj Close": "42.51",
       "Volume": "2200"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "42.54499816894531",
+      "Adj Close": "42.54",
+      "Volume": "300"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "42.66059875488281",
+      "Adj Close": "42.66",
+      "Volume": "1039"
     }
   ]
 }

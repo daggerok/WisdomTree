@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/usfr",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/usfr",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Oct 31 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$50.39",
-    "value": 50.393,
-    "asOfDate": "Nov 30 2026"
+    "display": "$50.41",
+    "value": 50.413,
+    "asOfDate": "Dec 03 2026"
   },
   "marketPrice": {
-    "display": "$50.40",
-    "value": 50.4,
-    "asOfDate": "Nov 30 2026"
+    "display": "$50.41",
+    "value": 50.41,
+    "asOfDate": "Dec 03 2026"
   },
   "premiumDiscount": {
-    "display": "0.01%",
-    "value": 0.013
+    "display": "-0.01%",
+    "value": -0.005
   },
   "aum": {
     "display": "$22.40 B",
@@ -55,8 +55,8 @@
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 3.9,
-    "secYield": 4.01,
-    "secYieldText": "4.01%",
+    "secYield": 4.04,
+    "secYieldText": "4.04%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -1347,8 +1347,8 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3227,
-    "asOf": "Dec 02 2026",
+    "totalRows": 3229,
+    "asOf": "Dec 04 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

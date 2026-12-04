@@ -2,7 +2,7 @@
   "ticker": "USSH",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 684,
+  "totalRows": 685,
   "headers": [
     "Date",
     "Close",
@@ -4112,7 +4112,13 @@
       "Date": "Dec 03 2026",
       "Close": "49.76499938964844",
       "Adj Close": "49.76",
-      "Volume": "4076"
+      "Volume": "4100"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "49.834999084472656",
+      "Adj Close": "49.83",
+      "Volume": "1438"
     }
   ]
 }

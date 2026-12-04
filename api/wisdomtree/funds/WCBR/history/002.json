@@ -2,7 +2,7 @@
   "ticker": "WCBR",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1469,
+  "totalRows": 1471,
   "headers": [
     "Date",
     "Close",
@@ -2823,6 +2823,18 @@
       "Close": "48.52000045776367",
       "Adj Close": "48.52",
       "Volume": "193500"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "53.97999954223633",
+      "Adj Close": "53.98",
+      "Volume": "346800"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "54.90999984741211",
+      "Adj Close": "54.91",
+      "Volume": "301910"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "ELD",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4105,
+  "totalRows": 4107,
   "headers": [
     "Date",
     "Close",
@@ -639,6 +639,18 @@
       "Close": "26.979999542236328",
       "Adj Close": "26.98",
       "Volume": "12000"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "26.81999969482422",
+      "Adj Close": "26.82",
+      "Volume": "29200"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "26.829999923706055",
+      "Adj Close": "26.83",
+      "Volume": "17113"
     }
   ]
 }

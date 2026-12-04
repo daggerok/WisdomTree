@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/ezm",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/ezm",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Oct 31 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$74.19",
-    "value": 74.188,
-    "asOfDate": "Nov 30 2026"
+    "display": "$74.97",
+    "value": 74.965,
+    "asOfDate": "Dec 03 2026"
   },
   "marketPrice": {
-    "display": "$74.42",
-    "value": 74.415,
-    "asOfDate": "Nov 27 2026"
+    "display": "$74.87",
+    "value": 74.87,
+    "asOfDate": "Dec 03 2026"
   },
   "premiumDiscount": {
-    "display": "-0.08%",
-    "value": -0.077
+    "display": "-0.13%",
+    "value": -0.127
   },
   "aum": {
     "display": "$939.26 M",
@@ -54,9 +54,9 @@
     "dividendYieldText": "1.21%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 1.2,
-    "secYield": 1.24,
-    "secYieldText": "1.24%",
+    "distributionRate": 1.17,
+    "secYield": 1.18,
+    "secYieldText": "1.18%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -980,8 +980,8 @@
       "history/005.json"
     ],
     "pageSize": 1000,
-    "totalRows": 4977,
-    "asOf": "Dec 03 2026",
+    "totalRows": 4978,
+    "asOf": "Dec 04 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

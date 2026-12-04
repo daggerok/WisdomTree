@@ -2,7 +2,7 @@
   "ticker": "IHDG",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3163,
+  "totalRows": 3165,
   "headers": [
     "Date",
     "Close",
@@ -987,6 +987,18 @@
       "Close": "52.810001373291016",
       "Adj Close": "52.81",
       "Volume": "69100"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "53.15999984741211",
+      "Adj Close": "53.16",
+      "Volume": "49400"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "52.959999084472656",
+      "Adj Close": "52.96",
+      "Volume": "63762"
     }
   ]
 }

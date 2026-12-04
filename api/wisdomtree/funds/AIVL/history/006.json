@@ -2,7 +2,7 @@
   "ticker": "AIVL",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5148,
+  "totalRows": 5150,
   "headers": [
     "Date",
     "Close",
@@ -897,6 +897,18 @@
       "Close": "134.8000030517578",
       "Adj Close": "134.8",
       "Volume": "6100"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "134.1999969482422",
+      "Adj Close": "134.2",
+      "Volume": "1100"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "134.16900634765625",
+      "Adj Close": "134.17",
+      "Volume": "2483"
     }
   ]
 }
