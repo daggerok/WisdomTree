@@ -2,7 +2,7 @@
   "ticker": "NTSE",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1392,
+  "totalRows": 1391,
   "headers": [
     "Date",
     "Close",
@@ -2355,12 +2355,6 @@
       "Close": "41.2599983215332",
       "Adj Close": "41.26",
       "Volume": "2500"
-    },
-    {
-      "Date": "Dec 03 2026",
-      "Close": "41.579898834228516",
-      "Adj Close": "41.58",
-      "Volume": "697"
     }
   ]
 }

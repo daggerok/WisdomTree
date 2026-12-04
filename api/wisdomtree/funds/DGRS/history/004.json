@@ -2,7 +2,7 @@
   "ticker": "DGRS",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3361,
+  "totalRows": 3360,
   "headers": [
     "Date",
     "Close",
@@ -2169,12 +2169,6 @@
       "Close": "57.13999938964844",
       "Adj Close": "57.14",
       "Volume": "24200"
-    },
-    {
-      "Date": "Dec 03 2026",
-      "Close": "56.93656921386719",
-      "Adj Close": "56.94",
-      "Volume": "4591"
     }
   ]
 }

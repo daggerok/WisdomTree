@@ -2,7 +2,7 @@
   "ticker": "NTSX",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2096,
+  "totalRows": 2095,
   "headers": [
     "Date",
     "Close",
@@ -579,12 +579,6 @@
       "Close": "57.34000015258789",
       "Adj Close": "57.34",
       "Volume": "38500"
-    },
-    {
-      "Date": "Dec 03 2026",
-      "Close": "57.29999923706055",
-      "Adj Close": "57.3",
-      "Volume": "11873"
     }
   ]
 }

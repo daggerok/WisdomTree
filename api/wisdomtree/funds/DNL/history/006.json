@@ -2,7 +2,7 @@
   "ticker": "DNL",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5149,
+  "totalRows": 5148,
   "headers": [
     "Date",
     "Close",
@@ -897,12 +897,6 @@
       "Close": "42.040000915527344",
       "Adj Close": "42.04",
       "Volume": "23800"
-    },
-    {
-      "Date": "Dec 03 2026",
-      "Close": "42.70750045776367",
-      "Adj Close": "42.71",
-      "Volume": "31238"
     }
   ]
 }

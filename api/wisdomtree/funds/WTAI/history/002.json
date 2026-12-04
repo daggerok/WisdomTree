@@ -2,7 +2,7 @@
   "ticker": "WTAI",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1251,
+  "totalRows": 1250,
   "headers": [
     "Date",
     "Close",
@@ -1509,12 +1509,6 @@
       "Close": "32.81999969482422",
       "Adj Close": "32.82",
       "Volume": "97900"
-    },
-    {
-      "Date": "Dec 03 2026",
-      "Close": "34.15999984741211",
-      "Adj Close": "34.16",
-      "Volume": "101235"
     }
   ]
 }
