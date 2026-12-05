@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/aggy",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/aggy",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Oct 31 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$41.55",
-    "value": 41.546,
-    "asOfDate": "Dec 03 2026"
+    "display": "$41.69",
+    "value": 41.691,
+    "asOfDate": "Dec 04 2026"
   },
   "marketPrice": {
-    "display": "$41.52",
-    "value": 41.52,
-    "asOfDate": "Dec 02 2026"
+    "display": "$41.53",
+    "value": 41.535,
+    "asOfDate": "Dec 03 2026"
   },
   "premiumDiscount": {
-    "display": "0.01%",
-    "value": 0.014
+    "display": "-0.03%",
+    "value": -0.028
   },
   "aum": {
     "display": "$876.13 M",
@@ -55,8 +55,8 @@
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 4.77,
-    "secYield": 5.41,
-    "secYieldText": "5.41%",
+    "secYield": 5.42,
+    "secYieldText": "5.42%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {

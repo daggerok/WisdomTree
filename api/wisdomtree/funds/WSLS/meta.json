@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/capital-efficient/wsls",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/capital-efficient/wsls",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Oct 31 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$23.40",
-    "value": 23.402,
-    "asOfDate": "Nov 27 2026"
+    "display": "$23.73",
+    "value": 23.732,
+    "asOfDate": "Dec 04 2026"
   },
   "marketPrice": {
-    "display": "$22.91",
-    "value": 22.91,
-    "asOfDate": "Nov 25 2026"
+    "display": "$23.70",
+    "value": 23.7,
+    "asOfDate": "Dec 04 2026"
   },
   "premiumDiscount": {
-    "display": "0.01%",
-    "value": 0.009
+    "display": "-0.13%",
+    "value": -0.134
   },
   "aum": {
     "display": "$3.57 M",
@@ -55,16 +55,16 @@
     "dividendYieldBasis": null,
     "dividendYieldKind": "indicated (latest distribution x inferred frequency / market price)",
     "distributionRate": null,
-    "secYield": 3.39,
-    "secYieldText": "3.39%",
+    "secYield": 3.29,
+    "secYieldText": "3.29%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
     "derivedFrom": "WisdomTree product-page Market Price Returns where published; Yahoo adjusted market-price closes for missing values. navReturns and indexReturns come from the same official Total Returns table with no non-official fallback (indexReturns is the benchmark index, not the fund itself).",
     "monthEnd": {
       "asOfDate": "Oct 31 2026",
-      "mo1": -7.73,
-      "mo1Text": "-7.73%",
+      "mo1": -4.82,
+      "mo1Text": "-4.82%",
       "qtd": null,
       "qtdText": "—",
       "ytd": null,
@@ -147,8 +147,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 38,
-    "asOf": "Dec 03 2026",
+    "totalRows": 39,
+    "asOf": "Dec 04 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
