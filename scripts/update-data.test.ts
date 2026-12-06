@@ -582,6 +582,11 @@ describe('pipeline', () => {
     // QQQ are read once per run, none for an unselected fund; a HISTORY_RANGE window is no full chart, the blocks ask for their own
     const chartTickers = (from: number) => s.calls.slice(from).filter((call) => /finance\.yahoo\.com/.test(call.url)).map((call) => /chart\/(\w+)\?/.exec(call.url)![1]).sort();
     expect(chartTickers(0)).toEqual(['AAA', 'BBB', 'CCC', 'QQQ', 'SPY']);
+    // ranges.json (shared price-ranges block) from the same full chart (the requests above, no extra one)
+    const ranges = JSON.parse(readFileSync(join(s.dir, 'api/wisdomtree/ranges.json'), 'utf8'));
+    expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, ['AAA', 'BBB', 'CCC']]);
+    // the mock's 400 rising daily closes (100 + 0.1 per day) from 2025-08-22 to 2026-09-25 cover 1W to 1Y, 2Y and longer are null; the highest close of every covered window is the last one
+    expect(ranges.ranges.AAA).toEqual({ asOf: '2026-09-25', close: 139.9, since: '2025-08-22', low: [139.2, 136.8, 130.7, 121.5, 103.4, null, null, null, null], high: [139.9, 139.9, 139.9, 139.9, 139.9, null, null, null, null] });
     let seen = s.calls.length;
     await s.run({ TICKERS: 'AAA' });
     expect(chartTickers(seen)).toEqual(['AAA', 'QQQ', 'SPY']);
@@ -665,6 +670,7 @@ describe('pipeline 2', () => {
     const s = new Scenario();
     await s.run();
     s.backdate();
+    expect(s.files().some((path) => path.endsWith('/ranges.json'))).toBe(true); // its bytes and mtime are in the zero-diff check below
     const before = s.files().map((path) => readFileSync(path, 'utf8'));
     await s.run();
     expect(s.touched()).toEqual([]);
@@ -703,6 +709,7 @@ describe('pipeline 2', () => {
     const s = new Scenario();
     await s.run();
     const before = s.meta('AAA');
+    const ranges = readFileSync(join(s.dir, 'api/wisdomtree/ranges.json'), 'utf8');
     expect(s.index().funds[0].metrics.returnsBasis).toBe(RETURNS_BASIS_OFFICIAL);
     const base = s.handler;
     // the proxy answers a verification page (HTTP 200) for the product pages, Yahoo is fine
@@ -718,6 +725,7 @@ describe('pipeline 2', () => {
     const row = s.index().funds.find((f: any) => f.ticker === 'AAA');
     expect([row.metrics.returnsBasis, row.metrics.performanceAsOf, row.metrics.secYield]).toEqual([RETURNS_BASIS_OFFICIAL, '2026-08-31', 3.68]);
     expect([row.metrics.dividendYield, row.metrics.dividendYieldBasis]).toEqual([4.72, 'official-trailing-12m']);
+    expect(readFileSync(join(s.dir, 'api/wisdomtree/ranges.json'), 'utf8')).toBe(ranges);
   });
 
   test('a partial product page (proxy dropped sections) keeps the published official sections; a full page missing a field is an honest null', async () => {
