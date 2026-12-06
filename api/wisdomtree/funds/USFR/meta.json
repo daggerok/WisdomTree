@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/usfr",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/usfr",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Oct 31 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,23 +30,23 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$50.41",
-    "value": 50.413,
-    "asOfDate": "Dec 03 2026"
+    "display": "$50.42",
+    "value": 50.417,
+    "asOfDate": "Dec 04 2026"
   },
   "marketPrice": {
-    "display": "$50.41",
-    "value": 50.41,
-    "asOfDate": "Dec 03 2026"
+    "display": "$50.42",
+    "value": 50.42,
+    "asOfDate": "Dec 04 2026"
   },
   "premiumDiscount": {
-    "display": "-0.01%",
-    "value": -0.005
+    "display": "0.01%",
+    "value": 0.006
   },
   "aum": {
-    "display": "$22.40 B",
-    "value": 22397274112,
-    "asOfDate": "Dec 01 2026",
+    "display": "$22.44 B",
+    "value": 22440871936,
+    "asOfDate": "Dec 04 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {

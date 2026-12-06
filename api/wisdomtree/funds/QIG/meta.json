@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/qig",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/qig",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Oct 31 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,28 +30,28 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$42.46",
-    "value": 42.462,
-    "asOfDate": "Dec 03 2026"
+    "display": "$42.59",
+    "value": 42.587,
+    "asOfDate": "Dec 04 2026"
   },
   "marketPrice": {
-    "display": "$42.55",
-    "value": 42.545,
-    "asOfDate": "Dec 03 2026"
+    "display": "$42.66",
+    "value": 42.661,
+    "asOfDate": "Dec 04 2026"
   },
   "premiumDiscount": {
-    "display": "0.19%",
-    "value": 0.194
+    "display": "0.17%",
+    "value": 0.172
   },
   "aum": {
-    "display": "$16.97 M",
-    "value": 16968334,
-    "asOfDate": "Dec 01 2026",
+    "display": "$17.03 M",
+    "value": 17034956,
+    "asOfDate": "Dec 04 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 5.15,
-    "dividendYieldText": "5.15%",
+    "dividendYield": 5.13,
+    "dividendYieldText": "5.13%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 5.09,
