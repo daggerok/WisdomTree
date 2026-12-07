@@ -2,7 +2,7 @@
   "ticker": "DTH",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5150,
+  "totalRows": 5151,
   "headers": [
     "Date",
     "Close",
@@ -909,6 +909,12 @@
       "Close": "55",
       "Adj Close": "55",
       "Volume": "21200"
+    },
+    {
+      "Date": "Dec 07 2026",
+      "Close": "55.415000915527344",
+      "Adj Close": "55.42",
+      "Volume": "15312"
     }
   ]
 }

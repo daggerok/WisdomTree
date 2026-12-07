@@ -2,7 +2,7 @@
   "ticker": "DHS",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5150,
+  "totalRows": 5151,
   "headers": [
     "Date",
     "Close",
@@ -909,6 +909,12 @@
       "Close": "117.6500015258789",
       "Adj Close": "117.65",
       "Volume": "50900"
+    },
+    {
+      "Date": "Dec 07 2026",
+      "Close": "116.79000091552734",
+      "Adj Close": "116.79",
+      "Volume": "36228"
     }
   ]
 }

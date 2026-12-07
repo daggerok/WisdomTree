@@ -2,7 +2,7 @@
   "ticker": "WTLS",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 219,
+  "totalRows": 220,
   "headers": [
     "Date",
     "Close",
@@ -1323,6 +1323,12 @@
       "Close": "58.02799987792969",
       "Adj Close": "58.03",
       "Volume": "1500"
+    },
+    {
+      "Date": "Dec 07 2026",
+      "Close": "57.11000061035156",
+      "Adj Close": "57.11",
+      "Volume": "16460"
     }
   ]
 }

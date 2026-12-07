@@ -2,7 +2,7 @@
   "ticker": "GCC",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4747,
+  "totalRows": 4748,
   "headers": [
     "Date",
     "Close",
@@ -4491,6 +4491,12 @@
       "Close": "17.56999969482422",
       "Adj Close": "17.57",
       "Volume": "118100"
+    },
+    {
+      "Date": "Dec 07 2026",
+      "Close": "17.344999313354492",
+      "Adj Close": "17.34",
+      "Volume": "45643"
     }
   ]
 }

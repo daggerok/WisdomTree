@@ -2,7 +2,7 @@
   "ticker": "DFE",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5150,
+  "totalRows": 5151,
   "headers": [
     "Date",
     "Close",
@@ -909,6 +909,12 @@
       "Close": "72.44999694824219",
       "Adj Close": "72.45",
       "Volume": "7600"
+    },
+    {
+      "Date": "Dec 07 2026",
+      "Close": "73.14099884033203",
+      "Adj Close": "73.14",
+      "Volume": "18448"
     }
   ]
 }

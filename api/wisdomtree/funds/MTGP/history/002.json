@@ -2,7 +2,7 @@
   "ticker": "MTGP",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1758,
+  "totalRows": 1759,
   "headers": [
     "Date",
     "Close",
@@ -4557,6 +4557,12 @@
       "Close": "42.56999969482422",
       "Adj Close": "42.57",
       "Volume": "8700"
+    },
+    {
+      "Date": "Dec 07 2026",
+      "Close": "42.58000183105469",
+      "Adj Close": "42.58",
+      "Volume": "3594"
     }
   ]
 }
