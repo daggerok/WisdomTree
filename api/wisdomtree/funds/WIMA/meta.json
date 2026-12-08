@@ -6,8 +6,8 @@
   "source": {
     "fundPage": "https://wisdomtree.com/us/products/equity/wima",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/wima",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
-    "productPageAsOf": "Oct 31 2026",
+    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/WIMA",
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$40.07",
-    "value": 40.066,
-    "asOfDate": "Dec 03 2026"
+    "display": "$40.08",
+    "value": 40.082,
+    "asOfDate": "Dec 07 2026"
   },
   "marketPrice": {
-    "display": "$40.24",
-    "value": 40.24,
-    "asOfDate": "Dec 02 2026"
+    "display": "$40.23",
+    "value": 40.235,
+    "asOfDate": "Dec 04 2026"
   },
   "premiumDiscount": {
-    "display": "0.44%",
-    "value": 0.443
+    "display": "0.39%",
+    "value": 0.387
   },
   "aum": {
     "display": "$126.25 M",
@@ -62,11 +62,11 @@
   "returns": {
     "derivedFrom": "WisdomTree product-page Market Price Returns where published; Yahoo adjusted market-price closes for missing values. navReturns and indexReturns come from the same official Total Returns table with no non-official fallback (indexReturns is the benchmark index, not the fund itself).",
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -0.21,
-      "mo1Text": "-0.21%",
-      "qtd": -1.73,
-      "qtdText": "-1.73%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -4.49,
+      "mo1Text": "-4.49%",
+      "qtd": -7.59,
+      "qtdText": "-7.59%",
       "ytd": null,
       "ytdText": "—",
       "yr1": null,
@@ -80,10 +80,10 @@
       "sinceInception": null,
       "sinceInceptionText": "—",
       "navReturns": {
-        "mo1": -0.62,
-        "mo1Text": "-0.62%",
-        "qtd": -1.72,
-        "qtdText": "-1.72%",
+        "mo1": -4.69,
+        "mo1Text": "-4.69%",
+        "qtd": -7.93,
+        "qtdText": "-7.93%",
         "ytd": null,
         "ytdText": "—",
         "yr1": null,
