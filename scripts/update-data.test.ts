@@ -587,6 +587,10 @@ describe('pipeline', () => {
     expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, ['AAA', 'BBB', 'CCC']]);
     // the mock's 400 rising daily closes (100 + 0.1 per day) from 2025-08-22 to 2026-09-25 cover 1W to 1Y, 2Y and longer are null; the highest close of every covered window is the last one
     expect(ranges.ranges.AAA).toEqual({ asOf: '2026-09-25', close: 139.9, since: '2025-08-22', low: [139.2, 136.8, 130.7, 121.5, 103.4, null, null, null, null], high: [139.9, 139.9, 139.9, 139.9, 139.9, null, null, null, null] });
+    const candles = JSON.parse(readFileSync(join(s.dir, 'api/wisdomtree/candles.json'), 'utf8'));
+    expect([candles.timeframes, candles.counts, Object.keys(candles.candles)]).toEqual([['D', 'W', 'M', 'Q', 'Y'], { symbols: 3 }, ['AAA', 'BBB', 'CCC']]);
+    // the 400 mocked closes rise 0.1 a day from 100 on 2025-08-22 to 139.9 on Friday 2026-09-25: D is the last three bars, W starts on Mondays, M, Q, Y on first days, the year before 2025 has no bars, ath = the highest close before August and before September
+    expect(candles.candles.AAA).toEqual({ asOf: '2026-09-25', close: 139.9, since: '2025-08-22', D: [['2026-09-23', 139.7, 139.7, 139.7], ['2026-09-24', 139.8, 139.8, 139.8], ['2026-09-25', 139.9, 139.9, 139.9]], W: [['2026-09-07', 138.1, 138.7, 138.7], ['2026-09-14', 138.8, 139.4, 139.4], ['2026-09-21', 139.5, 139.9, 139.9]], M: [['2026-07-01', 131.3, 134.3, 134.3], ['2026-08-01', 134.4, 137.4, 137.4], ['2026-09-01', 137.5, 139.9, 139.9]], Q: [['2026-01-01', 113.2, 122.1, 122.1], ['2026-04-01', 122.2, 131.2, 131.2], ['2026-07-01', 131.3, 139.9, 139.9]], Y: [null, ['2025-01-01', 100, 113.1, 113.1], ['2026-01-01', 113.2, 139.9, 139.9]], ath: [[134.3, '2026-07-31'], [137.4, '2026-08-31']] });
     let seen = s.calls.length;
     await s.run({ TICKERS: 'AAA' });
     expect(chartTickers(seen)).toEqual(['AAA', 'QQQ', 'SPY']);
@@ -670,7 +674,7 @@ describe('pipeline 2', () => {
     const s = new Scenario();
     await s.run();
     s.backdate();
-    expect(s.files().some((path) => path.endsWith('/ranges.json'))).toBe(true); // its bytes and mtime are in the zero-diff check below
+    expect(s.files().some((path) => path.endsWith('/candles.json'))).toBe(true); expect(s.files().some((path) => path.endsWith('/ranges.json'))).toBe(true); // their bytes and mtime are in the zero-diff check below
     const before = s.files().map((path) => readFileSync(path, 'utf8'));
     await s.run();
     expect(s.touched()).toEqual([]);
@@ -710,6 +714,7 @@ describe('pipeline 2', () => {
     await s.run();
     const before = s.meta('AAA');
     const ranges = readFileSync(join(s.dir, 'api/wisdomtree/ranges.json'), 'utf8');
+    const candles = readFileSync(join(s.dir, 'api/wisdomtree/candles.json'), 'utf8');
     expect(s.index().funds[0].metrics.returnsBasis).toBe(RETURNS_BASIS_OFFICIAL);
     const base = s.handler;
     // the proxy answers a verification page (HTTP 200) for the product pages, Yahoo is fine
@@ -726,6 +731,7 @@ describe('pipeline 2', () => {
     expect([row.metrics.returnsBasis, row.metrics.performanceAsOf, row.metrics.secYield]).toEqual([RETURNS_BASIS_OFFICIAL, '2026-08-31', 3.68]);
     expect([row.metrics.dividendYield, row.metrics.dividendYieldBasis]).toEqual([4.72, 'official-trailing-12m']);
     expect(readFileSync(join(s.dir, 'api/wisdomtree/ranges.json'), 'utf8')).toBe(ranges);
+    expect(readFileSync(join(s.dir, 'api/wisdomtree/candles.json'), 'utf8')).toBe(candles);
   });
 
   test('a partial product page (proxy dropped sections) keeps the published official sections; a full page missing a field is an honest null', async () => {
