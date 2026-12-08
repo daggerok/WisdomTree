@@ -44,14 +44,14 @@
     "value": -0.041
   },
   "aum": {
-    "display": "$65.17 M",
-    "value": 65170136,
-    "asOfDate": "Dec 04 2026",
+    "display": "$65.20 M",
+    "value": 65203384,
+    "asOfDate": "Dec 07 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 4.37,
-    "dividendYieldText": "4.37%",
+    "dividendYield": 4.36,
+    "dividendYieldText": "4.36%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 4.51,
@@ -1340,8 +1340,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2401,
-    "asOf": "Dec 07 2026",
+    "totalRows": 2402,
+    "asOf": "Dec 08 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

@@ -2,7 +2,7 @@
   "ticker": "QHY",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2669,
+  "totalRows": 2670,
   "headers": [
     "Date",
     "Close",
@@ -4023,6 +4023,12 @@
       "Close": "44.012001037597656",
       "Adj Close": "44.01",
       "Volume": "8900"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "44.027801513671875",
+      "Adj Close": "44.03",
+      "Volume": "775"
     }
   ]
 }

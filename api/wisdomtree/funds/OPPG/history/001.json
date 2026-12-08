@@ -2,7 +2,7 @@
   "ticker": "OPPG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 358,
+  "totalRows": 359,
   "headers": [
     "Date",
     "Close",
@@ -2157,6 +2157,12 @@
       "Close": "36.624000549316406",
       "Adj Close": "36.62",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "36.62379837036133",
+      "Adj Close": "36.62",
+      "Volume": "5"
     }
   ]
 }

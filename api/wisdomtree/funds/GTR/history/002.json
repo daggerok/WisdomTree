@@ -2,7 +2,7 @@
   "ticker": "GTR",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1297,
+  "totalRows": 1298,
   "headers": [
     "Date",
     "Close",
@@ -1791,6 +1791,12 @@
       "Close": "26.12700080871582",
       "Adj Close": "26.13",
       "Volume": "2300"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "26.145000457763672",
+      "Adj Close": "26.15",
+      "Volume": "835"
     }
   ]
 }

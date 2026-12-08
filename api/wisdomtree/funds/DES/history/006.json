@@ -2,7 +2,7 @@
   "ticker": "DES",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5151,
+  "totalRows": 5152,
   "headers": [
     "Date",
     "Close",
@@ -915,6 +915,12 @@
       "Close": "37.66999816894531",
       "Adj Close": "37.67",
       "Volume": "59500"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "37.59000015258789",
+      "Adj Close": "37.59",
+      "Volume": "10973"
     }
   ]
 }

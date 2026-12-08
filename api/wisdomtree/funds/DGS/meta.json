@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/dgs",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/dgs",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,33 +30,33 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$56.97",
-    "value": 56.973,
-    "asOfDate": "Dec 04 2026"
+    "display": "$56.77",
+    "value": 56.77,
+    "asOfDate": "Dec 07 2026"
   },
   "marketPrice": {
-    "display": "$56.66",
-    "value": 56.66,
-    "asOfDate": "Dec 04 2026"
+    "display": "$56.34",
+    "value": 56.34,
+    "asOfDate": "Dec 07 2026"
   },
   "premiumDiscount": {
-    "display": "-0.55%",
-    "value": -0.553
+    "display": "-0.76%",
+    "value": -0.764
   },
   "aum": {
     "display": "$1.52 B",
-    "value": 1521190656,
-    "asOfDate": "Dec 04 2026",
+    "value": 1515763712,
+    "asOfDate": "Dec 07 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 4.18,
-    "dividendYieldText": "4.18%",
+    "dividendYield": 4.19,
+    "dividendYieldText": "4.19%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 5.34,
-    "secYield": 3.18,
-    "secYieldText": "3.18%",
+    "distributionRate": 5.35,
+    "secYield": 3.23,
+    "secYieldText": "3.23%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -862,8 +862,8 @@
       "history/005.json"
     ],
     "pageSize": 1000,
-    "totalRows": 4806,
-    "asOf": "Dec 07 2026",
+    "totalRows": 4807,
+    "asOf": "Dec 08 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

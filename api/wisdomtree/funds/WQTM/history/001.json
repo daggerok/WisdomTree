@@ -2,7 +2,7 @@
   "ticker": "WQTM",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 292,
+  "totalRows": 293,
   "headers": [
     "Date",
     "Close",
@@ -1761,6 +1761,12 @@
       "Close": "25.65999984741211",
       "Adj Close": "25.66",
       "Volume": "194800"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "25.5403995513916",
+      "Adj Close": "25.54",
+      "Volume": "24017"
     }
   ]
 }

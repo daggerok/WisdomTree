@@ -2,7 +2,7 @@
   "ticker": "DIM",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5151,
+  "totalRows": 5152,
   "headers": [
     "Date",
     "Close",
@@ -915,6 +915,12 @@
       "Close": "85.43000030517578",
       "Adj Close": "85.43",
       "Volume": "2100"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "85.42729949951172",
+      "Adj Close": "85.43",
+      "Volume": "86"
     }
   ]
 }

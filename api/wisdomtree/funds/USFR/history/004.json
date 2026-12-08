@@ -2,7 +2,7 @@
   "ticker": "USFR",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3230,
+  "totalRows": 3231,
   "headers": [
     "Date",
     "Close",
@@ -1389,6 +1389,12 @@
       "Close": "50.439998626708984",
       "Adj Close": "50.44",
       "Volume": "5352200"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "50.43000030517578",
+      "Adj Close": "50.43",
+      "Volume": "877272"
     }
   ]
 }

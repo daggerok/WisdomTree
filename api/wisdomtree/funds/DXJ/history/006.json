@@ -2,7 +2,7 @@
   "ticker": "DXJ",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5151,
+  "totalRows": 5152,
   "headers": [
     "Date",
     "Close",
@@ -915,6 +915,12 @@
       "Close": "58.290000915527344",
       "Adj Close": "58.29",
       "Volume": "1930300"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "58.13999938964844",
+      "Adj Close": "58.14",
+      "Volume": "46717"
     }
   ]
 }

@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://wisdomtree.com/us/products/equity/wima",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/wima",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -35,18 +35,18 @@
     "asOfDate": "Dec 07 2026"
   },
   "marketPrice": {
-    "display": "$40.23",
-    "value": 40.235,
-    "asOfDate": "Dec 04 2026"
+    "display": "$40.22",
+    "value": 40.215,
+    "asOfDate": "Dec 07 2026"
   },
   "premiumDiscount": {
-    "display": "0.39%",
-    "value": 0.387
+    "display": "0.33%",
+    "value": 0.33
   },
   "aum": {
-    "display": "$126.25 M",
-    "value": 126249136,
-    "asOfDate": "Dec 04 2026",
+    "display": "$126.26 M",
+    "value": 126258800,
+    "asOfDate": "Dec 07 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
