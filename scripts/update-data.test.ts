@@ -1113,6 +1113,36 @@ describe('pipeline 8', () => {
     await s.run();
     expect(lines()).toEqual(['NEW FUNDS: CCC']);
   });
+
+  test('a chart that does not join is asked once more from the last published day minus 10 days: not joined twice keeps the history and updates the fund', async () => {
+    const s = new Scenario(['AAA']);
+    await s.run();
+    const history = (): string => readFileSync(new URL('funds/AAA/history/001.json', s.root), 'utf8');
+    const published = history();
+    const meta = JSON.stringify(s.meta('AAA'));
+    const base = s.handler;
+    const warned: string[] = [];
+    // Yahoo answers ONE bar 13 days after the last published day, the retry too: no overlap twice; the issuer NAV changes
+    s.handler = (url, init) => {
+      if (url.includes('finance.yahoo.com')) {
+        console.warn = (...args: unknown[]) => { warned.push(args.join(' ')); };
+        return new Response(JSON.stringify(chartPayload(1, Date.UTC(2026, 9, 8), url.includes('period1=0&'))));
+      }
+      if (url.startsWith('https://r.jina.ai/') && !url.endsWith('/us/products') && !url.includes('dataspanapi')) return new Response(productPage('AAA').replace('| NAV | $50.476 |', '| NAV | $50.500 |'));
+      return base(url, init);
+    };
+    s.calls.length = 0;
+    process.exitCode = 0;
+    await s.run();
+    expect(process.exitCode ?? 0).toBe(0);
+    expect(history()).toBe(published);
+    expect(JSON.stringify(s.meta('AAA'))).not.toBe(meta);
+    const from = Date.UTC(2026, 8, 25) / 1000 - 10 * 86_400; // last published day minus 10 days
+    expect(s.calls.some((call) => call.url.includes('finance.yahoo.com') && call.url.includes(`period1=${from}&`))).toBe(true);
+    const lines = warned.filter((line) => line.startsWith('[ chart    ] AAA:'));
+    expect(lines).toHaveLength(1);
+    expect(lines[0]).toContain('kept the published history');
+  });
 });
 
 // ===========================================================================
