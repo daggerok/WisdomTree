@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/capital-efficient/wtal",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/capital-efficient/wtal",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$23.19",
-    "value": 23.19,
-    "asOfDate": "Dec 07 2026"
+    "display": "$23.21",
+    "value": 23.207,
+    "asOfDate": "Dec 08 2026"
   },
   "marketPrice": {
-    "display": "$22.99",
-    "value": 22.99,
-    "asOfDate": "Dec 04 2026"
+    "display": "$23.06",
+    "value": 23.06,
+    "asOfDate": "Dec 07 2026"
   },
   "premiumDiscount": {
-    "display": "-0.39%",
-    "value": -0.392
+    "display": "-0.56%",
+    "value": -0.564
   },
   "aum": {
     "display": "$4.64 M",
@@ -147,8 +147,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 41,
-    "asOf": "Dec 07 2026",
+    "totalRows": 42,
+    "asOf": "Dec 08 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

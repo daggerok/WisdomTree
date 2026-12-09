@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/wtre",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/wtre",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,9 +30,9 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$20.82",
-    "value": 20.821,
-    "asOfDate": "Dec 07 2026"
+    "display": "$20.69",
+    "value": 20.689,
+    "asOfDate": "Dec 08 2026"
   },
   "marketPrice": {
     "display": "$20.82",
@@ -50,8 +50,8 @@
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 2.8,
-    "dividendYieldText": "2.80%",
+    "dividendYield": 2.81,
+    "dividendYieldText": "2.81%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 2.02,

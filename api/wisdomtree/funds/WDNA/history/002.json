@@ -2,7 +2,7 @@
   "ticker": "WDNA",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1385,
+  "totalRows": 1386,
   "headers": [
     "Date",
     "Close",
@@ -2319,6 +2319,12 @@
       "Close": "23.43199920654297",
       "Adj Close": "23.43",
       "Volume": "1200"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "22.988000869750977",
+      "Adj Close": "22.99",
+      "Volume": "100"
     }
   ]
 }
