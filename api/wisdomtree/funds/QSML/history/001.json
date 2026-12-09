@@ -2,7 +2,7 @@
   "ticker": "QSML",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 720,
+  "totalRows": 721,
   "headers": [
     "Date",
     "Close",
@@ -4329,6 +4329,12 @@
       "Close": "34.5359992980957",
       "Adj Close": "34.54",
       "Volume": "700"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "34.7067985534668",
+      "Adj Close": "34.71",
+      "Volume": "471"
     }
   ]
 }

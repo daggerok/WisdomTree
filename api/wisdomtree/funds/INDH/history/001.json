@@ -2,7 +2,7 @@
   "ticker": "INDH",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 647,
+  "totalRows": 648,
   "headers": [
     "Date",
     "Close",
@@ -3891,6 +3891,12 @@
       "Close": "40.957000732421875",
       "Adj Close": "40.96",
       "Volume": "7200"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "41.1515998840332",
+      "Adj Close": "41.15",
+      "Volume": "75"
     }
   ]
 }
