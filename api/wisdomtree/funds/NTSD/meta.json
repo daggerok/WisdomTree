@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://wisdomtree.com/us/products/capital-efficient/ntsd",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/capital-efficient/ntsd",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$44.42",
-    "value": 44.42,
-    "asOfDate": "Dec 04 2026"
+    "display": "$44.19",
+    "value": 44.186,
+    "asOfDate": "Dec 08 2026"
   },
   "marketPrice": {
-    "display": "$44.44",
-    "value": 44.44,
-    "asOfDate": "Dec 04 2026"
+    "display": "$44.10",
+    "value": 44.099,
+    "asOfDate": "Dec 07 2026"
   },
   "premiumDiscount": {
-    "display": "0.05%",
-    "value": 0.046
+    "display": "0.28%",
+    "value": 0.278
   },
   "aum": {
     "display": "$49.47 M",
@@ -55,8 +55,8 @@
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred frequency / market price)",
     "distributionRate": 0.86,
-    "secYield": 0.9,
-    "secYieldText": "0.90%",
+    "secYield": 0.91,
+    "secYieldText": "0.91%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {

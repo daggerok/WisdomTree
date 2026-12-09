@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/emmf",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/emmf",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$32.65",
-    "value": 32.646,
-    "asOfDate": "Dec 07 2026"
+    "display": "$32.87",
+    "value": 32.868,
+    "asOfDate": "Dec 08 2026"
   },
   "marketPrice": {
-    "display": "$33.17",
-    "value": 33.171,
-    "asOfDate": "Dec 04 2026"
+    "display": "$32.62",
+    "value": 32.624,
+    "asOfDate": "Dec 07 2026"
   },
   "premiumDiscount": {
-    "display": "0.51%",
-    "value": 0.511
+    "display": "-0.07%",
+    "value": -0.067
   },
   "aum": {
     "display": "$169.76 M",
@@ -54,9 +54,9 @@
     "dividendYieldText": "2.16%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 1.82,
-    "secYield": 1.46,
-    "secYieldText": "1.46%",
+    "distributionRate": 1.84,
+    "secYield": 1.48,
+    "secYieldText": "1.48%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {

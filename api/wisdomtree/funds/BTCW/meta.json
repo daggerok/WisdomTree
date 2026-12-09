@@ -6,8 +6,8 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/crypto/btcw",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/crypto/btcw",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
-    "productPageAsOf": "Oct 31 2026",
+    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/BTCW",
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$55.08",
-    "value": 55.084,
-    "asOfDate": "Dec 03 2026"
+    "display": "$50.30",
+    "value": 50.3,
+    "asOfDate": "Dec 08 2026"
   },
   "marketPrice": {
-    "display": "$62.89",
-    "value": 62.89,
-    "asOfDate": "Dec 02 2026"
+    "display": "$50.36",
+    "value": 50.36,
+    "asOfDate": "Dec 07 2026"
   },
   "premiumDiscount": {
-    "display": "-0.16%",
-    "value": -0.162
+    "display": "0.18%",
+    "value": 0.182
   },
   "aum": {
     "display": "$95.76 M",
@@ -62,40 +62,40 @@
   "returns": {
     "derivedFrom": "WisdomTree product-page Market Price Returns where published; Yahoo adjusted market-price closes for missing values. navReturns and indexReturns come from the same official Total Returns table with no non-official fallback (indexReturns is the benchmark index, not the fund itself).",
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -8.21,
-      "mo1Text": "-8.21%",
-      "qtd": 21.88,
-      "qtdText": "21.88%",
-      "ytd": -12.56,
-      "ytdText": "-12.56%",
-      "yr1": -30.33,
-      "yr1Text": "-30.33%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -24.13,
+      "mo1Text": "-24.13%",
+      "qtd": -26.25,
+      "qtdText": "-26.25%",
+      "ytd": -33.66,
+      "ytdText": "-33.66%",
+      "yr1": -36.02,
+      "yr1Text": "-36.02%",
       "yr3": null,
       "yr3Text": "—",
       "yr5": null,
       "yr5Text": "—",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 19.86,
-      "sinceInceptionText": "19.86%",
+      "sinceInception": 8.38,
+      "sinceInceptionText": "8.38%",
       "navReturns": {
-        "mo1": -8.69,
-        "mo1Text": "-8.69%",
-        "qtd": 21.37,
-        "qtdText": "21.37%",
-        "ytd": -12.61,
-        "ytdText": "-12.61%",
-        "yr1": -30.44,
-        "yr1Text": "-30.44%",
+        "mo1": -24.1,
+        "mo1Text": "-24.10%",
+        "qtd": -26.62,
+        "qtdText": "-26.62%",
+        "ytd": -33.67,
+        "ytdText": "-33.67%",
+        "yr1": -36.45,
+        "yr1Text": "-36.45%",
         "yr3": null,
         "yr3Text": "—",
         "yr5": null,
         "yr5Text": "—",
         "yr10": null,
         "yr10Text": "—",
-        "sinceInception": 19.72,
-        "sinceInceptionText": "19.72%"
+        "sinceInception": 8.27,
+        "sinceInceptionText": "8.27%"
       },
       "indexReturns": null
     },
@@ -134,8 +134,8 @@
     ],
     "pageSize": 250,
     "totalRows": 1,
-    "asOfDate": "2026-12-02",
-    "asOf": "Dec 02 2026",
+    "asOfDate": "2026-12-07",
+    "asOf": "Dec 07 2026",
     "source": "WisdomTree product page top holdings (issuer fallback; full N-PORT filing unavailable)"
   },
   "history": {
