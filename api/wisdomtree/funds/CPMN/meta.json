@@ -62,7 +62,7 @@
   "returns": {
     "derivedFrom": "adjusted market-price closes (Yahoo chart API), not official WisdomTree NAV returns",
     "monthEnd": {
-      "asOfDate": "Dec 08 2026",
+      "asOfDate": "Dec 09 2026",
       "mo1": null,
       "mo1Text": "—",
       "qtd": null,
@@ -123,8 +123,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3,
-    "asOf": "Dec 08 2026",
+    "totalRows": 4,
+    "asOf": "Dec 09 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

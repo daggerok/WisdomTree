@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/wtbn",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/wtbn",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$24.14",
-    "value": 24.141,
-    "asOfDate": "Dec 04 2026"
+    "display": "$24.13",
+    "value": 24.125,
+    "asOfDate": "Dec 08 2026"
   },
   "marketPrice": {
-    "display": "$24.13",
-    "value": 24.13,
-    "asOfDate": "Dec 04 2026"
+    "display": "$24.15",
+    "value": 24.15,
+    "asOfDate": "Dec 08 2026"
   },
   "premiumDiscount": {
-    "display": "-0.05%",
-    "value": -0.046
+    "display": "0.10%",
+    "value": 0.103
   },
   "aum": {
     "display": "$103.59 M",
@@ -534,8 +534,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 744,
-    "asOf": "Dec 08 2026",
+    "totalRows": 745,
+    "asOf": "Dec 09 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

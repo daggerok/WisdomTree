@@ -2,7 +2,7 @@
   "ticker": "DDLS",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2671,
+  "totalRows": 2672,
   "headers": [
     "Date",
     "Close",
@@ -4035,6 +4035,12 @@
       "Close": "44.45000076293945",
       "Adj Close": "44.45",
       "Volume": "24400"
+    },
+    {
+      "Date": "Dec 09 2026",
+      "Close": "44.51499938964844",
+      "Adj Close": "44.51",
+      "Volume": "10207"
     }
   ]
 }

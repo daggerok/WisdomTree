@@ -2,7 +2,7 @@
   "ticker": "QGRW",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 993,
+  "totalRows": 994,
   "headers": [
     "Date",
     "Close",
@@ -5967,6 +5967,12 @@
       "Close": "61.06999969482422",
       "Adj Close": "61.07",
       "Volume": "499100"
+    },
+    {
+      "Date": "Dec 09 2026",
+      "Close": "60.9900016784668",
+      "Adj Close": "60.99",
+      "Volume": "135487"
     }
   ]
 }

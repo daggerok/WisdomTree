@@ -2,7 +2,7 @@
   "ticker": "QSIG",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2670,
+  "totalRows": 2671,
   "headers": [
     "Date",
     "Close",
@@ -4029,6 +4029,12 @@
       "Close": "47.47999954223633",
       "Adj Close": "47.48",
       "Volume": "7600"
+    },
+    {
+      "Date": "Dec 09 2026",
+      "Close": "47.52000045776367",
+      "Adj Close": "47.52",
+      "Volume": "1271"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "EES",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4980,
+  "totalRows": 4981,
   "headers": [
     "Date",
     "Close",
@@ -5889,6 +5889,12 @@
       "Close": "63.720001220703125",
       "Adj Close": "63.72",
       "Volume": "11200"
+    },
+    {
+      "Date": "Dec 09 2026",
+      "Close": "63.60710144042969",
+      "Adj Close": "63.61",
+      "Volume": "2330"
     }
   ]
 }
