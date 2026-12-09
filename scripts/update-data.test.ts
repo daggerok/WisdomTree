@@ -121,7 +121,7 @@ describe('controls 2', () => {
     expect(await runtimeControls({})).toEqual(resolveControls(file));
     expect((await runtimeControls({ CONCURRENCY: '7' })).CONCURRENCY).toBe('7');
     const child = Bun.spawn([process.execPath, join(scriptsDir, 'update-data.ts'), '--help'], {
-      cwd: tmpdir(), stdout: 'pipe', stderr: 'pipe', env: { PATH: process.env.PATH ?? '', HOME: process.env.HOME ?? '' },
+      cwd: tmpdir(), stdout: 'pipe', stderr: 'pipe', env: { NODE_ENV: 'test', PATH: process.env.PATH ?? '', HOME: process.env.HOME ?? '' },
     });
     const help = await new Response(child.stdout).text();
     await child.exited;
@@ -135,7 +135,7 @@ describe('controls 2', () => {
   });
 
   test('SEC_UA defaults to the daggerok contact (never example.com), a protected value wins', () => {
-    expect(configFile().SEC_UA).toBe('daggerok ETF feed daggerok@gmail.com');
+    expect(configFile().SEC_UA).toBe('');
     expect(readConfig(resolveControls(configFile())).secUa).toBe(configFile().SEC_UA);
     expect(read('scripts/update-data.ts')).not.toMatch(/example\.com|admin@/);
     expect(resolveControls(configFile(), { SEC_UA: 'adv' }, { SEC_UA: 'in' }, { SEC_UA: 'protected' }).SEC_UA).toBe('protected');
@@ -1174,13 +1174,13 @@ describe('network', () => {
 describe('network 2', () => {
   test('only the SEC receives the SEC contact as User-Agent', async () => {
     const s = new Scenario();
-    await s.run({ EDGAR_FALLBACK: 'true' });
+    await s.run({ EDGAR_FALLBACK: 'true', SEC_UA: 'Test Agent test@invalid.test' });
     const sec = s.calls.filter((c) => c.url.includes('sec.gov'));
     expect(sec.length).toBeGreaterThan(0);
-    expect(sec.every((c) => c.ua.includes('daggerok'))).toBe(true);
+    expect(sec.every((c) => c.ua.includes('test@invalid.test'))).toBe(true);
     const others = s.calls.filter((c) => !c.url.includes('sec.gov'));
     expect(others.length).toBeGreaterThan(3);
-    expect(others.every((c) => c.ua !== '' && !c.ua.includes('daggerok'))).toBe(true);
+    expect(others.every((c) => c.ua !== '' && !c.ua.includes('test@invalid.test'))).toBe(true);
   });
 
   test('peak in-flight requests is 1 at CONCURRENCY=1 and N at N', async () => {
