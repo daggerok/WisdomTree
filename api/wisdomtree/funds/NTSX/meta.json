@@ -35,18 +35,18 @@
     "asOfDate": "Dec 09 2026"
   },
   "marketPrice": {
-    "display": "$56.40",
-    "value": 56.4,
-    "asOfDate": "Dec 08 2026"
+    "display": "$56.54",
+    "value": 56.54,
+    "asOfDate": "Dec 09 2026"
   },
   "premiumDiscount": {
-    "display": "-0.21%",
-    "value": -0.209
+    "display": "-0.19%",
+    "value": -0.189
   },
   "aum": {
-    "display": "$1.29 B",
-    "value": 1291040896,
-    "asOfDate": "Dec 07 2026",
+    "display": "$1.30 B",
+    "value": 1300039936,
+    "asOfDate": "Dec 09 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -54,7 +54,7 @@
     "dividendYieldText": "1.11%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 1.1,
+    "distributionRate": 1.09,
     "secYield": 1.13,
     "secYieldText": "1.13%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
@@ -504,8 +504,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2100,
-    "asOf": "Dec 09 2026",
+    "totalRows": 2101,
+    "asOf": "Dec 10 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

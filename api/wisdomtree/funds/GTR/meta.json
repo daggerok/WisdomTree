@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/alternative/gtr",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/alternative/gtr",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,14 +44,14 @@
     "value": -0.304
   },
   "aum": {
-    "display": "$70.57 M",
-    "value": 70573288,
-    "asOfDate": "Dec 07 2026",
+    "display": "$64.70 M",
+    "value": 64703176,
+    "asOfDate": "Dec 09 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 2.32,
-    "dividendYieldText": "2.32%",
+    "dividendYield": 2.53,
+    "dividendYieldText": "2.53%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 2.29,
@@ -321,8 +321,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1299,
-    "asOf": "Dec 09 2026",
+    "totalRows": 1300,
+    "asOf": "Dec 10 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

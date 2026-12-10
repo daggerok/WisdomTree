@@ -2,7 +2,7 @@
   "ticker": "WDGF",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 313,
+  "totalRows": 314,
   "headers": [
     "Date",
     "Close",
@@ -1887,6 +1887,12 @@
       "Close": "31.236000061035156",
       "Adj Close": "31.24",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "31.050600051879883",
+      "Adj Close": "31.05",
+      "Volume": "928"
     }
   ]
 }

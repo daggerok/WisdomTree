@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/qgrw",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/qgrw",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,23 +30,23 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$61.08",
-    "value": 61.079,
-    "asOfDate": "Dec 08 2026"
+    "display": "$61.17",
+    "value": 61.168,
+    "asOfDate": "Dec 09 2026"
   },
   "marketPrice": {
-    "display": "$61.07",
-    "value": 61.07,
-    "asOfDate": "Dec 08 2026"
+    "display": "$61.20",
+    "value": 61.2,
+    "asOfDate": "Dec 09 2026"
   },
   "premiumDiscount": {
-    "display": "-0.01%",
-    "value": -0.014
+    "display": "0.05%",
+    "value": 0.053
   },
   "aum": {
-    "display": "$3.05 B",
-    "value": 3045373696,
-    "asOfDate": "Dec 07 2026",
+    "display": "$3.24 B",
+    "value": 3238823936,
+    "asOfDate": "Dec 09 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -214,8 +214,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 994,
-    "asOf": "Dec 09 2026",
+    "totalRows": 995,
+    "asOf": "Dec 10 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

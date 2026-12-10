@@ -2,7 +2,7 @@
   "ticker": "EUDG",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3168,
+  "totalRows": 3169,
   "headers": [
     "Date",
     "Close",
@@ -1017,6 +1017,12 @@
       "Close": "38.4109992980957",
       "Adj Close": "38.41",
       "Volume": "4700"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "37.4900016784668",
+      "Adj Close": "37.49",
+      "Volume": "1179"
     }
   ]
 }

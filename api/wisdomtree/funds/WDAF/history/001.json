@@ -2,7 +2,7 @@
   "ticker": "WDAF",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 313,
+  "totalRows": 314,
   "headers": [
     "Date",
     "Close",
@@ -1887,6 +1887,12 @@
       "Close": "25.954999923706055",
       "Adj Close": "25.95",
       "Volume": "1800"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "25.540000915527344",
+      "Adj Close": "25.54",
+      "Volume": "1958"
     }
   ]
 }

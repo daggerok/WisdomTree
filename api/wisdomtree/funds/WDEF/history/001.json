@@ -2,7 +2,7 @@
   "ticker": "WDEF",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 353,
+  "totalRows": 354,
   "headers": [
     "Date",
     "Close",
@@ -2127,6 +2127,12 @@
       "Close": "29.65399932861328",
       "Adj Close": "29.65",
       "Volume": "14300"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "29.541799545288086",
+      "Adj Close": "29.54",
+      "Volume": "7783"
     }
   ]
 }

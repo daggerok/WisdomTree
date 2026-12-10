@@ -44,14 +44,14 @@
     "value": 0.19
   },
   "aum": {
-    "display": "$49.47 M",
-    "value": 49473688,
-    "asOfDate": "Dec 07 2026",
+    "display": "$49.22 M",
+    "value": 49218388,
+    "asOfDate": "Dec 09 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 0.86,
-    "dividendYieldText": "0.86%",
+    "dividendYield": 4.37,
+    "dividendYieldText": "4.37%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred frequency / market price)",
     "distributionRate": 0.86,
@@ -182,8 +182,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 184,
-    "asOf": "Dec 09 2026",
+    "totalRows": 185,
+    "asOf": "Dec 10 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

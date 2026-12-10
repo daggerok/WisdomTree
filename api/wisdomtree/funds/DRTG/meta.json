@@ -1,0 +1,130 @@
+{
+  "ticker": "DRTG",
+  "name": "WisdomTree Structured Gold Fund",
+  "category": "Alternative",
+  "categoryPath": "Alternative",
+  "source": {
+    "fundPage": "https://www.wisdomtree.com/us/products/alternative/drtg",
+    "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/alternative/drtg",
+    "productPageStatus": "unavailable this run; no previous official values",
+    "productPageAsOf": null,
+    "holdingsDownload": null,
+    "pricesDownload": null,
+    "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/DRTG",
+    "holdingsSource": "not available from current public SEC filing",
+    "historySource": "Yahoo Finance public chart API (adjusted close)",
+    "distributionsSource": "not available",
+    "provider": "WisdomTree U.S. product catalog + official WisdomTree product page + SEC EDGAR Form N-PORT-P + Yahoo Finance public chart API"
+  },
+  "identifiers": {
+    "cusip": null,
+    "isin": null,
+    "isinSource": null,
+    "indexTicker": null
+  },
+  "expenseRatio": {
+    "display": "0.65%",
+    "value": 0.65,
+    "grossDisplay": "0.65%",
+    "grossValue": 0.65,
+    "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
+  },
+  "nav": {
+    "display": "—",
+    "value": null,
+    "asOfDate": "Dec 09 2026"
+  },
+  "marketPrice": {
+    "display": "$50.17",
+    "value": 50.16999816894531,
+    "asOfDate": "Dec 09 2026"
+  },
+  "premiumDiscount": {
+    "display": "—",
+    "value": null
+  },
+  "aum": {
+    "display": "$2.01 M",
+    "value": 2006800,
+    "asOfDate": "Dec 09 2026",
+    "source": "WisdomTree product table Assets Under Mgmt $(000)"
+  },
+  "yields": {
+    "dividendYield": null,
+    "dividendYieldText": "—",
+    "dividendYieldBasis": null,
+    "dividendYieldKind": "indicated (latest distribution x inferred frequency / market price)",
+    "distributionRate": null,
+    "secYield": null,
+    "secYieldText": "—",
+    "secYieldKind": "not present in the current official product-page rendering"
+  },
+  "returns": {
+    "derivedFrom": "adjusted market-price closes (Yahoo chart API), not official WisdomTree NAV returns",
+    "monthEnd": {
+      "asOfDate": "Dec 09 2026",
+      "mo1": null,
+      "mo1Text": "—",
+      "qtd": null,
+      "qtdText": "—",
+      "ytd": null,
+      "ytdText": "—",
+      "yr1": null,
+      "yr1Text": "—",
+      "yr3": null,
+      "yr3Text": "—",
+      "yr5": null,
+      "yr5Text": "—",
+      "yr10": null,
+      "yr10Text": "—",
+      "sinceInception": null,
+      "sinceInceptionText": "—",
+      "navReturns": null,
+      "indexReturns": null
+    },
+    "quarterEnd": {
+      "asOfDate": "—",
+      "ytd": null,
+      "yr1": null,
+      "yr3": null,
+      "yr5": null,
+      "yr10": null,
+      "sinceInception": null,
+      "navReturns": null,
+      "indexReturns": null
+    }
+  },
+  "distributions": {
+    "frequency": "—",
+    "paymentsPerYear": null,
+    "source": "not available",
+    "headers": [
+      "Ex-Date",
+      "Record Date",
+      "Payable Date",
+      "Ordinary Income",
+      "Short-Term Capital Gains",
+      "Long-Term Capital Gains",
+      "Return of Capital",
+      "Total Distribution"
+    ],
+    "rows": []
+  },
+  "holdings": {
+    "pages": [],
+    "pageSize": 250,
+    "totalRows": 0,
+    "asOfDate": null,
+    "asOf": "—",
+    "source": "not available from current public SEC filing"
+  },
+  "history": {
+    "pages": [
+      "history/001.json"
+    ],
+    "pageSize": 1000,
+    "totalRows": 1,
+    "asOf": "Dec 09 2026",
+    "source": "Yahoo Finance public chart API (adjusted close)"
+  }
+}
