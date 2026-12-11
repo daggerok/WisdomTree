@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/dfj",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/dfj",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$107.55",
-    "value": 107.546,
-    "asOfDate": "Dec 08 2026"
+    "display": "$107.54",
+    "value": 107.541,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$106.99",
-    "value": 106.988,
-    "asOfDate": "Dec 07 2026"
+    "display": "$108.41",
+    "value": 108.41,
+    "asOfDate": "Dec 09 2026"
   },
   "premiumDiscount": {
-    "display": "-0.66%",
-    "value": -0.657
+    "display": "1.23%",
+    "value": 1.232
   },
   "aum": {
     "display": "$390.82 M",

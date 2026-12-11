@@ -1,12 +1,12 @@
 {
   "ticker": "WDAF",
-  "name": "WisdomTree Asia Defend Fund",
+  "name": "WisdomTree Asia Defense Fund",
   "category": "International Equity",
   "categoryPath": "International Equity / Regional/Single Country Small Cap",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/wdaf",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/wdaf",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,9 +30,9 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$25.73",
-    "value": 25.732,
-    "asOfDate": "Dec 09 2026"
+    "display": "$25.88",
+    "value": 25.884,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
     "display": "$25.85",
