@@ -2,7 +2,7 @@
   "ticker": "HEDJ",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4252,
+  "totalRows": 4253,
   "headers": [
     "Date",
     "Close",
@@ -1521,6 +1521,12 @@
       "Close": "56.529998779296875",
       "Adj Close": "56.53",
       "Volume": "20400"
+    },
+    {
+      "Date": "Dec 11 2026",
+      "Close": "56.5",
+      "Adj Close": "56.5",
+      "Volume": "28548"
     }
   ]
 }

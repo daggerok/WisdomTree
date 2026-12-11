@@ -2,7 +2,7 @@
   "ticker": "WTAL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 44,
+  "totalRows": 45,
   "headers": [
     "Date",
     "Close",
@@ -273,6 +273,12 @@
       "Close": "23.110000610351562",
       "Adj Close": "23.11",
       "Volume": "300"
+    },
+    {
+      "Date": "Dec 11 2026",
+      "Close": "23.1299991607666",
+      "Adj Close": "23.13",
+      "Volume": "11779"
     }
   ]
 }

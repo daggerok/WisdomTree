@@ -2,7 +2,7 @@
   "ticker": "NTSD",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 185,
+  "totalRows": 186,
   "headers": [
     "Date",
     "Close",
@@ -1119,6 +1119,12 @@
       "Close": "41.91999816894531",
       "Adj Close": "41.92",
       "Volume": "25200"
+    },
+    {
+      "Date": "Dec 11 2026",
+      "Close": "42.34989929199219",
+      "Adj Close": "42.35",
+      "Volume": "20145"
     }
   ]
 }

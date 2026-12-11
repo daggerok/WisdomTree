@@ -6,8 +6,8 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/hyzd",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/hyzd",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
-    "productPageAsOf": "Oct 31 2026",
+    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/HYZD",
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$22.03",
-    "value": 22.033,
-    "asOfDate": "Nov 30 2026"
+    "display": "$21.98",
+    "value": 21.978,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
     "display": "$21.95",
     "value": 21.95,
-    "asOfDate": "Nov 27 2026"
+    "asOfDate": "Dec 10 2026"
   },
   "premiumDiscount": {
-    "display": "-0.18%",
-    "value": -0.184
+    "display": "-0.13%",
+    "value": -0.125
   },
   "aum": {
     "display": "$325.89 M",
@@ -54,48 +54,48 @@
     "dividendYieldText": "5.97%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 5.75,
-    "secYield": 6.86,
-    "secYieldText": "6.86%",
+    "distributionRate": 5.73,
+    "secYield": 6.95,
+    "secYieldText": "6.95%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
     "derivedFrom": "WisdomTree product-page Market Price Returns where published; Yahoo adjusted market-price closes for missing values. navReturns and indexReturns come from the same official Total Returns table with no non-official fallback (indexReturns is the benchmark index, not the fund itself).",
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": 0.16,
-      "mo1Text": "0.16%",
-      "qtd": 0.2,
-      "qtdText": "0.20%",
-      "ytd": 3.71,
-      "ytdText": "3.71%",
-      "yr1": 5.07,
-      "yr1Text": "5.07%",
-      "yr3": 8.44,
-      "yr3Text": "8.44%",
-      "yr5": 6,
-      "yr5Text": "6.00%",
-      "yr10": 4.97,
-      "yr10Text": "4.97%",
-      "sinceInception": 4.35,
-      "sinceInceptionText": "4.35%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -0.51,
+      "mo1Text": "-0.51%",
+      "qtd": -1.28,
+      "qtdText": "-1.28%",
+      "ytd": 3.18,
+      "ytdText": "3.18%",
+      "yr1": 3.95,
+      "yr1Text": "3.95%",
+      "yr3": 7.27,
+      "yr3Text": "7.27%",
+      "yr5": 6.22,
+      "yr5Text": "6.22%",
+      "yr10": 4.93,
+      "yr10Text": "4.93%",
+      "sinceInception": 4.28,
+      "sinceInceptionText": "4.28%",
       "navReturns": {
-        "mo1": 0.11,
-        "mo1Text": "0.11%",
-        "qtd": 0.06,
-        "qtdText": "0.06%",
-        "ytd": 3.66,
-        "ytdText": "3.66%",
-        "yr1": 4.97,
-        "yr1Text": "4.97%",
-        "yr3": 8.49,
-        "yr3Text": "8.49%",
-        "yr5": 5.99,
-        "yr5Text": "5.99%",
-        "yr10": 4.96,
-        "yr10Text": "4.96%",
-        "sinceInception": 4.33,
-        "sinceInceptionText": "4.33%"
+        "mo1": -0.34,
+        "mo1Text": "-0.34%",
+        "qtd": -1.11,
+        "qtdText": "-1.11%",
+        "ytd": 3.31,
+        "ytdText": "3.31%",
+        "yr1": 4.13,
+        "yr1Text": "4.13%",
+        "yr3": 7.28,
+        "yr3Text": "7.28%",
+        "yr5": 6.23,
+        "yr5Text": "6.23%",
+        "yr10": 4.91,
+        "yr10Text": "4.91%",
+        "sinceInception": 4.27,
+        "sinceInceptionText": "4.27%"
       },
       "indexReturns": null
     },
@@ -1664,8 +1664,8 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3264,
-    "asOf": "Dec 10 2026",
+    "totalRows": 3265,
+    "asOf": "Dec 11 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

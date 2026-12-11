@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/ddwm",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/ddwm",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -35,13 +35,13 @@
     "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$46.45",
-    "value": 46.45,
-    "asOfDate": "Dec 09 2026"
+    "display": "$45.46",
+    "value": 45.46,
+    "asOfDate": "Dec 10 2026"
   },
   "premiumDiscount": {
-    "display": "0.57%",
-    "value": 0.573
+    "display": "-0.87%",
+    "value": -0.869
   },
   "aum": {
     "display": "$1.44 B",
@@ -54,9 +54,9 @@
     "dividendYieldText": "2.55%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 1.78,
-    "secYield": 2.38,
-    "secYieldText": "2.38%",
+    "distributionRate": 1.79,
+    "secYield": 2.42,
+    "secYieldText": "2.42%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -611,8 +611,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2729,
-    "asOf": "Dec 10 2026",
+    "totalRows": 2730,
+    "asOf": "Dec 11 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

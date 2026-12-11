@@ -2,7 +2,7 @@
   "ticker": "AGGY",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2874,
+  "totalRows": 2875,
   "headers": [
     "Date",
     "Close",
@@ -5253,6 +5253,12 @@
       "Close": "41.900001525878906",
       "Adj Close": "41.9",
       "Volume": "96800"
+    },
+    {
+      "Date": "Dec 11 2026",
+      "Close": "41.931800842285156",
+      "Adj Close": "41.93",
+      "Volume": "72929"
     }
   ]
 }

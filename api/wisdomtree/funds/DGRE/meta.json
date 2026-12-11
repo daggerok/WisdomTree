@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/dgre",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/dgre",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$35.38",
-    "value": 35.38,
-    "asOfDate": "Dec 08 2026"
+    "display": "$35.23",
+    "value": 35.226,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$35.33",
-    "value": 35.325,
-    "asOfDate": "Dec 07 2026"
+    "display": "$34.72",
+    "value": 34.72,
+    "asOfDate": "Dec 10 2026"
   },
   "premiumDiscount": {
-    "display": "-0.04%",
-    "value": -0.044
+    "display": "-1.46%",
+    "value": -1.458
   },
   "aum": {
     "display": "$137.56 M",
@@ -54,9 +54,9 @@
     "dividendYieldText": "1.59%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 2.26,
-    "secYield": 2.41,
-    "secYieldText": "2.41%",
+    "distributionRate": 2.27,
+    "secYield": 2.43,
+    "secYieldText": "2.43%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -634,8 +634,8 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3361,
-    "asOf": "Dec 10 2026",
+    "totalRows": 3362,
+    "asOf": "Dec 11 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

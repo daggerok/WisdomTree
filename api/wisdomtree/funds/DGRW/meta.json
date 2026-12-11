@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/dgrw",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/dgrw",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -35,13 +35,13 @@
     "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$93.97",
-    "value": 93.97,
-    "asOfDate": "Dec 09 2026"
+    "display": "$91.31",
+    "value": 91.31,
+    "asOfDate": "Dec 10 2026"
   },
   "premiumDiscount": {
-    "display": "0.01%",
-    "value": 0.011
+    "display": "-0.02%",
+    "value": -0.024
   },
   "aum": {
     "display": "$16.22 B",
@@ -54,7 +54,7 @@
     "dividendYieldText": "1.30%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 0.7,
+    "distributionRate": 0.72,
     "secYield": 1.17,
     "secYieldText": "1.17%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
@@ -1797,8 +1797,8 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3410,
-    "asOf": "Dec 10 2026",
+    "totalRows": 3411,
+    "asOf": "Dec 11 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

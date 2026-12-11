@@ -2,7 +2,7 @@
   "ticker": "OPPJ",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3384,
+  "totalRows": 3385,
   "headers": [
     "Date",
     "Close",
@@ -2313,6 +2313,12 @@
       "Close": "53.29999923706055",
       "Adj Close": "53.3",
       "Volume": "39200"
+    },
+    {
+      "Date": "Dec 11 2026",
+      "Close": "53.33000183105469",
+      "Adj Close": "53.33",
+      "Volume": "65436"
     }
   ]
 }
