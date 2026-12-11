@@ -6,14 +6,14 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/emmf",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/emmf",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/EMMF",
     "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-048916, report period 2026-09-30)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
-    "distributionsSource": "WisdomTree official product page Recent Distributions table (4 most recent ex-dates; Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown) plus Yahoo Finance dividend events for 29 earlier ex-dates the official table does not cover (ex-date and total amount only)",
+    "distributionsSource": "WisdomTree official product page Recent Distributions table (4 most recent ex-dates; Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown) plus Yahoo Finance dividend events for 30 earlier ex-dates the official table does not cover (ex-date and total amount only)",
     "provider": "WisdomTree U.S. product catalog + official WisdomTree product page + SEC EDGAR Form N-PORT-P + Yahoo Finance public chart API"
   },
   "identifiers": {
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$32.87",
-    "value": 32.868,
-    "asOfDate": "Dec 08 2026"
+    "display": "$30.51",
+    "value": 30.506,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$32.62",
-    "value": 32.624,
-    "asOfDate": "Dec 07 2026"
+    "display": "$30.99",
+    "value": 30.993,
+    "asOfDate": "Dec 09 2026"
   },
   "premiumDiscount": {
-    "display": "-0.07%",
-    "value": -0.067
+    "display": "1.54%",
+    "value": 1.54
   },
   "aum": {
     "display": "$158.68 M",
@@ -54,9 +54,9 @@
     "dividendYieldText": "2.32%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 1.84,
-    "secYield": 1.48,
-    "secYieldText": "1.48%",
+    "distributionRate": 0,
+    "secYield": 1.52,
+    "secYieldText": "1.52%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -121,7 +121,7 @@
   "distributions": {
     "frequency": "Quarterly",
     "paymentsPerYear": 4,
-    "source": "WisdomTree official product page Recent Distributions table (4 most recent ex-dates; Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown) plus Yahoo Finance dividend events for 29 earlier ex-dates the official table does not cover (ex-date and total amount only)",
+    "source": "WisdomTree official product page Recent Distributions table (4 most recent ex-dates; Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown) plus Yahoo Finance dividend events for 30 earlier ex-dates the official table does not cover (ex-date and total amount only)",
     "headers": [
       "Ex-Date",
       "Record Date",
@@ -425,13 +425,13 @@
       ],
       [
         "12/31/2025",
-        "12/31/2025",
-        "01/05/2026",
-        "0.04341",
-        "0",
-        "0",
-        "0",
-        "0.04341"
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "0.043"
       ],
       [
         "03/26/2026",
@@ -462,6 +462,16 @@
         "0",
         "0",
         "0.15"
+      ],
+      [
+        "12/09/2026",
+        "12/09/2026",
+        "12/11/2026",
+        "0",
+        "1.06328",
+        "1.11485",
+        "0",
+        "2.17813"
       ]
     ]
   },

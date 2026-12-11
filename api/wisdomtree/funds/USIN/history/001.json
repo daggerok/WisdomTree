@@ -2,7 +2,7 @@
   "ticker": "USIN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 688,
+  "totalRows": 689,
   "headers": [
     "Date",
     "Close",
@@ -4137,6 +4137,12 @@
       "Close": "47.9900016784668",
       "Adj Close": "47.99",
       "Volume": "3600"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "48.12099838256836",
+      "Adj Close": "48.12",
+      "Volume": "100"
     }
   ]
 }

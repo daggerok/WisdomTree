@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/aivl",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/aivl",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$133.21",
-    "value": 133.212,
-    "asOfDate": "Dec 07 2026"
+    "display": "$129.83",
+    "value": 129.83,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$133.06",
-    "value": 133.063,
-    "asOfDate": "Dec 07 2026"
+    "display": "$133.67",
+    "value": 133.669,
+    "asOfDate": "Dec 09 2026"
   },
   "premiumDiscount": {
-    "display": "-0.11%",
-    "value": -0.112
+    "display": "-0.04%",
+    "value": -0.043
   },
   "aum": {
     "display": "$417.90 M",
@@ -50,8 +50,8 @@
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 1.46,
-    "dividendYieldText": "1.46%",
+    "dividendYield": 1.51,
+    "dividendYieldText": "1.51%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 1.5,
