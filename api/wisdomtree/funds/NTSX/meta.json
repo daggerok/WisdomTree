@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/capital-efficient/ntsx",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/capital-efficient/ntsx",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$56.65",
-    "value": 56.647,
-    "asOfDate": "Dec 09 2026"
+    "display": "$55.19",
+    "value": 55.19,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$56.54",
-    "value": 56.54,
-    "asOfDate": "Dec 09 2026"
+    "display": "$55.27",
+    "value": 55.27,
+    "asOfDate": "Dec 10 2026"
   },
   "premiumDiscount": {
-    "display": "-0.19%",
-    "value": -0.189
+    "display": "0.14%",
+    "value": 0.145
   },
   "aum": {
     "display": "$1.30 B",

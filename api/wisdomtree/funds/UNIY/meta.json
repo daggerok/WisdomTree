@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/uniy",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/uniy",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$46.53",
-    "value": 46.526,
-    "asOfDate": "Dec 08 2026"
+    "display": "$46.76",
+    "value": 46.755,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$46.52",
-    "value": 46.52,
-    "asOfDate": "Dec 07 2026"
+    "display": "$46.70",
+    "value": 46.7,
+    "asOfDate": "Dec 10 2026"
   },
   "premiumDiscount": {
-    "display": "-0.08%",
-    "value": -0.083
+    "display": "-0.12%",
+    "value": -0.118
   },
   "aum": {
     "display": "$1.19 B",
@@ -54,9 +54,9 @@
     "dividendYieldText": "4.97%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 5.28,
-    "secYield": 5.38,
-    "secYieldText": "5.38%",
+    "distributionRate": 5.27,
+    "secYield": 5.4,
+    "secYieldText": "5.40%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
