@@ -1,12 +1,12 @@
 {
   "ticker": "DXJ",
-  "name": "WisdomTree Japan Hedged Equity Fund",
+  "name": "Japan Hedged Equity",
   "category": "International Equity",
   "categoryPath": "International Equity / Regional/Single Country",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/dxj",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/dxj",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -2.202
   },
   "aum": {
-    "display": "$7.04 B",
-    "value": 7044656640,
+    "display": "$6.89 B",
+    "value": 6887742980,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

@@ -1,12 +1,12 @@
 {
   "ticker": "USDU",
-  "name": "WisdomTree Bloomberg U.S. Dollar Bullish Fund",
+  "name": "Bloomberg U.S. Dollar Bullish",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Currency Strategies",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/currency/usdu",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/currency/usdu",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": 0.004
   },
   "aum": {
-    "display": "$373.37 M",
-    "value": 373368800,
+    "display": "$373.92 M",
+    "value": 373924350,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

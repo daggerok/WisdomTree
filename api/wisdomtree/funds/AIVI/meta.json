@@ -1,12 +1,12 @@
 {
   "ticker": "AIVI",
-  "name": "WisdomTree International AI Enhanced Value Fund",
+  "name": "International AI Enhanced Value",
   "category": "International Equity",
   "categoryPath": "International Equity / International",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/aivi",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/aivi",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -1.344
   },
   "aum": {
-    "display": "$56.17 M",
-    "value": 56172936,
+    "display": "$55.20 M",
+    "value": 55198090,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

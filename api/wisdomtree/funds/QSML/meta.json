@@ -1,12 +1,12 @@
 {
   "ticker": "QSML",
-  "name": "WisdomTree U.S. SmallCap Quality Growth Fund",
+  "name": "U.S. SmallCap Quality Growth",
   "category": "Domestic Equity",
   "categoryPath": "Domestic Equity / Mid & Small Cap Growth",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/qsml",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/qsml",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -0.151
   },
   "aum": {
-    "display": "$27.76 M",
-    "value": 27761928,
+    "display": "$23.62 M",
+    "value": 23619650,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

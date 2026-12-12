@@ -1,12 +1,12 @@
 {
   "ticker": "NTSI",
-  "name": "WisdomTree International Efficient Core Fund",
+  "name": "International Efficient Core",
   "category": "Capital Efficient ETFs",
   "categoryPath": "Capital Efficient ETFs / Core",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/capital-efficient/ntsi",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/capital-efficient/ntsi",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -0.926
   },
   "aum": {
-    "display": "$476.54 M",
-    "value": 476544896,
+    "display": "$471.28 M",
+    "value": 471279970,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

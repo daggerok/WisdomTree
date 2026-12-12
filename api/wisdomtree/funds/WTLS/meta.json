@@ -1,12 +1,12 @@
 {
   "ticker": "WTLS",
-  "name": "WisdomTree Efficient Long/Short U.S. Equity Fund",
+  "name": "Efficient Long/Short U.S. Equity",
   "category": "Capital Efficient ETFs",
   "categoryPath": "Capital Efficient ETFs / Long/Short",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/capital-efficient/wtls",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/capital-efficient/wtls",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": 0.058
   },
   "aum": {
-    "display": "$18.71 M",
-    "value": 18713338,
+    "display": "$18.80 M",
+    "value": 18799250,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

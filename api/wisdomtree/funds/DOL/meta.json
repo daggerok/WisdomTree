@@ -1,12 +1,12 @@
 {
   "ticker": "DOL",
-  "name": "WisdomTree True Developed International Fund",
+  "name": "True Developed International",
   "category": "International Equity",
   "categoryPath": "International Equity / International",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/dol",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/dol",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -0.885
   },
   "aum": {
-    "display": "$794.07 M",
-    "value": 794073856,
+    "display": "$780.64 M",
+    "value": 780640130,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

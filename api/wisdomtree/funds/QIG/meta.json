@@ -1,12 +1,12 @@
 {
   "ticker": "QIG",
-  "name": "WisdomTree U.S. Corporate Bond Fund",
+  "name": "U.S. Corporate Bond",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Credit",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/qig",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/qig",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": 0.128
   },
   "aum": {
-    "display": "$17.11 M",
-    "value": 17106098,
+    "display": "$17.10 M",
+    "value": 17103390,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

@@ -1,12 +1,12 @@
 {
   "ticker": "EES",
-  "name": "WisdomTree U.S. SmallCap Fund",
+  "name": "U.S. SmallCap",
   "category": "Domestic Equity",
   "categoryPath": "Domestic Equity / Mid & Small Cap Core",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/ees",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/ees",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": 0.005
   },
   "aum": {
-    "display": "$639.07 M",
-    "value": 639071744,
+    "display": "$635.17 M",
+    "value": 635171260,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

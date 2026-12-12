@@ -1,12 +1,12 @@
 {
   "ticker": "QMID",
-  "name": "WisdomTree U.S. MidCap Quality Growth Fund",
+  "name": "U.S. MidCap Quality Growth",
   "category": "Domestic Equity",
   "categoryPath": "Domestic Equity / Mid & Small Cap Growth",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/qmid",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/qmid",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -0.111
   },
   "aum": {
-    "display": "$2.90 M",
-    "value": 2904234,
+    "display": "$2.18 M",
+    "value": 2183410,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

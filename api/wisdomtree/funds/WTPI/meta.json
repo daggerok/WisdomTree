@@ -1,12 +1,12 @@
 {
   "ticker": "WTPI",
-  "name": "WisdomTree Equity Premium Income Fund",
+  "name": "Equity Premium Income",
   "category": "Alternative",
   "categoryPath": "Alternative / Option-Based",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/alternative/wtpi",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/alternative/wtpi",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -0.211
   },
   "aum": {
-    "display": "$536.38 M",
-    "value": 536380000,
+    "display": "$538.16 M",
+    "value": 538156610,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

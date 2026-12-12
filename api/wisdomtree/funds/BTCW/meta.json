@@ -1,12 +1,12 @@
 {
   "ticker": "BTCW",
-  "name": "WisdomTree Bitcoin Fund",
+  "name": "Bitcoin",
   "category": "Crypto ETPs",
   "categoryPath": "Crypto ETPs / Bitcoin",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/crypto/btcw",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/crypto/btcw",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -0.348
   },
   "aum": {
-    "display": "$95.41 M",
-    "value": 95409824,
+    "display": "$94.32 M",
+    "value": 94317570,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

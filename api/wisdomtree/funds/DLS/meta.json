@@ -1,12 +1,12 @@
 {
   "ticker": "DLS",
-  "name": "WisdomTree International SmallCap Dividend Fund",
+  "name": "International SmallCap Dividend",
   "category": "International Equity",
   "categoryPath": "International Equity / International Mid & Small Cap",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/dls",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/dls",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -1.618
   },
   "aum": {
-    "display": "$942.28 M",
-    "value": 942284544,
+    "display": "$924.01 M",
+    "value": 924007100,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

@@ -1,12 +1,12 @@
 {
   "ticker": "DGRS",
-  "name": "WisdomTree U.S. SmallCap Quality Dividend Growth Fund",
+  "name": "U.S. SmallCap Quality Dividend Growth",
   "category": "Domestic Equity",
   "categoryPath": "Domestic Equity / Mid & Small Cap Core",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/dgrs",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/dgrs",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -0.011
   },
   "aum": {
-    "display": "$359.10 M",
-    "value": 359101504,
+    "display": "$356.77 M",
+    "value": 356770270,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

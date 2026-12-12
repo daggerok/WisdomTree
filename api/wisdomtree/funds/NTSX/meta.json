@@ -1,12 +1,12 @@
 {
   "ticker": "NTSX",
-  "name": "WisdomTree U.S. Efficient Core Fund",
+  "name": "U.S. Efficient Core",
   "category": "Capital Efficient ETFs",
   "categoryPath": "Capital Efficient ETFs / Core",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/capital-efficient/ntsx",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/capital-efficient/ntsx",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -45,7 +45,7 @@
   },
   "aum": {
     "display": "$1.27 B",
-    "value": 1266603136,
+    "value": 1272370820,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

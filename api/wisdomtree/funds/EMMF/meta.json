@@ -1,12 +1,12 @@
 {
   "ticker": "EMMF",
-  "name": "WisdomTree Emerging Markets Multifactor Fund",
+  "name": "Emerging Markets Multifactor",
   "category": "Emerging Markets Equity",
   "categoryPath": "Emerging Markets Equity / Emerging Markets",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/emmf",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/emmf",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -1.754
   },
   "aum": {
-    "display": "$161.68 M",
-    "value": 161680816,
+    "display": "$157.73 M",
+    "value": 157727260,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

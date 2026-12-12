@@ -1,12 +1,12 @@
 {
   "ticker": "WTBN",
-  "name": "WisdomTree Bianco Total Return Fund",
+  "name": "Bianco Total Return",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Strategic Core/Core Plus",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/wtbn",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/wtbn",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -0.025
   },
   "aum": {
-    "display": "$104.10 M",
-    "value": 104101648,
+    "display": "$104.23 M",
+    "value": 104227860,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

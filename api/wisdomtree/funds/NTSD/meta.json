@@ -1,12 +1,12 @@
 {
   "ticker": "NTSD",
-  "name": "WisdomTree Efficient U.S. Plus International Equity Fund",
+  "name": "Efficient U.S. Plus International Equity",
   "category": "Capital Efficient ETFs",
   "categoryPath": "Capital Efficient ETFs / Core",
   "source": {
     "fundPage": "https://wisdomtree.com/us/products/capital-efficient/ntsd",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/capital-efficient/ntsd",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -0.346
   },
   "aum": {
-    "display": "$47.33 M",
-    "value": 47325108,
+    "display": "$49.35 M",
+    "value": 49351430,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

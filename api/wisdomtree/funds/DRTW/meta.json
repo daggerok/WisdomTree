@@ -1,12 +1,12 @@
 {
   "ticker": "DRTW",
-  "name": "WisdomTree U.S. Core Defined Outcome Fund",
+  "name": "U.S. Core Defined Outcome",
   "category": "Alternative",
-  "categoryPath": "Alternative",
+  "categoryPath": "Alternative / -",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/alternative/drtw",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/alternative/drtw",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "N/A",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": 0.396
   },
   "aum": {
-    "display": "$1.95 M",
-    "value": 1954124,
+    "display": "$1.97 M",
+    "value": 1972810,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

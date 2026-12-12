@@ -1,12 +1,12 @@
 {
   "ticker": "DFJ",
-  "name": "WisdomTree Japan SmallCap Dividend Fund",
+  "name": "Japan SmallCap Dividend",
   "category": "International Equity",
   "categoryPath": "International Equity / Regional/Single Country Small Cap",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/dfj",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/dfj",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -2.207
   },
   "aum": {
-    "display": "$392.53 M",
-    "value": 392525184,
+    "display": "$385.74 M",
+    "value": 385738140,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

@@ -1,12 +1,12 @@
 {
   "ticker": "DEW",
-  "name": "WisdomTree Global High Dividend Fund",
+  "name": "Global High Dividend",
   "category": "International Equity",
   "categoryPath": "International Equity / Global",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/dew",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/dew",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -0.085
   },
   "aum": {
-    "display": "$164.91 M",
-    "value": 164912592,
+    "display": "$162.96 M",
+    "value": 162963170,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

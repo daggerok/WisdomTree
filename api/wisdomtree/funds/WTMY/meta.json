@@ -1,12 +1,12 @@
 {
   "ticker": "WTMY",
-  "name": "WisdomTree High Income Laddered Municipal Fund",
+  "name": "High Income Laddered Municipal",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Municipal Bonds",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/wtmy",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/wtmy",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -45,7 +45,7 @@
   },
   "aum": {
     "display": "$4.84 M",
-    "value": 4836391.5,
+    "value": 4836250,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

@@ -1,12 +1,12 @@
 {
   "ticker": "QGRW",
-  "name": "WisdomTree U.S. Quality Growth Fund",
+  "name": "U.S. Quality Growth",
   "category": "Domestic Equity",
   "categoryPath": "Domestic Equity / Large Cap Growth",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/qgrw",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/qgrw",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -0.018
   },
   "aum": {
-    "display": "$3.13 B",
-    "value": 3132249600,
+    "display": "$3.05 B",
+    "value": 3046116350,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

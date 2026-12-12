@@ -1,12 +1,12 @@
 {
   "ticker": "EPI",
-  "name": "WisdomTree India Earnings Fund",
+  "name": "India Earnings",
   "category": "Emerging Markets Equity",
   "categoryPath": "Emerging Markets Equity / Regional/Single Country",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/epi",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/epi",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -0.029
   },
   "aum": {
-    "display": "$1.86 B",
-    "value": 1858506112,
+    "display": "$1.87 B",
+    "value": 1873177220,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

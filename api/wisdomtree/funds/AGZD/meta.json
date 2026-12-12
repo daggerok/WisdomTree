@@ -1,12 +1,12 @@
 {
   "ticker": "AGZD",
-  "name": "WisdomTree Interest Rate Hedged U.S. Aggregate Bond Fund",
+  "name": "Interest Rate Hedged U.S. Aggregate Bond",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Strategic Core/Core Plus",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/agzd",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/agzd",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": 0.413
   },
   "aum": {
-    "display": "$245.32 M",
-    "value": 245321520,
+    "display": "$245.07 M",
+    "value": 245065660,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

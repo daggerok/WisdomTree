@@ -1,12 +1,12 @@
 {
   "ticker": "XC",
-  "name": "WisdomTree True Emerging Markets Fund",
+  "name": "True Emerging Markets",
   "category": "Emerging Markets Equity",
   "categoryPath": "Emerging Markets Equity / Emerging Markets",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/xc",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/xc",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -0.894
   },
   "aum": {
-    "display": "$69.81 M",
-    "value": 69812952,
+    "display": "$69.92 M",
+    "value": 69919260,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

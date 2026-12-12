@@ -1,12 +1,12 @@
 {
   "ticker": "USIN",
-  "name": "WisdomTree 7-10 Year Laddered Treasury Fund",
+  "name": "7-10 Year Laddered Treasury",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Government Strategies",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/usin",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/usin",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -0.038
   },
   "aum": {
-    "display": "$5.77 M",
-    "value": 5772968.5,
+    "display": "$5.79 M",
+    "value": 5785080,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

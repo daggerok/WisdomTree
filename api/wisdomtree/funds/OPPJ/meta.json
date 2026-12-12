@@ -1,12 +1,12 @@
 {
   "ticker": "OPPJ",
-  "name": "WisdomTree Japan Opportunities Fund",
+  "name": "Japan Opportunities",
   "category": "International Equity",
   "categoryPath": "International Equity / Regional/Single Country",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/oppj",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/oppj",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -2.817
   },
   "aum": {
-    "display": "$289.63 M",
-    "value": 289629664,
+    "display": "$280.87 M",
+    "value": 280865860,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

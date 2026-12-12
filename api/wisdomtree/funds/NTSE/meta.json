@@ -1,12 +1,12 @@
 {
   "ticker": "NTSE",
-  "name": "WisdomTree Emerging Markets Efficient Core Fund",
+  "name": "Emerging Markets Efficient Core",
   "category": "Capital Efficient ETFs",
   "categoryPath": "Capital Efficient ETFs / Core",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/capital-efficient/ntse",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/capital-efficient/ntse",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -1.03
   },
   "aum": {
-    "display": "$48.66 M",
-    "value": 48656068,
+    "display": "$47.44 M",
+    "value": 47444480,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

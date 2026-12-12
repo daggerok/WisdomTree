@@ -1,12 +1,12 @@
 {
   "ticker": "WIMA",
-  "name": "WisdomTree International Adaptive Moving Average Fund",
+  "name": "International Adaptive Moving Average",
   "category": "International Equity",
   "categoryPath": "International Equity / International",
   "source": {
     "fundPage": "https://wisdomtree.com/us/products/equity/wima",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/wima",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": 0.327
   },
   "aum": {
-    "display": "$127.30 M",
-    "value": 127297296,
+    "display": "$127.34 M",
+    "value": 127340210,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

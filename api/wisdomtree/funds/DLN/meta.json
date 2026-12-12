@@ -1,12 +1,12 @@
 {
   "ticker": "DLN",
-  "name": "WisdomTree U.S. LargeCap Dividend Fund",
+  "name": "U.S. LargeCap Dividend",
   "category": "Domestic Equity",
   "categoryPath": "Domestic Equity / Large Cap Value",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/dln",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/dln",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -0.025
   },
   "aum": {
-    "display": "$6.08 B",
-    "value": 6076118016,
+    "display": "$6.06 B",
+    "value": 6057257470,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

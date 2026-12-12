@@ -1,12 +1,12 @@
 {
   "ticker": "HYIN",
-  "name": "WisdomTree Private Credit & Alternative Income Fund",
+  "name": "Private Credit & Alternative Income",
   "category": "Alternative",
   "categoryPath": "Alternative / Credit",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/alternative/hyin",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/alternative/hyin",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -0.201
   },
   "aum": {
-    "display": "$41.34 M",
-    "value": 41335544,
+    "display": "$41.14 M",
+    "value": 41136110,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

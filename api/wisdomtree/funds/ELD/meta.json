@@ -1,12 +1,12 @@
 {
   "ticker": "ELD",
-  "name": "WisdomTree Emerging Markets Local Debt Fund",
+  "name": "Emerging Markets Local Debt",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Emerging Markets",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/eld",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/eld",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -0.228
   },
   "aum": {
-    "display": "$119.42 M",
-    "value": 119419728,
+    "display": "$119.77 M",
+    "value": 119767320,
     "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
