@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/capital-efficient/ntsx",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/capital-efficient/ntsx",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,9 +30,9 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$55.19",
-    "value": 55.19,
-    "asOfDate": "Dec 10 2026"
+    "display": "$55.44",
+    "value": 55.441,
+    "asOfDate": "Dec 11 2026"
   },
   "marketPrice": {
     "display": "$55.27",
@@ -44,17 +44,17 @@
     "value": 0.145
   },
   "aum": {
-    "display": "$1.30 B",
-    "value": 1300039936,
-    "asOfDate": "Dec 09 2026",
+    "display": "$1.27 B",
+    "value": 1266603136,
+    "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 1.14,
-    "dividendYieldText": "1.14%",
+    "dividendYield": 1.13,
+    "dividendYieldText": "1.13%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 1.09,
+    "distributionRate": 1.12,
     "secYield": 1.13,
     "secYieldText": "1.13%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"

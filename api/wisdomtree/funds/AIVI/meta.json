@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/aivi",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/aivi",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,33 +30,33 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$57.27",
-    "value": 57.275,
-    "asOfDate": "Dec 07 2026"
+    "display": "$55.20",
+    "value": 55.198,
+    "asOfDate": "Dec 11 2026"
   },
   "marketPrice": {
-    "display": "$57.23",
-    "value": 57.227,
-    "asOfDate": "Dec 07 2026"
+    "display": "$55.43",
+    "value": 55.428,
+    "asOfDate": "Dec 10 2026"
   },
   "premiumDiscount": {
-    "display": "-0.08%",
-    "value": -0.084
+    "display": "-1.34%",
+    "value": -1.344
   },
   "aum": {
-    "display": "$57.17 M",
-    "value": 57165420,
-    "asOfDate": "Dec 09 2026",
+    "display": "$56.17 M",
+    "value": 56172936,
+    "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 5.12,
-    "dividendYieldText": "5.12%",
+    "dividendYield": 5.21,
+    "dividendYieldText": "5.21%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 1.92,
-    "secYield": 2.65,
-    "secYieldText": "2.65%",
+    "distributionRate": 1.96,
+    "secYield": 2.69,
+    "secYieldText": "2.69%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {

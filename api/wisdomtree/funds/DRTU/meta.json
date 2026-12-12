@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/alternative/drtu",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/alternative/drtu",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "N/A",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,23 +30,23 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$48.14",
-    "value": 48.144,
-    "asOfDate": "Dec 10 2026"
+    "display": "$48.54",
+    "value": 48.538,
+    "asOfDate": "Dec 11 2026"
   },
   "marketPrice": {
     "display": "$48.37",
     "value": 48.371,
-    "asOfDate": "Dec 09 2026"
+    "asOfDate": "Dec 10 2026"
   },
   "premiumDiscount": {
-    "display": "—",
-    "value": null
+    "display": "0.47%",
+    "value": 0.469
   },
   "aum": {
-    "display": "$1.48 M",
-    "value": 1475547,
-    "asOfDate": "Dec 09 2026",
+    "display": "$1.44 M",
+    "value": 1444329,
+    "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {

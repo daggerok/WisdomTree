@@ -30,9 +30,9 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$91.33",
-    "value": 91.332,
-    "asOfDate": "Dec 10 2026"
+    "display": "$91.72",
+    "value": 91.725,
+    "asOfDate": "Dec 11 2026"
   },
   "marketPrice": {
     "display": "$91.31",
@@ -44,14 +44,14 @@
     "value": -0.024
   },
   "aum": {
-    "display": "$16.22 B",
-    "value": 16222162944,
-    "asOfDate": "Dec 09 2026",
+    "display": "$15.77 B",
+    "value": 15772950528,
+    "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 1.3,
-    "dividendYieldText": "1.30%",
+    "dividendYield": 1.29,
+    "dividendYieldText": "1.29%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 0.72,

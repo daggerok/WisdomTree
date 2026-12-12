@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/oppg",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/oppg",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,9 +30,9 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$35.64",
-    "value": 35.637,
-    "asOfDate": "Dec 10 2026"
+    "display": "$35.80",
+    "value": 35.8,
+    "asOfDate": "Dec 11 2026"
   },
   "marketPrice": {
     "display": "$35.38",
@@ -44,14 +44,14 @@
     "value": -0.72
   },
   "aum": {
-    "display": "$51.95 M",
-    "value": 51949820,
-    "asOfDate": "Dec 09 2026",
+    "display": "$50.78 M",
+    "value": 50782536,
+    "asOfDate": "Dec 10 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 0.56,
-    "dividendYieldText": "0.56%",
+    "dividendYield": 0.55,
+    "dividendYieldText": "0.55%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 0,
