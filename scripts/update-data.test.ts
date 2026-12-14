@@ -1139,7 +1139,7 @@ describe('pipeline 8', () => {
     expect(JSON.stringify(s.meta('AAA'))).not.toBe(meta);
     const from = Date.UTC(2026, 8, 25) / 1000 - 10 * 86_400; // last published day minus 10 days
     expect(s.calls.some((call) => call.url.includes('finance.yahoo.com') && call.url.includes(`period1=${from}&`))).toBe(true);
-    const lines = warned.filter((line) => line.startsWith('[ chart    ] AAA:'));
+    const lines = warned.filter((line) => line.startsWith('[ chart     ] AAA:'));
     expect(lines).toHaveLength(1);
     expect(lines[0]).toContain('kept the published history');
   });
