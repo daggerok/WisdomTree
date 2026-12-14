@@ -1,6 +1,6 @@
 {
   "ticker": "ELD",
-  "name": "Emerging Markets Local Debt",
+  "name": "WisdomTree Emerging Markets Local Debt Fund",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Emerging Markets",
   "source": {
@@ -46,7 +46,7 @@
   "aum": {
     "display": "$119.77 M",
     "value": 119767320,
-    "asOfDate": "Dec 10 2026",
+    "asOfDate": "Dec 11 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -2084,8 +2084,8 @@
       "history/005.json"
     ],
     "pageSize": 1000,
-    "totalRows": 4112,
-    "asOf": "Dec 11 2026",
+    "totalRows": 4113,
+    "asOf": "Dec 14 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

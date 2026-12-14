@@ -1,6 +1,6 @@
 {
   "ticker": "CXSE",
-  "name": "China ex-State-Owned Enterprises",
+  "name": "WisdomTree China ex-State-Owned Enterprises Fund",
   "category": "Emerging Markets Equity",
   "categoryPath": "Emerging Markets Equity / Regional/Single Country",
   "source": {
@@ -45,8 +45,8 @@
   },
   "aum": {
     "display": "$350.62 M",
-    "value": 350617410,
-    "asOfDate": "Dec 10 2026",
+    "value": 350617408,
+    "asOfDate": "Dec 11 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -568,8 +568,8 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3577,
-    "asOf": "Dec 11 2026",
+    "totalRows": 3578,
+    "asOf": "Dec 14 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

@@ -1,6 +1,6 @@
 {
   "ticker": "WTIP",
-  "name": "Inflation Plus",
+  "name": "WisdomTree Inflation Plus Fund",
   "category": "Alternative",
   "categoryPath": "Alternative / Commodities",
   "source": {
@@ -45,8 +45,8 @@
   },
   "aum": {
     "display": "$24.54 M",
-    "value": 24543390,
-    "asOfDate": "Dec 10 2026",
+    "value": 24543392,
+    "asOfDate": "Dec 11 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -310,8 +310,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 374,
-    "asOf": "Dec 11 2026",
+    "totalRows": 375,
+    "asOf": "Dec 14 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

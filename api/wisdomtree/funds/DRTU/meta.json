@@ -1,8 +1,8 @@
 {
   "ticker": "DRTU",
-  "name": "Unconstrained Defined Outcome",
+  "name": "WisdomTree Unconstrained Defined Outcome Fund",
   "category": "Alternative",
-  "categoryPath": "Alternative / -",
+  "categoryPath": "Alternative",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/alternative/drtu",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/alternative/drtu",
@@ -45,8 +45,8 @@
   },
   "aum": {
     "display": "$1.46 M",
-    "value": 1456130,
-    "asOfDate": "Dec 10 2026",
+    "value": 1456134,
+    "asOfDate": "Dec 11 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -147,8 +147,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2,
-    "asOf": "Dec 10 2026",
+    "totalRows": 4,
+    "asOf": "Dec 14 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

@@ -1,6 +1,6 @@
 {
   "ticker": "WTAL",
-  "name": "Global Alpha",
+  "name": "WisdomTree Global Alpha Fund",
   "category": "Capital Efficient ETFs",
   "categoryPath": "Capital Efficient ETFs / Long/Short",
   "source": {
@@ -46,7 +46,7 @@
   "aum": {
     "display": "$4.59 M",
     "value": 4588160,
-    "asOfDate": "Dec 10 2026",
+    "asOfDate": "Dec 11 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -147,8 +147,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 45,
-    "asOf": "Dec 11 2026",
+    "totalRows": 46,
+    "asOf": "Dec 14 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

@@ -2,11 +2,11 @@
   "ticker": "WCLD",
   "name": "WisdomTree Cloud Computing Fund",
   "category": "Thematic",
-  "categoryPath": "Megatrends / -",
+  "categoryPath": "Megatrends",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/megatrends/wcld",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/megatrends/wcld",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -45,8 +45,8 @@
   },
   "aum": {
     "display": "$273.35 M",
-    "value": 273347230,
-    "asOfDate": "Dec 10 2026",
+    "value": 273347232,
+    "asOfDate": "Dec 11 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -191,8 +191,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1827,
-    "asOf": "Dec 11 2026",
+    "totalRows": 1828,
+    "asOf": "Dec 14 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

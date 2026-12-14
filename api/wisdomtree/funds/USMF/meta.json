@@ -1,6 +1,6 @@
 {
   "ticker": "USMF",
-  "name": "U.S. Multifactor",
+  "name": "WisdomTree U.S. Multifactor Fund",
   "category": "Domestic Equity",
   "categoryPath": "Domestic Equity / Large Cap Core",
   "source": {
@@ -46,7 +46,7 @@
   "aum": {
     "display": "$163.09 M",
     "value": 163093040,
-    "asOfDate": "Dec 10 2026",
+    "asOfDate": "Dec 11 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -536,8 +536,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2377,
-    "asOf": "Dec 11 2026",
+    "totalRows": 2378,
+    "asOf": "Dec 14 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

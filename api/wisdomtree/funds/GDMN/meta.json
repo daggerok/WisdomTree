@@ -1,6 +1,6 @@
 {
   "ticker": "GDMN",
-  "name": "Efficient Gold Plus Gold Miners Strategy",
+  "name": "WisdomTree Efficient Gold Plus Gold Miners Strategy Fund",
   "category": "Capital Efficient ETFs",
   "categoryPath": "Capital Efficient ETFs / Tactical",
   "source": {
@@ -45,8 +45,8 @@
   },
   "aum": {
     "display": "$118.88 M",
-    "value": 118875540,
-    "asOfDate": "Dec 10 2026",
+    "value": 118875536,
+    "asOfDate": "Dec 11 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -241,8 +241,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1252,
-    "asOf": "Dec 11 2026",
+    "totalRows": 1253,
+    "asOf": "Dec 14 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

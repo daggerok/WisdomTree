@@ -1,6 +1,6 @@
 {
   "ticker": "NTSI",
-  "name": "International Efficient Core",
+  "name": "WisdomTree International Efficient Core Fund",
   "category": "Capital Efficient ETFs",
   "categoryPath": "Capital Efficient ETFs / Core",
   "source": {
@@ -45,8 +45,8 @@
   },
   "aum": {
     "display": "$471.28 M",
-    "value": 471279970,
-    "asOfDate": "Dec 10 2026",
+    "value": 471279968,
+    "asOfDate": "Dec 11 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -392,8 +392,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1397,
-    "asOf": "Dec 11 2026",
+    "totalRows": 1398,
+    "asOf": "Dec 14 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

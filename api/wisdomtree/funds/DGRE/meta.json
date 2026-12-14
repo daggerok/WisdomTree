@@ -1,6 +1,6 @@
 {
   "ticker": "DGRE",
-  "name": "Emerging Markets Quality Dividend Growth",
+  "name": "WisdomTree Emerging Markets Quality Dividend Growth Fund",
   "category": "Emerging Markets Equity",
   "categoryPath": "Emerging Markets Equity / Emerging Markets",
   "source": {
@@ -46,7 +46,7 @@
   "aum": {
     "display": "$134.07 M",
     "value": 134067120,
-    "asOfDate": "Dec 10 2026",
+    "asOfDate": "Dec 11 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -634,8 +634,8 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3362,
-    "asOf": "Dec 11 2026",
+    "totalRows": 3363,
+    "asOf": "Dec 14 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

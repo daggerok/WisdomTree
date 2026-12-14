@@ -1,6 +1,6 @@
 {
   "ticker": "WTMF",
-  "name": "Managed Futures Strategy",
+  "name": "WisdomTree Managed Futures Strategy Fund",
   "category": "Alternative",
   "categoryPath": "Alternative / Managed Futures",
   "source": {
@@ -45,8 +45,8 @@
   },
   "aum": {
     "display": "$246.99 M",
-    "value": 246991580,
-    "asOfDate": "Dec 10 2026",
+    "value": 246991584,
+    "asOfDate": "Dec 11 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -304,8 +304,8 @@
       "history/005.json"
     ],
     "pageSize": 1000,
-    "totalRows": 4008,
-    "asOf": "Dec 11 2026",
+    "totalRows": 4009,
+    "asOf": "Dec 14 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

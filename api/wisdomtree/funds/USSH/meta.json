@@ -1,6 +1,6 @@
 {
   "ticker": "USSH",
-  "name": "1-3 Year Laddered Treasury",
+  "name": "WisdomTree 1-3 Year Laddered Treasury Fund",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Government Strategies",
   "source": {
@@ -46,7 +46,7 @@
   "aum": {
     "display": "$22.46 M",
     "value": 22455940,
-    "asOfDate": "Dec 10 2026",
+    "asOfDate": "Dec 11 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -514,8 +514,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 690,
-    "asOf": "Dec 11 2026",
+    "totalRows": 691,
+    "asOf": "Dec 14 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

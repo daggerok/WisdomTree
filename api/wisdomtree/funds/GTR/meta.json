@@ -1,6 +1,6 @@
 {
   "ticker": "GTR",
-  "name": "Target Range",
+  "name": "WisdomTree Target Range Fund",
   "category": "Alternative",
   "categoryPath": "Alternative / Option-Based",
   "source": {
@@ -45,8 +45,8 @@
   },
   "aum": {
     "display": "$62.90 M",
-    "value": 62904500,
-    "asOfDate": "Dec 10 2026",
+    "value": 62904504,
+    "asOfDate": "Dec 11 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -321,8 +321,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1301,
-    "asOf": "Dec 11 2026",
+    "totalRows": 1302,
+    "asOf": "Dec 14 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

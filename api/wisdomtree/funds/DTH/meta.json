@@ -1,6 +1,6 @@
 {
   "ticker": "DTH",
-  "name": "International High Dividend",
+  "name": "WisdomTree International High Dividend Fund",
   "category": "International Equity",
   "categoryPath": "International Equity / International",
   "source": {
@@ -45,8 +45,8 @@
   },
   "aum": {
     "display": "$615.18 M",
-    "value": 615177540,
-    "asOfDate": "Dec 10 2026",
+    "value": 615177536,
+    "asOfDate": "Dec 11 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -921,8 +921,8 @@
       "history/006.json"
     ],
     "pageSize": 1000,
-    "totalRows": 5155,
-    "asOf": "Dec 11 2026",
+    "totalRows": 5156,
+    "asOf": "Dec 14 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

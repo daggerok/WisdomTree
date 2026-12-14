@@ -1,6 +1,6 @@
 {
   "ticker": "WTMU",
-  "name": "Core Laddered Municipal",
+  "name": "WisdomTree Core Laddered Municipal Fund",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Municipal Bonds",
   "source": {
@@ -45,8 +45,8 @@
   },
   "aum": {
     "display": "$8.95 M",
-    "value": 8950560,
-    "asOfDate": "Dec 10 2026",
+    "value": 8950558,
+    "asOfDate": "Dec 11 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -350,8 +350,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 426,
-    "asOf": "Dec 11 2026",
+    "totalRows": 427,
+    "asOf": "Dec 14 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

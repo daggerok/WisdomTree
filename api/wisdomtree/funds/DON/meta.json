@@ -1,6 +1,6 @@
 {
   "ticker": "DON",
-  "name": "U.S. MidCap Dividend",
+  "name": "WisdomTree U.S. MidCap Dividend Fund",
   "category": "Domestic Equity",
   "categoryPath": "Domestic Equity / Mid & Small Cap Value",
   "source": {
@@ -45,8 +45,8 @@
   },
   "aum": {
     "display": "$3.76 B",
-    "value": 3755651070,
-    "asOfDate": "Dec 10 2026",
+    "value": 3755651072,
+    "asOfDate": "Dec 11 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -2130,8 +2130,8 @@
       "history/006.json"
     ],
     "pageSize": 1000,
-    "totalRows": 5155,
-    "asOf": "Dec 11 2026",
+    "totalRows": 5156,
+    "asOf": "Dec 14 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
