@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/shag",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/shag",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,22 +30,22 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$46.67",
-    "value": 46.67,
-    "asOfDate": "Dec 11 2026"
+    "display": "$46.73",
+    "value": 46.727,
+    "asOfDate": "Dec 14 2026"
   },
   "marketPrice": {
     "display": "$46.66",
     "value": 46.66,
-    "asOfDate": "Dec 10 2026"
+    "asOfDate": "Dec 11 2026"
   },
   "premiumDiscount": {
-    "display": "0.03%",
-    "value": 0.026
+    "display": "-0.02%",
+    "value": -0.02
   },
   "aum": {
     "display": "$65.34 M",
-    "value": 65337524,
+    "value": 65337520,
     "asOfDate": "Dec 11 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

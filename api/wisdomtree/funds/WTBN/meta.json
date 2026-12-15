@@ -1,6 +1,6 @@
 {
   "ticker": "WTBN",
-  "name": "WisdomTree Bianco Total Return Fund",
+  "name": "Bianco Total Return",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Strategic Core/Core Plus",
   "source": {
@@ -45,13 +45,13 @@
   },
   "aum": {
     "display": "$104.23 M",
-    "value": 104227864,
+    "value": 104227860,
     "asOfDate": "Dec 11 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 4.15,
-    "dividendYieldText": "4.15%",
+    "dividendYield": 4.14,
+    "dividendYieldText": "4.14%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 4.2,

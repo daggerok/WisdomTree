@@ -1,6 +1,6 @@
 {
   "ticker": "MTGP",
-  "name": "WisdomTree Mortgage Plus Bond Fund",
+  "name": "Mortgage Plus Bond",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Securitized Sector",
   "source": {
@@ -50,8 +50,8 @@
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 4.72,
-    "dividendYieldText": "4.72%",
+    "dividendYield": 4.71,
+    "dividendYieldText": "4.71%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 6.21,

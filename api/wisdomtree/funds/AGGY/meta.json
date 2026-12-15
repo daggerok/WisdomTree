@@ -1,6 +1,6 @@
 {
   "ticker": "AGGY",
-  "name": "WisdomTree Yield Enhanced U.S. Aggregate Bond Fund",
+  "name": "Yield Enhanced U.S. Aggregate Bond",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Strategic Core/Core Plus",
   "source": {
@@ -45,13 +45,13 @@
   },
   "aum": {
     "display": "$880.43 M",
-    "value": 880432064,
+    "value": 880432060,
     "asOfDate": "Dec 11 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 4.79,
-    "dividendYieldText": "4.79%",
+    "dividendYield": 4.78,
+    "dividendYieldText": "4.78%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 4.72,
