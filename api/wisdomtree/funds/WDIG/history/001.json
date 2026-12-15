@@ -2,7 +2,7 @@
   "ticker": "WDIG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 153,
+  "totalRows": 154,
   "headers": [
     "Date",
     "Close",
@@ -927,6 +927,12 @@
       "Close": "25.81999969482422",
       "Adj Close": "25.82",
       "Volume": "2400"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "25.82110023498535",
+      "Adj Close": "25.82",
+      "Volume": "35"
     }
   ]
 }

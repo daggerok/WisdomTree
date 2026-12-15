@@ -2,7 +2,7 @@
   "ticker": "CXSE",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3578,
+  "totalRows": 3579,
   "headers": [
     "Date",
     "Close",
@@ -3477,6 +3477,12 @@
       "Close": "30.18000030517578",
       "Adj Close": "30.18",
       "Volume": "12600"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "30.149999618530273",
+      "Adj Close": "30.15",
+      "Volume": "1555"
     }
   ]
 }
