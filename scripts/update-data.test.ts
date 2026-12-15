@@ -11,6 +11,7 @@ import {
   parseCatalogMarkdown, parseChart, parseFundListJson, parseNportFiling, parseOfficialDistributions, parseSecCompanyNames, parseSecFundTickers,
   parseProductPageSummary, parseRange, parseTopHoldingsMarkdown, parseRanges, performanceAsOfDate, priceReturns, readConfig, readKnownRows, resolveControls,
   rowFromMeta, runUpdate, runtimeControls, setApiRoot, toIsoDate, withoutYoungOfficialReturns, writeIndex, yahooChartQuery,
+  cliFlags, CLI_FLAGS_HELP,
 } from './update-data';
 
 // ---------------------------------------------------------------------------
@@ -110,6 +111,7 @@ describe('controls', () => {
       expect(() => resolveControls({}, {}, {}, env)).toThrow();
     }
   });
+  test('cli flags set their env vars', () => { expect(cliFlags(['-l', '3', '-p', '2']).env).toEqual({ MAX_FETCHES: '3', CONCURRENCY: '2' }); expect(CLI_FLAGS_HELP).toContain('--limit'); expect(CLI_FLAGS_HELP).toContain('for tests'); });
 });
 
 describe('controls 2', () => {
