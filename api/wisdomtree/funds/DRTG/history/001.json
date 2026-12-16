@@ -2,7 +2,7 @@
   "ticker": "DRTG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 5,
+  "totalRows": 4,
   "headers": [
     "Date",
     "Close",
@@ -33,12 +33,6 @@
       "Close": "49.22600173950195",
       "Adj Close": "49.23",
       "Volume": "0"
-    },
-    {
-      "Date": "Dec 15 2026",
-      "Close": "49.540199279785156",
-      "Adj Close": "49.54",
-      "Volume": "24"
     }
   ]
 }

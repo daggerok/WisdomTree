@@ -2,7 +2,7 @@
   "ticker": "WIMA",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 193,
+  "totalRows": 192,
   "headers": [
     "Date",
     "Close",
@@ -1161,12 +1161,6 @@
       "Close": "40.2400016784668",
       "Adj Close": "40.24",
       "Volume": "8500"
-    },
-    {
-      "Date": "Dec 15 2026",
-      "Close": "40.244998931884766",
-      "Adj Close": "40.24",
-      "Volume": "5726"
     }
   ]
 }

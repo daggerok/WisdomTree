@@ -2,7 +2,7 @@
   "ticker": "DEW",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5157,
+  "totalRows": 5156,
   "headers": [
     "Date",
     "Close",
@@ -945,12 +945,6 @@
       "Close": "69.2300033569336",
       "Adj Close": "69.23",
       "Volume": "4200"
-    },
-    {
-      "Date": "Dec 15 2026",
-      "Close": "67.97000122070312",
-      "Adj Close": "67.97",
-      "Volume": "7263"
     }
   ]
 }

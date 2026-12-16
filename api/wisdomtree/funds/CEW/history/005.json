@@ -2,7 +2,7 @@
   "ticker": "CEW",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4413,
+  "totalRows": 4412,
   "headers": [
     "Date",
     "Close",
@@ -2481,12 +2481,6 @@
       "Close": "19.079999923706055",
       "Adj Close": "19.08",
       "Volume": "42200"
-    },
-    {
-      "Date": "Dec 15 2026",
-      "Close": "19.139999389648438",
-      "Adj Close": "19.14",
-      "Volume": "4619"
     }
   ]
 }
