@@ -2,7 +2,7 @@
   "ticker": "DRTU",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 4,
+  "totalRows": 5,
   "headers": [
     "Date",
     "Close",
@@ -33,6 +33,12 @@
       "Close": "48.244998931884766",
       "Adj Close": "48.24",
       "Volume": "0"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "47.66680145263672",
+      "Adj Close": "47.67",
+      "Volume": "122"
     }
   ]
 }

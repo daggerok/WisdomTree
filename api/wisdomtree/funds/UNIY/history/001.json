@@ -2,7 +2,7 @@
   "ticker": "UNIY",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 967,
+  "totalRows": 968,
   "headers": [
     "Date",
     "Close",
@@ -5811,6 +5811,12 @@
       "Close": "46.880001068115234",
       "Adj Close": "46.88",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "46.90530014038086",
+      "Adj Close": "46.91",
+      "Volume": "11"
     }
   ]
 }
