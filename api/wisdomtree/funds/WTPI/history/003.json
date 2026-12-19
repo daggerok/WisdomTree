@@ -2,7 +2,7 @@
   "ticker": "WTPI",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2717,
+  "totalRows": 2720,
   "headers": [
     "Date",
     "Close",
@@ -4311,6 +4311,24 @@
       "Close": "30.309999465942383",
       "Adj Close": "30.31",
       "Volume": "152100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "29.969999313354492",
+      "Adj Close": "29.97",
+      "Volume": "192800"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "30.15999984741211",
+      "Adj Close": "30.16",
+      "Volume": "200300"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "30.84000015258789",
+      "Adj Close": "30.84",
+      "Volume": "268900"
     }
   ]
 }

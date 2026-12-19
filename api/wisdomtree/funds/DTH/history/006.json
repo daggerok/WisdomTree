@@ -2,7 +2,7 @@
   "ticker": "DTH",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5156,
+  "totalRows": 5160,
   "headers": [
     "Date",
     "Close",
@@ -945,6 +945,30 @@
       "Close": "53.40999984741211",
       "Adj Close": "53.41",
       "Volume": "12200"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "52.779998779296875",
+      "Adj Close": "52.78",
+      "Volume": "31100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "52.5",
+      "Adj Close": "52.5",
+      "Volume": "93100"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "53.209999084472656",
+      "Adj Close": "53.21",
+      "Volume": "89400"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "53.45000076293945",
+      "Adj Close": "53.45",
+      "Volume": "80435"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "ticker": "EES",
-  "name": "U.S. SmallCap",
+  "name": "WisdomTree U.S. SmallCap Fund",
   "category": "Domestic Equity",
   "categoryPath": "Domestic Equity / Mid & Small Cap Core",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/ees",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/ees",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,33 +30,33 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$61.67",
-    "value": 61.667,
-    "asOfDate": "Dec 11 2026"
+    "display": "$61.33",
+    "value": 61.334,
+    "asOfDate": "Dec 17 2026"
   },
   "marketPrice": {
-    "display": "$62.05",
-    "value": 62.049,
-    "asOfDate": "Dec 10 2026"
+    "display": "$61.32",
+    "value": 61.32,
+    "asOfDate": "Dec 17 2026"
   },
   "premiumDiscount": {
-    "display": "0.01%",
-    "value": 0.005
+    "display": "-0.02%",
+    "value": -0.022
   },
   "aum": {
-    "display": "$635.17 M",
-    "value": 635171260,
-    "asOfDate": "Dec 11 2026",
+    "display": "$631.74 M",
+    "value": 631736768,
+    "asOfDate": "Dec 17 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 1.26,
-    "dividendYieldText": "1.26%",
+    "dividendYield": 1.24,
+    "dividendYieldText": "1.24%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 1.32,
-    "secYield": 1.22,
-    "secYieldText": "1.22%",
+    "distributionRate": 1.34,
+    "secYield": 1.3,
+    "secYieldText": "1.30%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -991,8 +991,8 @@
       "history/005.json"
     ],
     "pageSize": 1000,
-    "totalRows": 4984,
-    "asOf": "Dec 14 2026",
+    "totalRows": 4988,
+    "asOf": "Dec 18 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

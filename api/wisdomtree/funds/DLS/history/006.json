@@ -2,7 +2,7 @@
   "ticker": "DLS",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5156,
+  "totalRows": 5160,
   "headers": [
     "Date",
     "Close",
@@ -945,6 +945,30 @@
       "Close": "81.06999969482422",
       "Adj Close": "81.07",
       "Volume": "20100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "80.75",
+      "Adj Close": "80.75",
+      "Volume": "26300"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "80.5999984741211",
+      "Adj Close": "80.6",
+      "Volume": "35900"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "81.9800033569336",
+      "Adj Close": "81.98",
+      "Volume": "47200"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "82.16999816894531",
+      "Adj Close": "82.17",
+      "Volume": "17419"
     }
   ]
 }

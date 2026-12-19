@@ -2,7 +2,7 @@
   "ticker": "WSPC",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 111,
+  "totalRows": 115,
   "headers": [
     "Date",
     "Close",
@@ -675,6 +675,30 @@
       "Close": "23.649999618530273",
       "Adj Close": "23.65",
       "Volume": "4600"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "23.59000015258789",
+      "Adj Close": "23.59",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "23.309999465942383",
+      "Adj Close": "23.31",
+      "Volume": "700"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "24.040000915527344",
+      "Adj Close": "24.04",
+      "Volume": "400"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "24.93779945373535",
+      "Adj Close": "24.94",
+      "Volume": "109"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "EZM",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4984,
+  "totalRows": 4988,
   "headers": [
     "Date",
     "Close",
@@ -5913,6 +5913,30 @@
       "Close": "70.94999694824219",
       "Adj Close": "70.95",
       "Volume": "114300"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "69.61000061035156",
+      "Adj Close": "69.61",
+      "Volume": "19600"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "70.13999938964844",
+      "Adj Close": "70.14",
+      "Volume": "104600"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "71.38999938964844",
+      "Adj Close": "71.39",
+      "Volume": "43100"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "72.18560028076172",
+      "Adj Close": "72.19",
+      "Volume": "29228"
     }
   ]
 }

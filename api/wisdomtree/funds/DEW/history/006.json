@@ -2,7 +2,7 @@
   "ticker": "DEW",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5156,
+  "totalRows": 5160,
   "headers": [
     "Date",
     "Close",
@@ -945,6 +945,30 @@
       "Close": "69.2300033569336",
       "Adj Close": "69.23",
       "Volume": "4200"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "67.97000122070312",
+      "Adj Close": "67.97",
+      "Volume": "7300"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "68.05999755859375",
+      "Adj Close": "68.06",
+      "Volume": "25500"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "68.77999877929688",
+      "Adj Close": "68.78",
+      "Volume": "12800"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "69.39600372314453",
+      "Adj Close": "69.4",
+      "Volume": "6886"
     }
   ]
 }

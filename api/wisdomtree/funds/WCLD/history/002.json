@@ -2,7 +2,7 @@
   "ticker": "WCLD",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1828,
+  "totalRows": 1831,
   "headers": [
     "Date",
     "Close",
@@ -4977,6 +4977,24 @@
       "Close": "40.2400016784668",
       "Adj Close": "40.24",
       "Volume": "419700"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "40.290000915527344",
+      "Adj Close": "40.29",
+      "Volume": "255100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "40.560001373291016",
+      "Adj Close": "40.56",
+      "Volume": "162500"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "41.369998931884766",
+      "Adj Close": "41.37",
+      "Volume": "127500"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "DXJ",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5156,
+  "totalRows": 5160,
   "headers": [
     "Date",
     "Close",
@@ -945,6 +945,30 @@
       "Close": "56.720001220703125",
       "Adj Close": "56.72",
       "Volume": "1882900"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "56.130001068115234",
+      "Adj Close": "56.13",
+      "Volume": "601000"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "56.43000030517578",
+      "Adj Close": "56.43",
+      "Volume": "416200"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "57.779998779296875",
+      "Adj Close": "57.78",
+      "Volume": "497500"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "58.20000076293945",
+      "Adj Close": "58.2",
+      "Volume": "582683"
     }
   ]
 }

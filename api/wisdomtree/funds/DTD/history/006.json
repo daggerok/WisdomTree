@@ -2,7 +2,7 @@
   "ticker": "DTD",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5156,
+  "totalRows": 5160,
   "headers": [
     "Date",
     "Close",
@@ -945,6 +945,30 @@
       "Close": "90.19999694824219",
       "Adj Close": "90.2",
       "Volume": "23100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "88.79000091552734",
+      "Adj Close": "88.79",
+      "Volume": "26000"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "89.37999725341797",
+      "Adj Close": "89.38",
+      "Volume": "41000"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "91.22000122070312",
+      "Adj Close": "91.22",
+      "Volume": "285800"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "92.39990234375",
+      "Adj Close": "92.4",
+      "Volume": "25490"
     }
   ]
 }

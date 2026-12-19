@@ -1,12 +1,12 @@
 {
   "ticker": "WTMU",
-  "name": "Core Laddered Municipal",
+  "name": "WisdomTree Core Laddered Municipal Fund",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Municipal Bonds",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/wtmu",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/wtmu",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,33 +30,33 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$24.86",
-    "value": 24.863,
-    "asOfDate": "Dec 11 2026"
+    "display": "$24.81",
+    "value": 24.81,
+    "asOfDate": "Dec 17 2026"
   },
   "marketPrice": {
-    "display": "$24.87",
-    "value": 24.87,
-    "asOfDate": "Dec 10 2026"
+    "display": "$24.80",
+    "value": 24.805,
+    "asOfDate": "Dec 17 2026"
   },
   "premiumDiscount": {
-    "display": "-0.03%",
-    "value": -0.027
+    "display": "-0.02%",
+    "value": -0.019
   },
   "aum": {
-    "display": "$8.95 M",
-    "value": 8950560,
-    "asOfDate": "Dec 11 2026",
+    "display": "$8.93 M",
+    "value": 8931491,
+    "asOfDate": "Dec 17 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 3.26,
-    "dividendYieldText": "3.26%",
+    "dividendYield": 3.27,
+    "dividendYieldText": "3.27%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 3.14,
-    "secYield": 3.59,
-    "secYieldText": "3.59%",
+    "secYield": 3.65,
+    "secYieldText": "3.65%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -350,8 +350,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 427,
-    "asOf": "Dec 14 2026",
+    "totalRows": 431,
+    "asOf": "Dec 18 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

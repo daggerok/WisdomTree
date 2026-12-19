@@ -1,12 +1,12 @@
 {
   "ticker": "WCBR",
-  "name": "Cybersecurity",
+  "name": "WisdomTree Cybersecurity Fund",
   "category": "Thematic",
-  "categoryPath": "Megatrends / -",
+  "categoryPath": "Megatrends",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/megatrends/wcbr",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/megatrends/wcbr",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,23 +30,23 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$51.22",
-    "value": 51.218,
-    "asOfDate": "Dec 10 2026"
+    "display": "$53.65",
+    "value": 53.652,
+    "asOfDate": "Dec 17 2026"
   },
   "marketPrice": {
-    "display": "$51.18",
-    "value": 51.18,
-    "asOfDate": "Dec 10 2026"
+    "display": "$53.83",
+    "value": 53.83,
+    "asOfDate": "Dec 17 2026"
   },
   "premiumDiscount": {
-    "display": "-0.07%",
-    "value": -0.074
+    "display": "0.33%",
+    "value": 0.331
   },
   "aum": {
-    "display": "$322.10 M",
-    "value": 322099940,
-    "asOfDate": "Dec 11 2026",
+    "display": "$359.47 M",
+    "value": 359467360,
+    "asOfDate": "Dec 17 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -55,8 +55,8 @@
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 0,
-    "secYield": -0.3,
-    "secYieldText": "-0.30%",
+    "secYield": -0.32,
+    "secYieldText": "-0.32%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -225,8 +225,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1477,
-    "asOf": "Dec 14 2026",
+    "totalRows": 1480,
+    "asOf": "Dec 17 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

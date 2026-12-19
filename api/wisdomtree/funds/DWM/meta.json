@@ -30,23 +30,23 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$69.36",
-    "value": 69.357,
-    "asOfDate": "Dec 15 2026"
+    "display": "$69.88",
+    "value": 69.881,
+    "asOfDate": "Dec 18 2026"
   },
   "marketPrice": {
-    "display": "$69.46",
-    "value": 69.46,
-    "asOfDate": "Dec 14 2026"
+    "display": "$69.56",
+    "value": 69.555,
+    "asOfDate": "Dec 17 2026"
   },
   "premiumDiscount": {
-    "display": "-0.80%",
-    "value": -0.797
+    "display": "0.42%",
+    "value": 0.425
   },
   "aum": {
-    "display": "$624.99 M",
-    "value": 624988350,
-    "asOfDate": "Dec 11 2026",
+    "display": "$616.41 M",
+    "value": 616411328,
+    "asOfDate": "Dec 17 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -54,9 +54,9 @@
     "dividendYieldText": "2.86%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 1.66,
-    "secYield": 2.47,
-    "secYieldText": "2.47%",
+    "distributionRate": 1.67,
+    "secYield": 2.56,
+    "secYieldText": "2.56%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -934,8 +934,8 @@
       "history/006.json"
     ],
     "pageSize": 1000,
-    "totalRows": 5156,
-    "asOf": "Dec 14 2026",
+    "totalRows": 5160,
+    "asOf": "Dec 18 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

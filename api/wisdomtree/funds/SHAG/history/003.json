@@ -2,7 +2,7 @@
   "ticker": "SHAG",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2406,
+  "totalRows": 2409,
   "headers": [
     "Date",
     "Close",
@@ -2445,6 +2445,24 @@
       "Close": "46.72700119018555",
       "Adj Close": "46.73",
       "Volume": "1700"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "46.73500061035156",
+      "Adj Close": "46.74",
+      "Volume": "3000"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "46.71500015258789",
+      "Adj Close": "46.72",
+      "Volume": "9300"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "46.595001220703125",
+      "Adj Close": "46.6",
+      "Volume": "12900"
     }
   ]
 }

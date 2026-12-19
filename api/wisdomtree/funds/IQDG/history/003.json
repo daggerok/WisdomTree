@@ -2,7 +2,7 @@
   "ticker": "IQDG",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2688,
+  "totalRows": 2692,
   "headers": [
     "Date",
     "Close",
@@ -4137,6 +4137,30 @@
       "Close": "40.275001525878906",
       "Adj Close": "40.27",
       "Volume": "28200"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "39.845001220703125",
+      "Adj Close": "39.85",
+      "Volume": "30100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "39.720001220703125",
+      "Adj Close": "39.72",
+      "Volume": "44900"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "40.36000061035156",
+      "Adj Close": "40.36",
+      "Volume": "55700"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "40.380001068115234",
+      "Adj Close": "40.38",
+      "Volume": "75603"
     }
   ]
 }

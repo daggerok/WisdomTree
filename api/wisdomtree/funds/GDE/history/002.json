@@ -2,7 +2,7 @@
   "ticker": "GDE",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1191,
+  "totalRows": 1195,
   "headers": [
     "Date",
     "Close",
@@ -1155,6 +1155,30 @@
       "Close": "44.77000045776367",
       "Adj Close": "44.77",
       "Volume": "94100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "44.810001373291016",
+      "Adj Close": "44.81",
+      "Volume": "69600"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "44.619998931884766",
+      "Adj Close": "44.62",
+      "Volume": "53900"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "46.61000061035156",
+      "Adj Close": "46.61",
+      "Volume": "100600"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "46.720001220703125",
+      "Adj Close": "46.72",
+      "Volume": "55503"
     }
   ]
 }

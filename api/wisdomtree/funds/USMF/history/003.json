@@ -2,7 +2,7 @@
   "ticker": "USMF",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2378,
+  "totalRows": 2382,
   "headers": [
     "Date",
     "Close",
@@ -2277,6 +2277,30 @@
       "Close": "47.11000061035156",
       "Adj Close": "47.11",
       "Volume": "38900"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "46.53099822998047",
+      "Adj Close": "46.53",
+      "Volume": "12700"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "47.141998291015625",
+      "Adj Close": "47.14",
+      "Volume": "20800"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "48.000999450683594",
+      "Adj Close": "48",
+      "Volume": "13700"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "48.599300384521484",
+      "Adj Close": "48.6",
+      "Volume": "5367"
     }
   ]
 }

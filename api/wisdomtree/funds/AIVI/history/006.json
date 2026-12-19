@@ -2,7 +2,7 @@
   "ticker": "AIVI",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5156,
+  "totalRows": 5160,
   "headers": [
     "Date",
     "Close",
@@ -945,6 +945,30 @@
       "Close": "54.650001525878906",
       "Adj Close": "54.65",
       "Volume": "1300"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "53.91999816894531",
+      "Adj Close": "53.92",
+      "Volume": "2800"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "53.66999816894531",
+      "Adj Close": "53.67",
+      "Volume": "2100"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "54.43000030517578",
+      "Adj Close": "54.43",
+      "Volume": "2700"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "54.69279861450195",
+      "Adj Close": "54.69",
+      "Volume": "730"
     }
   ]
 }

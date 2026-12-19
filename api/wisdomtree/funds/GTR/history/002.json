@@ -2,7 +2,7 @@
   "ticker": "GTR",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1302,
+  "totalRows": 1306,
   "headers": [
     "Date",
     "Close",
@@ -1821,6 +1821,30 @@
       "Close": "23.107999801635742",
       "Adj Close": "23.11",
       "Volume": "15300"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "22.7450008392334",
+      "Adj Close": "22.75",
+      "Volume": "10900"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "22.95199966430664",
+      "Adj Close": "22.95",
+      "Volume": "13200"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "23.511999130249023",
+      "Adj Close": "23.51",
+      "Volume": "72500"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "23.71500015258789",
+      "Adj Close": "23.72",
+      "Volume": "26614"
     }
   ]
 }

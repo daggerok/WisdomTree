@@ -2,7 +2,7 @@
   "ticker": "AGGY",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2876,
+  "totalRows": 2880,
   "headers": [
     "Date",
     "Close",
@@ -5265,6 +5265,30 @@
       "Close": "42.0099983215332",
       "Adj Close": "42.01",
       "Volume": "92400"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "42.03499984741211",
+      "Adj Close": "42.03",
+      "Volume": "199900"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "41.88999938964844",
+      "Adj Close": "41.89",
+      "Volume": "98000"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "41.75",
+      "Adj Close": "41.75",
+      "Volume": "90300"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "41.79999923706055",
+      "Adj Close": "41.8",
+      "Volume": "162100"
     }
   ]
 }

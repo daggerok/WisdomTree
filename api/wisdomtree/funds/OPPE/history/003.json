@@ -2,7 +2,7 @@
   "ticker": "OPPE",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2964,
+  "totalRows": 2968,
   "headers": [
     "Date",
     "Close",
@@ -5793,6 +5793,30 @@
       "Close": "57.1510009765625",
       "Adj Close": "57.15",
       "Volume": "5300"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "56.57899856567383",
+      "Adj Close": "56.58",
+      "Volume": "12300"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "56.66899871826172",
+      "Adj Close": "56.67",
+      "Volume": "13000"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "57.654998779296875",
+      "Adj Close": "57.65",
+      "Volume": "30000"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "57.59360122680664",
+      "Adj Close": "57.59",
+      "Volume": "13512"
     }
   ]
 }

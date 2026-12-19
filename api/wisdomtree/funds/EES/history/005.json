@@ -2,7 +2,7 @@
   "ticker": "EES",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4984,
+  "totalRows": 4988,
   "headers": [
     "Date",
     "Close",
@@ -5913,6 +5913,30 @@
       "Close": "60.93000030517578",
       "Adj Close": "60.93",
       "Volume": "10400"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "59.689998626708984",
+      "Adj Close": "59.69",
+      "Volume": "13400"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "60.09000015258789",
+      "Adj Close": "60.09",
+      "Volume": "26600"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "61.31999969482422",
+      "Adj Close": "61.32",
+      "Volume": "27100"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "61.900001525878906",
+      "Adj Close": "61.9",
+      "Volume": "10473"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "ticker": "WCLD",
-  "name": "Cloud Computing",
+  "name": "WisdomTree Cloud Computing Fund",
   "category": "Thematic",
-  "categoryPath": "Megatrends / -",
+  "categoryPath": "Megatrends",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/megatrends/wcld",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/megatrends/wcld",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,23 +30,23 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$40.35",
-    "value": 40.347,
-    "asOfDate": "Dec 11 2026"
+    "display": "$41.37",
+    "value": 41.367,
+    "asOfDate": "Dec 17 2026"
   },
   "marketPrice": {
-    "display": "$40.33",
-    "value": 40.33,
-    "asOfDate": "Dec 11 2026"
+    "display": "$41.37",
+    "value": 41.37,
+    "asOfDate": "Dec 17 2026"
   },
   "premiumDiscount": {
-    "display": "-0.04%",
-    "value": -0.041
+    "display": "0.01%",
+    "value": 0.009
   },
   "aum": {
-    "display": "$273.35 M",
-    "value": 273347230,
-    "asOfDate": "Dec 11 2026",
+    "display": "$282.33 M",
+    "value": 282326016,
+    "asOfDate": "Dec 17 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -191,8 +191,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1828,
-    "asOf": "Dec 14 2026",
+    "totalRows": 1831,
+    "asOf": "Dec 17 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

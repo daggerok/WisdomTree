@@ -2,7 +2,7 @@
   "ticker": "DNL",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5156,
+  "totalRows": 5160,
   "headers": [
     "Date",
     "Close",
@@ -945,6 +945,30 @@
       "Close": "39.75",
       "Adj Close": "39.75",
       "Volume": "38700"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "39.189998626708984",
+      "Adj Close": "39.19",
+      "Volume": "61900"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "39.810001373291016",
+      "Adj Close": "39.81",
+      "Volume": "42600"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "40.900001525878906",
+      "Adj Close": "40.9",
+      "Volume": "35200"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "40.599998474121094",
+      "Adj Close": "40.6",
+      "Volume": "37706"
     }
   ]
 }

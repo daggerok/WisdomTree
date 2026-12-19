@@ -2,7 +2,7 @@
   "ticker": "DES",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5156,
+  "totalRows": 5160,
   "headers": [
     "Date",
     "Close",
@@ -945,6 +945,30 @@
       "Close": "35.93000030517578",
       "Adj Close": "35.93",
       "Volume": "80800"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "35.130001068115234",
+      "Adj Close": "35.13",
+      "Volume": "83400"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "35.349998474121094",
+      "Adj Close": "35.35",
+      "Volume": "192900"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "35.88999938964844",
+      "Adj Close": "35.89",
+      "Volume": "114600"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "36.130001068115234",
+      "Adj Close": "36.13",
+      "Volume": "117066"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "EUDG",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3171,
+  "totalRows": 3175,
   "headers": [
     "Date",
     "Close",
@@ -1035,6 +1035,30 @@
       "Close": "37.02299880981445",
       "Adj Close": "37.02",
       "Volume": "900"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "36.64099884033203",
+      "Adj Close": "36.64",
+      "Volume": "3000"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "36.34700012207031",
+      "Adj Close": "36.35",
+      "Volume": "4700"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "36.78799819946289",
+      "Adj Close": "36.79",
+      "Volume": "17600"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "36.81999969482422",
+      "Adj Close": "36.82",
+      "Volume": "650"
     }
   ]
 }

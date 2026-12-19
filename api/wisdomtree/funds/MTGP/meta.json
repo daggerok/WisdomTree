@@ -1,12 +1,12 @@
 {
   "ticker": "MTGP",
-  "name": "Mortgage Plus Bond",
+  "name": "WisdomTree Mortgage Plus Bond Fund",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Securitized Sector",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/mtgp",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/mtgp",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,33 +30,33 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$42.52",
-    "value": 42.519,
-    "asOfDate": "Dec 08 2026"
+    "display": "$42.71",
+    "value": 42.709,
+    "asOfDate": "Dec 17 2026"
   },
   "marketPrice": {
-    "display": "$42.62",
-    "value": 42.621,
-    "asOfDate": "Dec 08 2026"
+    "display": "$42.75",
+    "value": 42.75,
+    "asOfDate": "Dec 17 2026"
   },
   "premiumDiscount": {
-    "display": "0.24%",
-    "value": 0.239
+    "display": "0.10%",
+    "value": 0.095
   },
   "aum": {
-    "display": "$72.88 M",
-    "value": 72875200,
-    "asOfDate": "Dec 11 2026",
+    "display": "$72.61 M",
+    "value": 72605824,
+    "asOfDate": "Dec 17 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 4.71,
-    "dividendYieldText": "4.71%",
+    "dividendYield": 4.74,
+    "dividendYieldText": "4.74%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 6.21,
-    "secYield": 4.58,
-    "secYieldText": "4.58%",
+    "distributionRate": 6.18,
+    "secYield": 4.57,
+    "secYieldText": "4.57%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -991,8 +991,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1764,
-    "asOf": "Dec 14 2026",
+    "totalRows": 1768,
+    "asOf": "Dec 18 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

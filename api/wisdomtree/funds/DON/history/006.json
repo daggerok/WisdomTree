@@ -2,7 +2,7 @@
   "ticker": "DON",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5156,
+  "totalRows": 5160,
   "headers": [
     "Date",
     "Close",
@@ -945,6 +945,30 @@
       "Close": "54.209999084472656",
       "Adj Close": "54.21",
       "Volume": "333500"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "53.18000030517578",
+      "Adj Close": "53.18",
+      "Volume": "182700"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "53.38999938964844",
+      "Adj Close": "53.39",
+      "Volume": "123900"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "54.099998474121094",
+      "Adj Close": "54.1",
+      "Volume": "223400"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "54.47999954223633",
+      "Adj Close": "54.48",
+      "Volume": "135800"
     }
   ]
 }

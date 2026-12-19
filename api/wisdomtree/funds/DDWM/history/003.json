@@ -2,7 +2,7 @@
   "ticker": "DDWM",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2731,
+  "totalRows": 2735,
   "headers": [
     "Date",
     "Close",
@@ -4395,6 +4395,30 @@
       "Close": "45.029998779296875",
       "Adj Close": "45.03",
       "Volume": "54900"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "44.5",
+      "Adj Close": "44.5",
+      "Volume": "117400"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "44.689998626708984",
+      "Adj Close": "44.69",
+      "Volume": "78200"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "45.17499923706055",
+      "Adj Close": "45.17",
+      "Volume": "43100"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "45.34000015258789",
+      "Adj Close": "45.34",
+      "Volume": "316138"
     }
   ]
 }

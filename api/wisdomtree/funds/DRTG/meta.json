@@ -2,16 +2,16 @@
   "ticker": "DRTG",
   "name": "WisdomTree Structured Gold Fund",
   "category": "Alternative",
-  "categoryPath": "Alternative / -",
+  "categoryPath": "Alternative",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/alternative/drtg",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/alternative/drtg",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "N/A",
     "holdingsDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/DRTG",
-    "holdingsSource": "not available from current public SEC filing",
+    "holdingsSource": "WisdomTree product page top holdings (issuer fallback; full N-PORT filing unavailable)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "not available",
     "provider": "WisdomTree U.S. product catalog + official WisdomTree product page + SEC EDGAR Form N-PORT-P + Yahoo Finance public chart API"
@@ -30,23 +30,23 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$49.23",
-    "value": 49.226,
-    "asOfDate": "Dec 14 2026"
+    "display": "$49.61",
+    "value": 49.609,
+    "asOfDate": "Dec 17 2026"
   },
   "marketPrice": {
-    "display": "$49.29",
-    "value": 49.292,
-    "asOfDate": "Dec 11 2026"
+    "display": "$49.52",
+    "value": 49.518,
+    "asOfDate": "Dec 17 2026"
   },
   "premiumDiscount": {
-    "display": "-0.12%",
-    "value": -0.12
+    "display": "-0.18%",
+    "value": -0.183
   },
   "aum": {
-    "display": "$1.97 M",
-    "value": 1974040,
-    "asOfDate": "Dec 11 2026",
+    "display": "$1.98 M",
+    "value": 1984344,
+    "asOfDate": "Dec 17 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -135,20 +135,22 @@
     "rows": []
   },
   "holdings": {
-    "pages": [],
+    "pages": [
+      "holdings/001.json"
+    ],
     "pageSize": 250,
-    "totalRows": 0,
-    "asOfDate": null,
-    "asOf": "—",
-    "source": "not available from current public SEC filing"
+    "totalRows": 4,
+    "asOfDate": "2026-12-17",
+    "asOf": "Dec 17 2026",
+    "source": "WisdomTree product page top holdings (issuer fallback; full N-PORT filing unavailable)"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 4,
-    "asOf": "Dec 14 2026",
+    "totalRows": 8,
+    "asOf": "Dec 18 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

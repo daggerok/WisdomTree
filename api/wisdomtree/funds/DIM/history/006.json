@@ -2,7 +2,7 @@
   "ticker": "DIM",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5156,
+  "totalRows": 5160,
   "headers": [
     "Date",
     "Close",
@@ -945,6 +945,30 @@
       "Close": "82.91000366210938",
       "Adj Close": "82.91",
       "Volume": "5500"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "82.13999938964844",
+      "Adj Close": "82.14",
+      "Volume": "7600"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "81.91000366210938",
+      "Adj Close": "81.91",
+      "Volume": "1500"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "83.02999877929688",
+      "Adj Close": "83.03",
+      "Volume": "1900"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "83.26830291748047",
+      "Adj Close": "83.27",
+      "Volume": "1095"
     }
   ]
 }

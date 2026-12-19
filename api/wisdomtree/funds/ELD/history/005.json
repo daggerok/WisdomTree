@@ -2,7 +2,7 @@
   "ticker": "ELD",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4113,
+  "totalRows": 4117,
   "headers": [
     "Date",
     "Close",
@@ -687,6 +687,30 @@
       "Close": "26.8799991607666",
       "Adj Close": "26.88",
       "Volume": "22800"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "26.760000228881836",
+      "Adj Close": "26.76",
+      "Volume": "24900"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "26.829999923706055",
+      "Adj Close": "26.83",
+      "Volume": "61800"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "26.93000030517578",
+      "Adj Close": "26.93",
+      "Volume": "23600"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "26.8700008392334",
+      "Adj Close": "26.87",
+      "Volume": "14519"
     }
   ]
 }

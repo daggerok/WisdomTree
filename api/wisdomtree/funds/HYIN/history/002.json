@@ -2,7 +2,7 @@
   "ticker": "HYIN",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1409,
+  "totalRows": 1413,
   "headers": [
     "Date",
     "Close",
@@ -2463,6 +2463,30 @@
       "Close": "11.359999656677246",
       "Adj Close": "11.36",
       "Volume": "64100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "11.149999618530273",
+      "Adj Close": "11.15",
+      "Volume": "13600"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "10.979999542236328",
+      "Adj Close": "10.98",
+      "Volume": "12600"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "11.220000267028809",
+      "Adj Close": "11.22",
+      "Volume": "9400"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "11.289999961853027",
+      "Adj Close": "11.29",
+      "Volume": "8935"
     }
   ]
 }

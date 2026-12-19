@@ -2,7 +2,7 @@
   "ticker": "USFR",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3235,
+  "totalRows": 3238,
   "headers": [
     "Date",
     "Close",
@@ -1419,6 +1419,24 @@
       "Close": "50.45000076293945",
       "Adj Close": "50.45",
       "Volume": "5734100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "50.459999084472656",
+      "Adj Close": "50.46",
+      "Volume": "9347300"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "50.459999084472656",
+      "Adj Close": "50.46",
+      "Volume": "6996700"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "50.459999084472656",
+      "Adj Close": "50.46",
+      "Volume": "7509200"
     }
   ]
 }

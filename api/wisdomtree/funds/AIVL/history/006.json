@@ -2,7 +2,7 @@
   "ticker": "AIVL",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5156,
+  "totalRows": 5160,
   "headers": [
     "Date",
     "Close",
@@ -945,6 +945,30 @@
       "Close": "128.3300018310547",
       "Adj Close": "128.33",
       "Volume": "800"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "126.62000274658203",
+      "Adj Close": "126.62",
+      "Volume": "1700"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "127.4000015258789",
+      "Adj Close": "127.4",
+      "Volume": "4600"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "129.39999389648438",
+      "Adj Close": "129.4",
+      "Volume": "6200"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "131.27000427246094",
+      "Adj Close": "131.27",
+      "Volume": "2777"
     }
   ]
 }

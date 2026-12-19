@@ -2,7 +2,7 @@
   "ticker": "GCC",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4753,
+  "totalRows": 4757,
   "headers": [
     "Date",
     "Close",
@@ -4527,6 +4527,30 @@
       "Close": "16.739999771118164",
       "Adj Close": "16.74",
       "Volume": "79600"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "16.719999313354492",
+      "Adj Close": "16.72",
+      "Volume": "100400"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "16.809999465942383",
+      "Adj Close": "16.81",
+      "Volume": "52100"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "17.219999313354492",
+      "Adj Close": "17.22",
+      "Volume": "69500"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "17.149999618530273",
+      "Adj Close": "17.15",
+      "Volume": "136188"
     }
   ]
 }

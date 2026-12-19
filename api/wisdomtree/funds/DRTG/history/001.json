@@ -2,7 +2,7 @@
   "ticker": "DRTG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 4,
+  "totalRows": 8,
   "headers": [
     "Date",
     "Close",
@@ -33,6 +33,30 @@
       "Close": "49.22600173950195",
       "Adj Close": "49.23",
       "Volume": "0"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "49.53799819946289",
+      "Adj Close": "49.54",
+      "Volume": "0"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "49.17900085449219",
+      "Adj Close": "49.18",
+      "Volume": "0"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "49.60900115966797",
+      "Adj Close": "49.61",
+      "Volume": "0"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "49.299400329589844",
+      "Adj Close": "49.3",
+      "Volume": "11"
     }
   ]
 }

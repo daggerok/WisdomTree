@@ -2,7 +2,7 @@
   "ticker": "NTSD",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 187,
+  "totalRows": 191,
   "headers": [
     "Date",
     "Close",
@@ -1131,6 +1131,30 @@
       "Close": "41.540000915527344",
       "Adj Close": "41.54",
       "Volume": "3600"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "40.849998474121094",
+      "Adj Close": "40.85",
+      "Volume": "7200"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "41.060001373291016",
+      "Adj Close": "41.06",
+      "Volume": "6100"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "42.7400016784668",
+      "Adj Close": "42.74",
+      "Volume": "32500"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "43.49340057373047",
+      "Adj Close": "43.49",
+      "Volume": "15792"
     }
   ]
 }

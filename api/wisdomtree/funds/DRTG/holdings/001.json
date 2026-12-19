@@ -1,0 +1,53 @@
+{
+  "ticker": "DRTG",
+  "page": 1,
+  "pageSize": 250,
+  "totalRows": 4,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category"
+  ],
+  "rows": [
+    {
+      "Name": "US Treasury Bill",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "25.02",
+      "Market Value": "-",
+      "Shares Held": "-",
+      "Asset Category": "-"
+    },
+    {
+      "Name": "US Treasury Bill",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "25",
+      "Market Value": "-",
+      "Shares Held": "-",
+      "Asset Category": "-"
+    },
+    {
+      "Name": "US Treasury Bill",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "25",
+      "Market Value": "-",
+      "Shares Held": "-",
+      "Asset Category": "-"
+    },
+    {
+      "Name": "US Treasury Bill",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "24.98",
+      "Market Value": "-",
+      "Shares Held": "-",
+      "Asset Category": "-"
+    }
+  ]
+}

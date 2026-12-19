@@ -1,12 +1,12 @@
 {
   "ticker": "WIMA",
-  "name": "International Adaptive Moving Average",
+  "name": "WisdomTree International Adaptive Moving Average Fund",
   "category": "International Equity",
   "categoryPath": "International Equity / International",
   "source": {
     "fundPage": "https://wisdomtree.com/us/products/equity/wima",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/wima",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,33 +30,33 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$40.11",
-    "value": 40.107,
-    "asOfDate": "Dec 11 2026"
+    "display": "$40.12",
+    "value": 40.123,
+    "asOfDate": "Dec 17 2026"
   },
   "marketPrice": {
-    "display": "$40.23",
-    "value": 40.225,
-    "asOfDate": "Dec 10 2026"
+    "display": "$40.20",
+    "value": 40.2,
+    "asOfDate": "Dec 17 2026"
   },
   "premiumDiscount": {
-    "display": "0.33%",
-    "value": 0.327
+    "display": "0.19%",
+    "value": 0.193
   },
   "aum": {
-    "display": "$127.34 M",
-    "value": 127340210,
-    "asOfDate": "Dec 11 2026",
+    "display": "$127.39 M",
+    "value": 127388936,
+    "asOfDate": "Dec 17 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 2.83,
-    "dividendYieldText": "2.83%",
+    "dividendYield": 2.84,
+    "dividendYieldText": "2.84%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred frequency / market price)",
-    "distributionRate": 2.85,
-    "secYield": 2.25,
-    "secYieldText": "2.25%",
+    "distributionRate": 2.84,
+    "secYield": 3.23,
+    "secYieldText": "3.23%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -171,8 +171,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 192,
-    "asOf": "Dec 14 2026",
+    "totalRows": 196,
+    "asOf": "Dec 18 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

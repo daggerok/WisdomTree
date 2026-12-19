@@ -2,7 +2,7 @@
   "ticker": "BTCW",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 734,
+  "totalRows": 738,
   "headers": [
     "Date",
     "Close",
@@ -4413,6 +4413,30 @@
       "Close": "49.06999969482422",
       "Adj Close": "49.07",
       "Volume": "12900"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "47.91999816894531",
+      "Adj Close": "47.92",
+      "Volume": "18700"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "46.2599983215332",
+      "Adj Close": "46.26",
+      "Volume": "10100"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "48.61000061035156",
+      "Adj Close": "48.61",
+      "Volume": "12500"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "48.11349868774414",
+      "Adj Close": "48.11",
+      "Volume": "19717"
     }
   ]
 }

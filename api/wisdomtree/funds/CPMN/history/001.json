@@ -2,7 +2,7 @@
   "ticker": "CPMN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 7,
+  "totalRows": 11,
   "headers": [
     "Date",
     "Close",
@@ -51,6 +51,30 @@
       "Close": "34.959999084472656",
       "Adj Close": "34.96",
       "Volume": "1100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "34.650001525878906",
+      "Adj Close": "34.65",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "35.150001525878906",
+      "Adj Close": "35.15",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "37.43000030517578",
+      "Adj Close": "37.43",
+      "Volume": "500"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "37.20949935913086",
+      "Adj Close": "37.21",
+      "Volume": "212"
     }
   ]
 }

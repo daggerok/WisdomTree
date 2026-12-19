@@ -2,7 +2,7 @@
   "ticker": "DLN",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5156,
+  "totalRows": 5160,
   "headers": [
     "Date",
     "Close",
@@ -945,6 +945,30 @@
       "Close": "93.66000366210938",
       "Adj Close": "93.66",
       "Volume": "256000"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "92.30000305175781",
+      "Adj Close": "92.3",
+      "Volume": "439200"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "92.8499984741211",
+      "Adj Close": "92.85",
+      "Volume": "490700"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "95",
+      "Adj Close": "95",
+      "Volume": "298600"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "96.29000091552734",
+      "Adj Close": "96.29",
+      "Volume": "263590"
     }
   ]
 }

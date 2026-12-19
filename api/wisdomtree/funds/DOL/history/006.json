@@ -2,7 +2,7 @@
   "ticker": "DOL",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5156,
+  "totalRows": 5160,
   "headers": [
     "Date",
     "Close",
@@ -945,6 +945,30 @@
       "Close": "68.88999938964844",
       "Adj Close": "68.89",
       "Volume": "16300"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "68.13999938964844",
+      "Adj Close": "68.14",
+      "Volume": "35600"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "67.9800033569336",
+      "Adj Close": "67.98",
+      "Volume": "28800"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "69.04000091552734",
+      "Adj Close": "69.04",
+      "Volume": "20200"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "69.25700378417969",
+      "Adj Close": "69.26",
+      "Volume": "36591"
     }
   ]
 }

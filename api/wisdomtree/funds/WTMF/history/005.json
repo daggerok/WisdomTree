@@ -2,7 +2,7 @@
   "ticker": "WTMF",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4009,
+  "totalRows": 4012,
   "headers": [
     "Date",
     "Close",
@@ -63,6 +63,24 @@
       "Close": "37.869998931884766",
       "Adj Close": "37.87",
       "Volume": "24700"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "37.97999954223633",
+      "Adj Close": "37.98",
+      "Volume": "26600"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "37.970001220703125",
+      "Adj Close": "37.97",
+      "Volume": "183900"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "37.68000030517578",
+      "Adj Close": "37.68",
+      "Volume": "43700"
     }
   ]
 }

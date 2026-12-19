@@ -2,7 +2,7 @@
   "ticker": "NTSX",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2103,
+  "totalRows": 2107,
   "headers": [
     "Date",
     "Close",
@@ -627,6 +627,30 @@
       "Close": "55.20000076293945",
       "Adj Close": "55.2",
       "Volume": "166400"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "54.52000045776367",
+      "Adj Close": "54.52",
+      "Volume": "74000"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "55.02000045776367",
+      "Adj Close": "55.02",
+      "Volume": "221900"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "56.619998931884766",
+      "Adj Close": "56.62",
+      "Volume": "183600"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "57.150001525878906",
+      "Adj Close": "57.15",
+      "Volume": "49054"
     }
   ]
 }

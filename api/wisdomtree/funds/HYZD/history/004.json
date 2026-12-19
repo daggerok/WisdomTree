@@ -2,7 +2,7 @@
   "ticker": "HYZD",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3266,
+  "totalRows": 3270,
   "headers": [
     "Date",
     "Close",
@@ -1605,6 +1605,30 @@
       "Close": "21.8799991607666",
       "Adj Close": "21.88",
       "Volume": "71800"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "21.920000076293945",
+      "Adj Close": "21.92",
+      "Volume": "65600"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "21.920000076293945",
+      "Adj Close": "21.92",
+      "Volume": "76400"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "22.020000457763672",
+      "Adj Close": "22.02",
+      "Volume": "238100"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "21.989999771118164",
+      "Adj Close": "21.99",
+      "Volume": "719547"
     }
   ]
 }

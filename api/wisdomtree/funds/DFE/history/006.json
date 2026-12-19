@@ -2,7 +2,7 @@
   "ticker": "DFE",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5156,
+  "totalRows": 5160,
   "headers": [
     "Date",
     "Close",
@@ -945,6 +945,30 @@
       "Close": "71.08000183105469",
       "Adj Close": "71.08",
       "Volume": "1700"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "70.58999633789062",
+      "Adj Close": "70.59",
+      "Volume": "5100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "70.4000015258789",
+      "Adj Close": "70.4",
+      "Volume": "9200"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "71.33000183105469",
+      "Adj Close": "71.33",
+      "Volume": "2900"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "71.59549713134766",
+      "Adj Close": "71.6",
+      "Volume": "5142"
     }
   ]
 }
