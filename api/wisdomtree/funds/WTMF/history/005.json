@@ -2,7 +2,7 @@
   "ticker": "WTMF",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4012,
+  "totalRows": 4013,
   "headers": [
     "Date",
     "Close",
@@ -81,6 +81,12 @@
       "Close": "37.68000030517578",
       "Adj Close": "37.68",
       "Volume": "43700"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "37.970001220703125",
+      "Adj Close": "37.97",
+      "Volume": "38800"
     }
   ]
 }

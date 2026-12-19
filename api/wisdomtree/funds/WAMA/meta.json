@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$24.29",
-    "value": 24.29,
-    "asOfDate": "Dec 17 2026"
+    "display": "$24.30",
+    "value": 24.298,
+    "asOfDate": "Dec 18 2026"
   },
   "marketPrice": {
-    "display": "$24.29",
-    "value": 24.29,
-    "asOfDate": "Dec 17 2026"
+    "display": "$24.26",
+    "value": 24.26,
+    "asOfDate": "Dec 18 2026"
   },
   "premiumDiscount": {
-    "display": "0.00%",
-    "value": 0.002
+    "display": "-0.16%",
+    "value": -0.156
   },
   "aum": {
     "display": "$185.57 M",
@@ -50,8 +50,8 @@
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 16.77,
-    "dividendYieldText": "16.77%",
+    "dividendYield": 16.79,
+    "dividendYieldText": "16.79%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred frequency / market price)",
     "distributionRate": 0,
@@ -182,8 +182,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 195,
-    "asOf": "Dec 17 2026",
+    "totalRows": 196,
+    "asOf": "Dec 18 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

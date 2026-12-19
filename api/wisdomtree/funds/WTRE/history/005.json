@@ -2,7 +2,7 @@
   "ticker": "WTRE",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4917,
+  "totalRows": 4918,
   "headers": [
     "Date",
     "Close",
@@ -5511,6 +5511,12 @@
       "Close": "21.020000457763672",
       "Adj Close": "21.02",
       "Volume": "500"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "21.979999542236328",
+      "Adj Close": "21.98",
+      "Volume": "89200"
     }
   ]
 }

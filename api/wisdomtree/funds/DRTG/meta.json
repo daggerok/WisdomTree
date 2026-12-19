@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$49.61",
-    "value": 49.609,
-    "asOfDate": "Dec 17 2026"
+    "display": "$49.27",
+    "value": 49.267,
+    "asOfDate": "Dec 18 2026"
   },
   "marketPrice": {
-    "display": "$49.52",
-    "value": 49.518,
-    "asOfDate": "Dec 17 2026"
+    "display": "$49.30",
+    "value": 49.299,
+    "asOfDate": "Dec 18 2026"
   },
   "premiumDiscount": {
-    "display": "-0.18%",
-    "value": -0.183
+    "display": "0.07%",
+    "value": 0.065
   },
   "aum": {
     "display": "$1.98 M",
@@ -149,8 +149,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 8,
-    "asOf": "Dec 18 2026",
+    "totalRows": 7,
+    "asOf": "Dec 17 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
