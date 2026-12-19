@@ -1,6 +1,6 @@
 {
 "schemaVersion": 1,
-"generatedAt": "2026-12-19T09:50:33Z",
+"generatedAt": "2026-12-19T18:07:39Z",
 "basis": "Close",
 "source": "Yahoo Finance public chart API (split-adjusted daily close)",
 "windows": ["1W","1M","1Q","6M","1Y","2Y","3Y","5Y","10Y"],
@@ -80,7 +80,7 @@
 "USIN": {"asOf":"2026-12-18","close":47.995,"since":"2024-03-14","low":[47.942,47.513,46.795,46.795,46.795,46.795,null,null,null],"high":[48.455,48.455,48.455,49.865,51.433,51.47,null,null,null]},
 "USMF": {"asOf":"2026-12-18","close":48.599,"since":"2017-06-29","low":[46.531,46.531,46.531,46.531,46.531,44.42,41.7,34.15,null],"high":[48.599,49.88,53.26,54.44,54.47,54.47,54.47,54.47,null]},
 "USSH": {"asOf":"2026-12-18","close":49.905,"since":"2024-03-14","low":[49.887,49.745,49.605,49.605,49.605,49.605,null,null,null],"high":[49.992,50.075,50.1,50.37,50.971,51.04,null,null,null]},
-"WAGI": {"asOf":"2026-12-18","close":33.835,"since":"2026-12-17","low":[null,null,null,null,null,null,null,null,null],"high":[null,null,null,null,null,null,null,null,null]},
+"WAGI": {"asOf":"2026-12-18","close":34.18,"since":"2026-12-17","low":[null,null,null,null,null,null,null,null,null],"high":[null,null,null,null,null,null,null,null,null]},
 "WAMA": {"asOf":"2026-12-18","close":24.26,"since":"2026-03-12","low":[24.26,24.19,24.19,24.19,null,null,null,null,null],"high":[24.31,25.65,27.36,27.36,null,null,null,null,null]},
 "WCBR": {"asOf":"2026-12-18","close":57.06,"since":"2021-01-28","low":[50.38,42.87,41.18,31.659,22.74,22.74,22.74,14.449,null],"high":[57.06,57.06,57.06,57.06,57.06,57.06,57.06,57.06,null]},
 "WCLD": {"asOf":"2026-12-18","close":42.52,"since":"2019-09-06","low":[40.24,38.63,38.63,28.939,24.09,24.09,24.09,22.93,null],"high":[42.52,43.97,46.75,46.75,46.75,46.75,46.75,53.23,null]},
