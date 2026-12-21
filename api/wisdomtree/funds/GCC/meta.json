@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/alternative/gcc",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/alternative/gcc",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -54,9 +54,9 @@
     "dividendYieldText": "39.47%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 37.54,
-    "secYield": 2.78,
-    "secYieldText": "2.78%",
+    "distributionRate": 37.61,
+    "secYield": 2.7,
+    "secYieldText": "2.70%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -75,8 +75,8 @@
       "yr3Text": "14.25%",
       "yr5": 10.4,
       "yr5Text": "10.40%",
-      "yr10": 6.09,
-      "yr10Text": "6.09%",
+      "yr10": 6.2,
+      "yr10Text": "6.20%",
       "sinceInception": 11.52,
       "sinceInceptionText": "11.52%",
       "navReturns": {

@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/megatrends/wdrn",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/megatrends/wdrn",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$21.85",
-    "value": 21.848,
-    "asOfDate": "Dec 17 2026"
+    "display": "$22.28",
+    "value": 22.279,
+    "asOfDate": "Dec 18 2026"
   },
   "marketPrice": {
-    "display": "$22.00",
-    "value": 21.995,
-    "asOfDate": "Dec 17 2026"
+    "display": "$22.42",
+    "value": 22.421,
+    "asOfDate": "Dec 18 2026"
   },
   "premiumDiscount": {
-    "display": "0.67%",
-    "value": 0.667
+    "display": "0.63%",
+    "value": 0.631
   },
   "aum": {
     "display": "$15.60 M",
@@ -55,8 +55,8 @@
     "dividendYieldBasis": null,
     "dividendYieldKind": "indicated (latest distribution x inferred frequency / market price)",
     "distributionRate": 0,
-    "secYield": 0.34,
-    "secYieldText": "0.34%",
+    "secYield": 0.32,
+    "secYieldText": "0.32%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {

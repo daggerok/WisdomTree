@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/capital-efficient/gde",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/capital-efficient/gde",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$46.64",
-    "value": 46.642,
-    "asOfDate": "Dec 17 2026"
+    "display": "$46.71",
+    "value": 46.713,
+    "asOfDate": "Dec 18 2026"
   },
   "marketPrice": {
-    "display": "$46.61",
-    "value": 46.61,
-    "asOfDate": "Dec 17 2026"
+    "display": "$46.72",
+    "value": 46.72,
+    "asOfDate": "Dec 18 2026"
   },
   "premiumDiscount": {
-    "display": "-0.07%",
-    "value": -0.07
+    "display": "0.01%",
+    "value": 0.015
   },
   "aum": {
     "display": "$326.99 M",
@@ -54,9 +54,9 @@
     "dividendYieldText": "18.68%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 18.41,
-    "secYield": 0.97,
-    "secYieldText": "0.97%",
+    "distributionRate": 18.38,
+    "secYield": 0.92,
+    "secYieldText": "0.92%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
