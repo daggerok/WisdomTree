@@ -1,6 +1,6 @@
 {
   "ticker": "DNL",
-  "name": "WisdomTree Global ex-US Quality Growth Fund",
+  "name": "WisdomTree Global ex-U.S. Quality Growth Fund",
   "category": "International Equity",
   "categoryPath": "International Equity / Global",
   "source": {
@@ -44,9 +44,9 @@
     "value": 0.359
   },
   "aum": {
-    "display": "$470.29 M",
-    "value": 470285504,
-    "asOfDate": "Dec 17 2026",
+    "display": "$473.31 M",
+    "value": 473313248,
+    "asOfDate": "Dec 18 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -919,8 +919,8 @@
       "history/006.json"
     ],
     "pageSize": 1000,
-    "totalRows": 5160,
-    "asOf": "Dec 18 2026",
+    "totalRows": 5161,
+    "asOf": "Dec 21 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

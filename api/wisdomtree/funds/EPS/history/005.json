@@ -2,7 +2,7 @@
   "ticker": "EPS",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4988,
+  "totalRows": 4989,
   "headers": [
     "Date",
     "Close",
@@ -5937,6 +5937,12 @@
       "Close": "76.25",
       "Adj Close": "76.25",
       "Volume": "59800"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "76.73500061035156",
+      "Adj Close": "76.74",
+      "Volume": "63088"
     }
   ]
 }

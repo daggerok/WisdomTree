@@ -2,7 +2,7 @@
   "ticker": "EPI",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4735,
+  "totalRows": 4736,
   "headers": [
     "Date",
     "Close",
@@ -4419,6 +4419,12 @@
       "Close": "43.97999954223633",
       "Adj Close": "43.98",
       "Volume": "653500"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "43.70000076293945",
+      "Adj Close": "43.7",
+      "Volume": "1021878"
     }
   ]
 }

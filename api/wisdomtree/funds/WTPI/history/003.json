@@ -2,7 +2,7 @@
   "ticker": "WTPI",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2721,
+  "totalRows": 2722,
   "headers": [
     "Date",
     "Close",
@@ -4335,6 +4335,12 @@
       "Close": "31.079999923706055",
       "Adj Close": "31.08",
       "Volume": "151900"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "31.059999465942383",
+      "Adj Close": "31.06",
+      "Volume": "692244"
     }
   ]
 }

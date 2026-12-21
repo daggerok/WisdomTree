@@ -1,6 +1,6 @@
 {
   "ticker": "WAMA",
-  "name": "WisdomTree U.S. Adaptive Moving Average Fund",
+  "name": "WisdomTree US Adaptive Moving Average Fund",
   "category": "Domestic Equity",
   "categoryPath": "Domestic Equity / Large Cap Core",
   "source": {
@@ -44,9 +44,9 @@
     "value": -0.156
   },
   "aum": {
-    "display": "$185.57 M",
-    "value": 185572304,
-    "asOfDate": "Dec 17 2026",
+    "display": "$185.63 M",
+    "value": 185634768,
+    "asOfDate": "Dec 18 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -182,8 +182,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 196,
-    "asOf": "Dec 18 2026",
+    "totalRows": 197,
+    "asOf": "Dec 21 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

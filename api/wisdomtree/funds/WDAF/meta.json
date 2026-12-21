@@ -1,6 +1,6 @@
 {
   "ticker": "WDAF",
-  "name": "WisdomTree Asia Defense Fund",
+  "name": "WisdomTree Asia Defend Fund",
   "category": "International Equity",
   "categoryPath": "International Equity / Regional/Single Country Small Cap",
   "source": {
@@ -44,9 +44,9 @@
     "value": 0.408
   },
   "aum": {
-    "display": "$6.87 M",
-    "value": 6867401.5,
-    "asOfDate": "Dec 17 2026",
+    "display": "$6.94 M",
+    "value": 6940042.5,
+    "asOfDate": "Dec 18 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -184,8 +184,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 320,
-    "asOf": "Dec 18 2026",
+    "totalRows": 321,
+    "asOf": "Dec 21 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

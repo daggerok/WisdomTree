@@ -2,7 +2,7 @@
   "ticker": "DLN",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5160,
+  "totalRows": 5161,
   "headers": [
     "Date",
     "Close",
@@ -969,6 +969,12 @@
       "Close": "96.29000091552734",
       "Adj Close": "96.29",
       "Volume": "263600"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "96.66000366210938",
+      "Adj Close": "96.66",
+      "Volume": "286707"
     }
   ]
 }

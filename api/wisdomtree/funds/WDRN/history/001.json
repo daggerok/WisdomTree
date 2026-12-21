@@ -2,7 +2,7 @@
   "ticker": "WDRN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 152,
+  "totalRows": 153,
   "headers": [
     "Date",
     "Close",
@@ -921,6 +921,12 @@
       "Close": "22.420000076293945",
       "Adj Close": "22.42",
       "Volume": "12000"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "22.95330047607422",
+      "Adj Close": "22.95",
+      "Volume": "7398"
     }
   ]
 }
