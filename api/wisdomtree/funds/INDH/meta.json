@@ -1,6 +1,6 @@
 {
   "ticker": "INDH",
-  "name": "WisdomTree India Hedged Equity Fund",
+  "name": "India Hedged Equity",
   "category": "Emerging Markets Equity",
   "categoryPath": "Emerging Markets Equity / Regional/Single Country",
   "source": {
@@ -44,8 +44,8 @@
     "value": -0.763
   },
   "aum": {
-    "display": "$5.89 M",
-    "value": 5890108.5,
+    "display": "$5.84 M",
+    "value": 5841520,
     "asOfDate": "Dec 18 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
@@ -234,8 +234,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 657,
-    "asOf": "Dec 21 2026",
+    "totalRows": 658,
+    "asOf": "Dec 22 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

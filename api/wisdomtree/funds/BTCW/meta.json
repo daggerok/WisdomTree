@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/crypto/btcw",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/crypto/btcw",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,22 +30,22 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$48.12",
-    "value": 48.124,
-    "asOfDate": "Dec 18 2026"
+    "display": "$47.13",
+    "value": 47.125,
+    "asOfDate": "Dec 21 2026"
   },
   "marketPrice": {
-    "display": "$48.11",
-    "value": 48.114,
-    "asOfDate": "Dec 18 2026"
+    "display": "$47.11",
+    "value": 47.11,
+    "asOfDate": "Dec 21 2026"
   },
   "premiumDiscount": {
-    "display": "-0.02%",
-    "value": -0.022
+    "display": "-0.03%",
+    "value": -0.032
   },
   "aum": {
-    "display": "$92.40 M",
-    "value": 92397880,
+    "display": "$77.52 M",
+    "value": 77520740,
     "asOfDate": "Dec 18 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
@@ -134,8 +134,8 @@
     ],
     "pageSize": 250,
     "totalRows": 1,
-    "asOfDate": "2026-12-18",
-    "asOf": "Dec 18 2026",
+    "asOfDate": "2026-12-21",
+    "asOf": "Dec 21 2026",
     "source": "WisdomTree product page top holdings (issuer fallback; full N-PORT filing unavailable)"
   },
   "history": {

@@ -1,8 +1,8 @@
 {
   "ticker": "DRTG",
-  "name": "WisdomTree Structured Gold Fund",
+  "name": "Structured Gold",
   "category": "Alternative",
-  "categoryPath": "Alternative",
+  "categoryPath": "Alternative / -",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/alternative/drtg",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/alternative/drtg",
@@ -45,7 +45,7 @@
   },
   "aum": {
     "display": "$1.97 M",
-    "value": 1970696,
+    "value": 1965440,
     "asOfDate": "Dec 18 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
@@ -149,8 +149,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 7,
-    "asOf": "Dec 17 2026",
+    "totalRows": 8,
+    "asOf": "Dec 22 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "WSPC",
-  "name": "WisdomTree Space Economy Fund",
+  "name": "Space Economy",
   "category": "Thematic",
-  "categoryPath": "Thematic",
+  "categoryPath": "Thematic / -",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/megatrends/wspc",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/megatrends/wspc",
@@ -44,8 +44,8 @@
     "value": -0.054
   },
   "aum": {
-    "display": "$1.25 M",
-    "value": 1246175,
+    "display": "$1.29 M",
+    "value": 1290540,
     "asOfDate": "Dec 18 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
@@ -143,8 +143,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 116,
-    "asOf": "Dec 21 2026",
+    "totalRows": 117,
+    "asOf": "Dec 22 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

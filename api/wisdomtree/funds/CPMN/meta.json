@@ -1,8 +1,8 @@
 {
   "ticker": "CPMN",
-  "name": "WisdomTree Efficient Copper Plus Copper Miners Fund",
+  "name": "Efficient Copper Plus Copper Miners",
   "category": "Capital Efficient ETFs",
-  "categoryPath": "Capital Efficient ETFs",
+  "categoryPath": "Capital Efficient ETFs / -",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/capital-efficient/cpmn",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/capital-efficient/cpmn",
@@ -44,8 +44,8 @@
     "value": 0.321
   },
   "aum": {
-    "display": "$1.85 M",
-    "value": 1854500,
+    "display": "$1.87 M",
+    "value": 1868680,
     "asOfDate": "Dec 18 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
@@ -149,8 +149,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 13,
-    "asOf": "Dec 22 2026",
+    "totalRows": 12,
+    "asOf": "Dec 21 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

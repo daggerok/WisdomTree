@@ -1,12 +1,12 @@
 {
   "ticker": "AGGY",
-  "name": "WisdomTree Yield Enhanced U.S. Aggregate Bond Fund",
+  "name": "Yield Enhanced U.S. Aggregate Bond",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Strategic Core/Core Plus",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/aggy",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/aggy",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -0.054
   },
   "aum": {
-    "display": "$869.45 M",
-    "value": 869445760,
+    "display": "$868.04 M",
+    "value": 868038910,
     "asOfDate": "Dec 18 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },

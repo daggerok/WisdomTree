@@ -2,11 +2,11 @@
   "ticker": "DRTU",
   "name": "WisdomTree Unconstrained Defined Outcome Fund",
   "category": "Alternative",
-  "categoryPath": "Alternative",
+  "categoryPath": "Alternative / -",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/alternative/drtu",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/alternative/drtu",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "N/A",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,8 +44,8 @@
     "value": -0.256
   },
   "aum": {
-    "display": "$1.51 M",
-    "value": 1508499,
+    "display": "$1.52 M",
+    "value": 1516060,
     "asOfDate": "Dec 18 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
@@ -140,8 +140,8 @@
     ],
     "pageSize": 250,
     "totalRows": 10,
-    "asOfDate": "2026-12-18",
-    "asOf": "Dec 18 2026",
+    "asOfDate": "2026-12-21",
+    "asOf": "Dec 21 2026",
     "source": "WisdomTree product page top holdings (issuer fallback; full N-PORT filing unavailable)"
   },
   "history": {
