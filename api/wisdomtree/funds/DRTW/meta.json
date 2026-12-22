@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/alternative/drtw",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/alternative/drtw",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "N/A",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -149,8 +149,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 8,
-    "asOf": "Dec 21 2026",
+    "totalRows": 7,
+    "asOf": "Dec 17 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

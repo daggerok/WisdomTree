@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/ezm",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/ezm",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$72.12",
-    "value": 72.122,
-    "asOfDate": "Dec 18 2026"
+    "display": "$72.33",
+    "value": 72.33,
+    "asOfDate": "Dec 21 2026"
   },
   "marketPrice": {
-    "display": "$72.19",
-    "value": 72.186,
-    "asOfDate": "Dec 18 2026"
+    "display": "$72.36",
+    "value": 72.356,
+    "asOfDate": "Dec 21 2026"
   },
   "premiumDiscount": {
-    "display": "0.09%",
-    "value": 0.088
+    "display": "0.04%",
+    "value": 0.036
   },
   "aum": {
     "display": "$908.74 M",

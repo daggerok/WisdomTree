@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/alternative/drtu",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/alternative/drtu",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "N/A",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$50.28",
-    "value": 50.283,
-    "asOfDate": "Dec 18 2026"
+    "display": "$50.53",
+    "value": 50.535,
+    "asOfDate": "Dec 21 2026"
   },
   "marketPrice": {
-    "display": "$50.31",
-    "value": 50.31,
-    "asOfDate": "Dec 18 2026"
+    "display": "$50.41",
+    "value": 50.406,
+    "asOfDate": "Dec 21 2026"
   },
   "premiumDiscount": {
-    "display": "0.05%",
-    "value": 0.053
+    "display": "-0.26%",
+    "value": -0.256
   },
   "aum": {
     "display": "$1.51 M",
