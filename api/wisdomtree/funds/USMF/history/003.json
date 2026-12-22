@@ -2,7 +2,7 @@
   "ticker": "USMF",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2383,
+  "totalRows": 2384,
   "headers": [
     "Date",
     "Close",
@@ -2307,6 +2307,12 @@
       "Close": "48.672000885009766",
       "Adj Close": "48.67",
       "Volume": "8800"
+    },
+    {
+      "Date": "Dec 22 2026",
+      "Close": "48.393455505371094",
+      "Adj Close": "48.39",
+      "Volume": "12709"
     }
   ]
 }
