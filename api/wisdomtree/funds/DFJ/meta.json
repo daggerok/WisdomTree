@@ -1,12 +1,12 @@
 {
   "ticker": "DFJ",
-  "name": "Japan SmallCap Dividend",
+  "name": "WisdomTree Japan SmallCap Dividend Fund",
   "category": "International Equity",
   "categoryPath": "International Equity / Regional/Single Country Small Cap",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/dfj",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/dfj",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$106.76",
-    "value": 106.761,
-    "asOfDate": "Dec 18 2026"
+    "display": "$107.85",
+    "value": 107.854,
+    "asOfDate": "Dec 22 2026"
   },
   "marketPrice": {
-    "display": "$108.03",
-    "value": 108.03,
-    "asOfDate": "Dec 18 2026"
+    "display": "$108.26",
+    "value": 108.26,
+    "asOfDate": "Dec 22 2026"
   },
   "premiumDiscount": {
-    "display": "1.18%",
-    "value": 1.175
+    "display": "0.38%",
+    "value": 0.375
   },
   "aum": {
     "display": "$398.00 M",
@@ -55,8 +55,8 @@
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 0.24,
-    "secYield": 2.79,
-    "secYieldText": "2.79%",
+    "secYield": 2.76,
+    "secYieldText": "2.76%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -712,8 +712,8 @@
       "history/006.json"
     ],
     "pageSize": 1000,
-    "totalRows": 5162,
-    "asOf": "Dec 22 2026",
+    "totalRows": 5161,
+    "asOf": "Dec 21 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

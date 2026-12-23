@@ -2,7 +2,7 @@
   "ticker": "DGRE",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3369,
+  "totalRows": 3368,
   "headers": [
     "Date",
     "Close",
@@ -2217,12 +2217,6 @@
       "Close": "35.459999084472656",
       "Adj Close": "35.46",
       "Volume": "4700"
-    },
-    {
-      "Date": "Dec 22 2026",
-      "Close": "34.91510009765625",
-      "Adj Close": "34.92",
-      "Volume": "12136"
     }
   ]
 }

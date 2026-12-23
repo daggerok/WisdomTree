@@ -1,12 +1,12 @@
 {
   "ticker": "HYZD",
-  "name": "Interest Rate Hedged High Yield Bond",
+  "name": "WisdomTree Interest Rate Hedged High Yield Bond Fund",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Credit",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/hyzd",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/hyzd",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$22.01",
-    "value": 22.013,
-    "asOfDate": "Dec 18 2026"
+    "display": "$22.08",
+    "value": 22.079,
+    "asOfDate": "Dec 22 2026"
   },
   "marketPrice": {
-    "display": "$21.99",
-    "value": 21.99,
-    "asOfDate": "Dec 18 2026"
+    "display": "$22.10",
+    "value": 22.1,
+    "asOfDate": "Dec 22 2026"
   },
   "premiumDiscount": {
-    "display": "-0.10%",
-    "value": -0.105
+    "display": "0.10%",
+    "value": 0.096
   },
   "aum": {
     "display": "$353.18 M",
@@ -54,9 +54,9 @@
     "dividendYieldText": "5.95%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 5.74,
-    "secYield": 6.95,
-    "secYieldText": "6.95%",
+    "distributionRate": 5.71,
+    "secYield": 6.88,
+    "secYieldText": "6.88%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -1664,8 +1664,8 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3272,
-    "asOf": "Dec 22 2026",
+    "totalRows": 3271,
+    "asOf": "Dec 21 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

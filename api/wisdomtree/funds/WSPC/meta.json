@@ -1,12 +1,12 @@
 {
   "ticker": "WSPC",
-  "name": "Space Economy",
+  "name": "WisdomTree Space Economy Fund",
   "category": "Thematic",
   "categoryPath": "Thematic / -",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/megatrends/wspc",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/megatrends/wspc",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$24.92",
-    "value": 24.924,
-    "asOfDate": "Dec 18 2026"
+    "display": "$25.38",
+    "value": 25.38,
+    "asOfDate": "Dec 22 2026"
   },
   "marketPrice": {
-    "display": "$24.91",
-    "value": 24.91,
-    "asOfDate": "Dec 18 2026"
+    "display": "$25.49",
+    "value": 25.49,
+    "asOfDate": "Dec 22 2026"
   },
   "premiumDiscount": {
-    "display": "-0.05%",
-    "value": -0.054
+    "display": "0.43%",
+    "value": 0.431
   },
   "aum": {
     "display": "$1.29 M",
@@ -143,8 +143,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 117,
-    "asOf": "Dec 22 2026",
+    "totalRows": 116,
+    "asOf": "Dec 21 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

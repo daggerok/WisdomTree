@@ -2,7 +2,7 @@
   "ticker": "WSLS",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 51,
+  "totalRows": 50,
   "headers": [
     "Date",
     "Close",
@@ -309,12 +309,6 @@
       "Close": "23.1200008392334",
       "Adj Close": "23.12",
       "Volume": "1000"
-    },
-    {
-      "Date": "Dec 22 2026",
-      "Close": "23.110000610351562",
-      "Adj Close": "23.11",
-      "Volume": "3310"
     }
   ]
 }

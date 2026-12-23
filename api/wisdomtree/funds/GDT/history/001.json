@@ -2,7 +2,7 @@
   "ticker": "GDT",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 232,
+  "totalRows": 231,
   "headers": [
     "Date",
     "Close",
@@ -1395,12 +1395,6 @@
       "Close": "29.3439998626709",
       "Adj Close": "29.34",
       "Volume": "400"
-    },
-    {
-      "Date": "Dec 22 2026",
-      "Close": "29.22920036315918",
-      "Adj Close": "29.23",
-      "Volume": "207"
     }
   ]
 }

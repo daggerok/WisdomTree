@@ -1,12 +1,12 @@
 {
   "ticker": "WTPI",
-  "name": "Equity Premium Income",
+  "name": "WisdomTree Equity Premium Income Fund",
   "category": "Alternative",
   "categoryPath": "Alternative / Option-Based",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/alternative/wtpi",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/alternative/wtpi",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$31.04",
-    "value": 31.041,
-    "asOfDate": "Dec 18 2026"
+    "display": "$31.09",
+    "value": 31.087,
+    "asOfDate": "Dec 22 2026"
   },
   "marketPrice": {
-    "display": "$31.08",
-    "value": 31.08,
-    "asOfDate": "Dec 18 2026"
+    "display": "$31.02",
+    "value": 31.02,
+    "asOfDate": "Dec 22 2026"
   },
   "premiumDiscount": {
-    "display": "0.13%",
-    "value": 0.125
+    "display": "-0.21%",
+    "value": -0.214
   },
   "aum": {
     "display": "$559.73 M",
@@ -54,9 +54,9 @@
     "dividendYieldText": "10.50%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 11.5,
-    "secYield": 3.84,
-    "secYieldText": "3.84%",
+    "distributionRate": 11.48,
+    "secYield": 3.81,
+    "secYieldText": "3.81%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -712,8 +712,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2723,
-    "asOf": "Dec 22 2026",
+    "totalRows": 2722,
+    "asOf": "Dec 21 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
