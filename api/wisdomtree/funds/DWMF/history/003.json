@@ -2,7 +2,7 @@
   "ticker": "DWMF",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2102,
+  "totalRows": 2103,
   "headers": [
     "Date",
     "Close",
@@ -621,6 +621,12 @@
       "Close": "32.88999938964844",
       "Adj Close": "32.89",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 23 2026",
+      "Close": "33.26499938964844",
+      "Adj Close": "33.26",
+      "Volume": "117"
     }
   ]
 }

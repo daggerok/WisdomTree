@@ -1,12 +1,12 @@
 {
   "ticker": "QSML",
-  "name": "U.S. SmallCap Quality Growth",
+  "name": "WisdomTree U.S. SmallCap Quality Growth Fund",
   "category": "Domestic Equity",
   "categoryPath": "Domestic Equity / Mid & Small Cap Growth",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/qsml",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/qsml",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$34.10",
-    "value": 34.097,
-    "asOfDate": "Dec 18 2026"
+    "display": "$33.99",
+    "value": 33.994,
+    "asOfDate": "Dec 22 2026"
   },
   "marketPrice": {
-    "display": "$34.04",
-    "value": 34.04,
-    "asOfDate": "Dec 18 2026"
+    "display": "$33.95",
+    "value": 33.95,
+    "asOfDate": "Dec 22 2026"
   },
   "premiumDiscount": {
-    "display": "-0.17%",
-    "value": -0.168
+    "display": "-0.13%",
+    "value": -0.13
   },
   "aum": {
     "display": "$23.92 M",
@@ -55,8 +55,8 @@
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 0.53,
-    "secYield": 0.42,
-    "secYieldText": "0.42%",
+    "secYield": 0.41,
+    "secYieldText": "0.41%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -205,8 +205,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 730,
-    "asOf": "Dec 21 2026",
+    "totalRows": 731,
+    "asOf": "Dec 23 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
