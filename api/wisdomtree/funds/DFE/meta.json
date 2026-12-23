@@ -1,12 +1,12 @@
 {
   "ticker": "DFE",
-  "name": "Europe SmallCap Dividend",
+  "name": "WisdomTree Europe SmallCap Dividend Fund",
   "category": "International Equity",
   "categoryPath": "International Equity / Regional/Single Country Small Cap",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/dfe",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/dfe",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$71.67",
-    "value": 71.669,
-    "asOfDate": "Dec 18 2026"
+    "display": "$72.63",
+    "value": 72.629,
+    "asOfDate": "Dec 22 2026"
   },
   "marketPrice": {
-    "display": "$71.60",
-    "value": 71.596,
-    "asOfDate": "Dec 18 2026"
+    "display": "$72.73",
+    "value": 72.733,
+    "asOfDate": "Dec 22 2026"
   },
   "premiumDiscount": {
-    "display": "-0.10%",
-    "value": -0.102
+    "display": "0.14%",
+    "value": 0.143
   },
   "aum": {
     "display": "$151.55 M",
@@ -54,9 +54,9 @@
     "dividendYieldText": "4.19%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 2.87,
-    "secYield": 3.71,
-    "secYieldText": "3.71%",
+    "distributionRate": 2.84,
+    "secYield": 3.83,
+    "secYieldText": "3.83%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {

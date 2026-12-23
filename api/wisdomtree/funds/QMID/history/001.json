@@ -2,7 +2,7 @@
   "ticker": "QMID",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 730,
+  "totalRows": 731,
   "headers": [
     "Date",
     "Close",
@@ -4389,6 +4389,12 @@
       "Close": "29.6560001373291",
       "Adj Close": "29.66",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 23 2026",
+      "Close": "29.584199905395508",
+      "Adj Close": "29.58",
+      "Volume": "53"
     }
   ]
 }
