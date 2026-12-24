@@ -66,13 +66,13 @@ Each fund carries a derived `metrics` object that powers the catalog columns sha
 - `tr3y` / `tr5y` / `tr10y` - cumulative 3Y/5Y/10Y figures `(1 + CAGR)^n - 1` -> *TR 3Y/5Y/10Y*
 - `siAnn` - since-inception annualized -> *SI Ann.*; `null` below one year (WisdomTree prints the cumulative figure for younger funds), derived only from a Yahoo series that starts at the first trade date
 - A fund younger than one year (calendar anniversary of its start at the returns date, inclusive; the start is the earliest of the catalog inception, the first Yahoo trade and the first history day, so a fund that joined WisdomTree with a track record, such as GCC, keeps it) publishes no 1-year or since-inception return, and no 3, 5 or 10-year one before those anniversaries, official (Market Price, NAV and Underlying Index rows) or derived
-- `dividendYield` - 12-month trailing yield or indicated yield (latest distribution x frequency / price); a catalog 0.00% is the provider's published value and is kept as published (`yields.dividendYieldKind` says so)
+- `dividendYield` - 12-month trailing yield or indicated yield (regular distributions of a year / last close); a catalog 0.00% is the provider's published value and is kept as published (`yields.dividendYieldKind` says so)
 - `dividendYieldBasis` - code of the definition behind `dividendYield`, `null` exactly when `dividendYield` is `null`; it travels with the yield (a retained yield keeps its code):
 
   | Code | Meaning for WisdomTree |
   | --- | --- |
   | `official-trailing-12m` | trailing 12-month yield published in the WisdomTree product catalog (a published 0.00% included) |
-  | `indicated` | updater estimate: latest distribution x inferred payments per year / market price, used when the catalog has no yield |
+  | `indicated` | updater estimate: regular distributions of a year / last close, used when the catalog has no yield |
 
   The codes `official-distribution-rate`, `official-other` and `computed-trailing-12m` of the shared standard are not produced by this updater
 - `secYield` - 30-day SEC yield when published; unavailable values stay empty and are never shown as 0
