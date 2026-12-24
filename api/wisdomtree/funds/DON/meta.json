@@ -1,12 +1,12 @@
 {
   "ticker": "DON",
-  "name": "U.S. MidCap Dividend",
+  "name": "WisdomTree U.S. MidCap Dividend Fund",
   "category": "Domestic Equity",
   "categoryPath": "Domestic Equity / Mid & Small Cap Value",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/don",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/don",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,33 +30,33 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$54.49",
-    "value": 54.489,
-    "asOfDate": "Dec 18 2026"
+    "display": "$55.05",
+    "value": 55.054,
+    "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$54.10",
-    "value": 54.1,
-    "asOfDate": "Dec 17 2026"
+    "display": "$55.04",
+    "value": 55.04,
+    "asOfDate": "Dec 23 2026"
   },
   "premiumDiscount": {
-    "display": "0.03%",
-    "value": 0.029
+    "display": "-0.03%",
+    "value": -0.026
   },
   "aum": {
-    "display": "$3.76 B",
-    "value": 3757285890,
-    "asOfDate": "Dec 18 2026",
+    "display": "$3.79 B",
+    "value": 3793232640,
+    "asOfDate": "Dec 22 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 2.51,
-    "dividendYieldText": "2.51%",
+    "dividendYield": 2.49,
+    "dividendYieldText": "2.49%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 2.77,
-    "secYield": 2.45,
-    "secYieldText": "2.45%",
+    "distributionRate": 2.72,
+    "secYield": 2.41,
+    "secYieldText": "2.41%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {

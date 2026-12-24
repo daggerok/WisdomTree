@@ -1,12 +1,12 @@
 {
   "ticker": "MTGP",
-  "name": "WisdomTree Mortgage Plus Bond Fund",
+  "name": "Mortgage Plus Bond",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Securitized Sector",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/mtgp",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/mtgp",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,9 +44,9 @@
     "value": -0.307
   },
   "aum": {
-    "display": "$76.83 M",
-    "value": 76832650,
-    "asOfDate": "Dec 18 2026",
+    "display": "$76.87 M",
+    "value": 76870260,
+    "asOfDate": "Dec 22 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {

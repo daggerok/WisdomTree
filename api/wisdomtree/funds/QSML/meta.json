@@ -1,6 +1,6 @@
 {
   "ticker": "QSML",
-  "name": "WisdomTree U.S. SmallCap Quality Growth Fund",
+  "name": "U.S. SmallCap Quality Growth",
   "category": "Domestic Equity",
   "categoryPath": "Domestic Equity / Mid & Small Cap Growth",
   "source": {
@@ -44,14 +44,14 @@
     "value": -0.13
   },
   "aum": {
-    "display": "$23.92 M",
-    "value": 23923440,
-    "asOfDate": "Dec 18 2026",
+    "display": "$23.86 M",
+    "value": 23861520,
+    "asOfDate": "Dec 22 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 0.52,
-    "dividendYieldText": "0.52%",
+    "dividendYield": 0.53,
+    "dividendYieldText": "0.53%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 0.53,

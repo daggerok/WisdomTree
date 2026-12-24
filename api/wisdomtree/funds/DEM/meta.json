@@ -1,12 +1,12 @@
 {
   "ticker": "DEM",
-  "name": "WisdomTree Emerging Markets High Dividend Fund",
+  "name": "Emerging Markets High Dividend",
   "category": "Emerging Markets Equity",
   "categoryPath": "Emerging Markets Equity / Emerging Markets",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/dem",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/dem",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,14 +44,14 @@
     "value": 0.632
   },
   "aum": {
-    "display": "$3.86 B",
-    "value": 3863593980,
-    "asOfDate": "Dec 18 2026",
+    "display": "$3.88 B",
+    "value": 3880576770,
+    "asOfDate": "Dec 22 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 4.29,
-    "dividendYieldText": "4.29%",
+    "dividendYield": 4.27,
+    "dividendYieldText": "4.27%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 5.91,

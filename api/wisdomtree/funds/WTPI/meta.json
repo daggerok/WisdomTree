@@ -1,6 +1,6 @@
 {
   "ticker": "WTPI",
-  "name": "WisdomTree Equity Premium Income Fund",
+  "name": "Equity Premium Income",
   "category": "Alternative",
   "categoryPath": "Alternative / Option-Based",
   "source": {
@@ -44,14 +44,14 @@
     "value": -0.214
   },
   "aum": {
-    "display": "$559.73 M",
-    "value": 559734460,
-    "asOfDate": "Dec 18 2026",
+    "display": "$552.94 M",
+    "value": 552935230,
+    "asOfDate": "Dec 22 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 10.5,
-    "dividendYieldText": "10.50%",
+    "dividendYield": 10.48,
+    "dividendYieldText": "10.48%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 11.48,

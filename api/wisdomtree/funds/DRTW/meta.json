@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/alternative/drtw",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/alternative/drtw",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "N/A",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,23 +30,23 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$50.58",
-    "value": 50.584,
-    "asOfDate": "Dec 22 2026"
+    "display": "$50.80",
+    "value": 50.797,
+    "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$50.62",
-    "value": 50.623,
-    "asOfDate": "Dec 22 2026"
+    "display": "$50.83",
+    "value": 50.827,
+    "asOfDate": "Dec 23 2026"
   },
   "premiumDiscount": {
-    "display": "0.08%",
-    "value": 0.077
+    "display": "0.06%",
+    "value": 0.059
   },
   "aum": {
     "display": "$2.03 M",
-    "value": 2031460,
-    "asOfDate": "Dec 18 2026",
+    "value": 2031880,
+    "asOfDate": "Dec 22 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -140,8 +140,8 @@
     ],
     "pageSize": 250,
     "totalRows": 10,
-    "asOfDate": "2026-12-22",
-    "asOf": "Dec 22 2026",
+    "asOfDate": "2026-12-23",
+    "asOf": "Dec 23 2026",
     "source": "WisdomTree product page top holdings (issuer fallback; full N-PORT filing unavailable)"
   },
   "history": {

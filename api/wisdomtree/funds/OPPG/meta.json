@@ -1,6 +1,6 @@
 {
   "ticker": "OPPG",
-  "name": "WisdomTree GeoAlpha Opportunities Fund",
+  "name": "GeoAlpha Opportunities",
   "category": "International Equity",
   "categoryPath": "International Equity / Global",
   "source": {
@@ -44,9 +44,9 @@
     "value": -0.002
   },
   "aum": {
-    "display": "$51.36 M",
-    "value": 51359240,
-    "asOfDate": "Dec 18 2026",
+    "display": "$51.72 M",
+    "value": 51716360,
+    "asOfDate": "Dec 22 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -170,8 +170,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 371,
-    "asOf": "Dec 24 2026",
+    "totalRows": 370,
+    "asOf": "Dec 23 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

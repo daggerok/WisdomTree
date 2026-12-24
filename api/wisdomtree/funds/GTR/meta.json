@@ -1,6 +1,6 @@
 {
   "ticker": "GTR",
-  "name": "WisdomTree Target Range Fund",
+  "name": "Target Range",
   "category": "Alternative",
   "categoryPath": "Alternative / Option-Based",
   "source": {
@@ -44,14 +44,14 @@
     "value": -0.058
   },
   "aum": {
-    "display": "$66.86 M",
-    "value": 66863410,
-    "asOfDate": "Dec 18 2026",
+    "display": "$67.03 M",
+    "value": 67026090,
+    "asOfDate": "Dec 22 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 2.54,
-    "dividendYieldText": "2.54%",
+    "dividendYield": 2.53,
+    "dividendYieldText": "2.53%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 0,

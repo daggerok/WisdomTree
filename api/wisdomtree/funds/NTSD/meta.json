@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://wisdomtree.com/us/products/capital-efficient/ntsd",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/capital-efficient/ntsd",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,23 +30,23 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$43.88",
-    "value": 43.881,
-    "asOfDate": "Dec 21 2026"
+    "display": "$44.34",
+    "value": 44.341,
+    "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$44.00",
-    "value": 44.001,
-    "asOfDate": "Dec 21 2026"
+    "display": "$44.41",
+    "value": 44.415,
+    "asOfDate": "Dec 23 2026"
   },
   "premiumDiscount": {
-    "display": "0.28%",
-    "value": 0.275
+    "display": "0.17%",
+    "value": 0.166
   },
   "aum": {
-    "display": "$51.56 M",
-    "value": 51559650,
-    "asOfDate": "Dec 18 2026",
+    "display": "$52.10 M",
+    "value": 52100260,
+    "asOfDate": "Dec 22 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -55,8 +55,8 @@
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
     "distributionRate": 0,
-    "secYield": 0.92,
-    "secYieldText": "0.92%",
+    "secYield": 0.9,
+    "secYieldText": "0.90%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {

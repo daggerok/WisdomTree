@@ -1,12 +1,12 @@
 {
   "ticker": "EES",
-  "name": "U.S. SmallCap",
+  "name": "WisdomTree U.S. SmallCap Fund",
   "category": "Domestic Equity",
   "categoryPath": "Domestic Equity / Mid & Small Cap Core",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/ees",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/ees",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,23 +30,23 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$62.05",
-    "value": 62.051,
-    "asOfDate": "Dec 21 2026"
+    "display": "$62.03",
+    "value": 62.028,
+    "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$62.06",
-    "value": 62.056,
-    "asOfDate": "Dec 21 2026"
+    "display": "$62.03",
+    "value": 62.027,
+    "asOfDate": "Dec 23 2026"
   },
   "premiumDiscount": {
-    "display": "0.01%",
-    "value": 0.008
+    "display": "-0.00%",
+    "value": -0.002
   },
   "aum": {
-    "display": "$639.13 M",
-    "value": 639126660,
-    "asOfDate": "Dec 18 2026",
+    "display": "$638.89 M",
+    "value": 638887680,
+    "asOfDate": "Dec 22 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {

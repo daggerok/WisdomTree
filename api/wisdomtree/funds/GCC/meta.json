@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/alternative/gcc",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/alternative/gcc",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,33 +30,33 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$17.22",
-    "value": 17.216,
-    "asOfDate": "Dec 21 2026"
+    "display": "$17.17",
+    "value": 17.174,
+    "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$17.22",
-    "value": 17.22,
-    "asOfDate": "Dec 21 2026"
+    "display": "$17.23",
+    "value": 17.23,
+    "asOfDate": "Dec 23 2026"
   },
   "premiumDiscount": {
-    "display": "0.03%",
-    "value": 0.025
+    "display": "0.33%",
+    "value": 0.328
   },
   "aum": {
-    "display": "$178.18 M",
-    "value": 178181810,
-    "asOfDate": "Dec 18 2026",
+    "display": "$184.61 M",
+    "value": 184614700,
+    "asOfDate": "Dec 22 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 39.33,
-    "dividendYieldText": "39.33%",
+    "dividendYield": 39.43,
+    "dividendYieldText": "39.43%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 37.48,
-    "secYield": 2.69,
-    "secYieldText": "2.69%",
+    "distributionRate": 37.57,
+    "secYield": 2.66,
+    "secYieldText": "2.66%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -75,8 +75,8 @@
       "yr3Text": "14.25%",
       "yr5": 10.4,
       "yr5Text": "10.40%",
-      "yr10": 6.26,
-      "yr10Text": "6.26%",
+      "yr10": 6.29,
+      "yr10Text": "6.29%",
       "sinceInception": 11.52,
       "sinceInceptionText": "11.52%",
       "navReturns": {

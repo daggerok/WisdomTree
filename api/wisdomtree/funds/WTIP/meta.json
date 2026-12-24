@@ -1,6 +1,6 @@
 {
   "ticker": "WTIP",
-  "name": "WisdomTree Inflation Plus Fund",
+  "name": "Inflation Plus",
   "category": "Alternative",
   "categoryPath": "Alternative / Commodities",
   "source": {
@@ -44,14 +44,14 @@
     "value": -0.005
   },
   "aum": {
-    "display": "$24.21 M",
-    "value": 24211250,
-    "asOfDate": "Dec 18 2026",
+    "display": "$24.33 M",
+    "value": 24325570,
+    "asOfDate": "Dec 22 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 10.05,
-    "dividendYieldText": "10.05%",
+    "dividendYield": 10,
+    "dividendYieldText": "10.00%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 0,

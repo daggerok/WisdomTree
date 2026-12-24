@@ -1,6 +1,6 @@
 {
   "ticker": "SHAG",
-  "name": "WisdomTree Yield Enhanced U.S. Short-Term Aggregate Bond Fund",
+  "name": "Yield Enhanced U.S. Short-Term Aggregate Bond",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Strategic Core/Core Plus",
   "source": {
@@ -44,9 +44,9 @@
     "value": 0.008
   },
   "aum": {
-    "display": "$65.25 M",
-    "value": 65249250,
-    "asOfDate": "Dec 18 2026",
+    "display": "$69.93 M",
+    "value": 69932220,
+    "asOfDate": "Dec 22 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -1340,8 +1340,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2414,
-    "asOf": "Dec 24 2026",
+    "totalRows": 2413,
+    "asOf": "Dec 23 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

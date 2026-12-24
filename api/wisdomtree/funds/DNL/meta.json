@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/dnl",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/dnl",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -35,23 +35,23 @@
     "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$40.33",
-    "value": 40.33,
-    "asOfDate": "Dec 22 2026"
+    "display": "$40.69",
+    "value": 40.69,
+    "asOfDate": "Dec 23 2026"
   },
   "premiumDiscount": {
-    "display": "-0.28%",
-    "value": -0.281
+    "display": "0.75%",
+    "value": 0.751
   },
   "aum": {
-    "display": "$479.46 M",
-    "value": 479456260,
-    "asOfDate": "Dec 18 2026",
+    "display": "$472.50 M",
+    "value": 472498020,
+    "asOfDate": "Dec 22 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 1.25,
-    "dividendYieldText": "1.25%",
+    "dividendYield": 1.27,
+    "dividendYieldText": "1.27%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 0.89,
