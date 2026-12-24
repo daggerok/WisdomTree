@@ -1,12 +1,12 @@
 {
   "ticker": "WTMU",
-  "name": "Core Laddered Municipal",
+  "name": "WisdomTree Core Laddered Municipal Fund",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Municipal Bonds",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/wtmu",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/wtmu",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$24.76",
-    "value": 24.757,
-    "asOfDate": "Dec 21 2026"
+    "display": "$24.67",
+    "value": 24.671,
+    "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$24.74",
-    "value": 24.74,
-    "asOfDate": "Dec 21 2026"
+    "display": "$24.66",
+    "value": 24.665,
+    "asOfDate": "Dec 22 2026"
   },
   "premiumDiscount": {
-    "display": "-0.07%",
-    "value": -0.069
+    "display": "-0.02%",
+    "value": -0.024
   },
   "aum": {
     "display": "$8.91 M",
@@ -54,9 +54,9 @@
     "dividendYieldText": "3.27%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 3.14,
-    "secYield": 3.66,
-    "secYieldText": "3.66%",
+    "distributionRate": 3.16,
+    "secYield": 3.68,
+    "secYieldText": "3.68%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -350,7 +350,7 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 433,
+    "totalRows": 434,
     "asOf": "Dec 23 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }

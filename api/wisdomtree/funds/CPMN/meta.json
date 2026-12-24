@@ -1,12 +1,12 @@
 {
   "ticker": "CPMN",
-  "name": "Efficient Copper Plus Copper Miners",
+  "name": "WisdomTree Efficient Copper Plus Copper Miners Fund",
   "category": "Capital Efficient ETFs",
   "categoryPath": "Capital Efficient ETFs / -",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/capital-efficient/cpmn",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/capital-efficient/cpmn",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "N/A",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$37.09",
-    "value": 37.09,
-    "asOfDate": "Dec 18 2026"
+    "display": "$37.24",
+    "value": 37.243,
+    "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$37.21",
-    "value": 37.21,
-    "asOfDate": "Dec 18 2026"
+    "display": "$37.10",
+    "value": 37.104,
+    "asOfDate": "Dec 22 2026"
   },
   "premiumDiscount": {
-    "display": "0.32%",
-    "value": 0.321
+    "display": "0.48%",
+    "value": 0.48
   },
   "aum": {
     "display": "$1.87 M",
@@ -140,8 +140,8 @@
     ],
     "pageSize": 250,
     "totalRows": 10,
-    "asOfDate": "2026-12-18",
-    "asOf": "Dec 18 2026",
+    "asOfDate": "2026-12-22",
+    "asOf": "Dec 22 2026",
     "source": "WisdomTree product page top holdings (issuer fallback; full N-PORT filing unavailable)"
   },
   "history": {
@@ -149,8 +149,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 12,
-    "asOf": "Dec 21 2026",
+    "totalRows": 14,
+    "asOf": "Dec 23 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

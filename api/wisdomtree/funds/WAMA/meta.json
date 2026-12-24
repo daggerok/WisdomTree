@@ -50,10 +50,10 @@
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 16.79,
-    "dividendYieldText": "16.79%",
+    "dividendYield": 4.83,
+    "dividendYieldText": "4.83%",
     "dividendYieldBasis": "indicated",
-    "dividendYieldKind": "indicated (latest distribution x inferred frequency / market price)",
+    "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
     "distributionRate": 0,
     "secYield": 2.96,
     "secYieldText": "2.96%",
@@ -182,7 +182,7 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 198,
+    "totalRows": 199,
     "asOf": "Dec 23 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }

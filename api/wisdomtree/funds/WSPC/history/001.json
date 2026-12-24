@@ -2,7 +2,7 @@
   "ticker": "WSPC",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 117,
+  "totalRows": 118,
   "headers": [
     "Date",
     "Close",
@@ -707,10 +707,16 @@
       "Volume": "800"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "25.440000534057617",
+      "Adj Close": "25.44",
+      "Volume": "100"
+    },
+    {
       "Date": "Dec 23 2026",
-      "Close": "25.54330062866211",
+      "Close": "25.540000915527344",
       "Adj Close": "25.54",
-      "Volume": "1545"
+      "Volume": "1600"
     }
   ]
 }

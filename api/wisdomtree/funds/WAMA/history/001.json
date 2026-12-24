@@ -2,7 +2,7 @@
   "ticker": "WAMA",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 198,
+  "totalRows": 199,
   "headers": [
     "Date",
     "Close",
@@ -1193,10 +1193,16 @@
       "Volume": "11000"
     },
     {
-      "Date": "Dec 23 2026",
-      "Close": "24.305099487304688",
+      "Date": "Dec 22 2026",
+      "Close": "24.309999465942383",
       "Adj Close": "24.31",
-      "Volume": "15534"
+      "Volume": "3700"
+    },
+    {
+      "Date": "Dec 23 2026",
+      "Close": "24.309999465942383",
+      "Adj Close": "24.31",
+      "Volume": "15700"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "EMCB",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3720,
+  "totalRows": 3721,
   "headers": [
     "Date",
     "Close",
@@ -4325,10 +4325,16 @@
       "Volume": "6000"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "63.2599983215332",
+      "Adj Close": "63.26",
+      "Volume": "3300"
+    },
+    {
       "Date": "Dec 23 2026",
-      "Close": "63.40719985961914",
+      "Close": "63.40999984741211",
       "Adj Close": "63.41",
-      "Volume": "2070"
+      "Volume": "2100"
     }
   ]
 }
