@@ -1,12 +1,12 @@
 {
   "ticker": "USDU",
-  "name": "Bloomberg U.S. Dollar Bullish",
+  "name": "WisdomTree Bloomberg U.S. Dollar Bullish Fund",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Currency Strategies",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/currency/usdu",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/currency/usdu",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$28.28",
-    "value": 28.28,
-    "asOfDate": "Dec 21 2026"
+    "display": "$28.31",
+    "value": 28.306,
+    "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$28.29",
-    "value": 28.29,
-    "asOfDate": "Dec 21 2026"
+    "display": "$28.31",
+    "value": 28.31,
+    "asOfDate": "Dec 23 2026"
   },
   "premiumDiscount": {
-    "display": "0.04%",
-    "value": 0.037
+    "display": "0.01%",
+    "value": 0.015
   },
   "aum": {
     "display": "$391.67 M",
@@ -54,9 +54,9 @@
     "dividendYieldText": "3.50%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 3.5,
-    "secYield": 3.5,
-    "secYieldText": "3.50%",
+    "distributionRate": 3.49,
+    "secYield": 3.54,
+    "secYieldText": "3.54%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -253,8 +253,8 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3273,
-    "asOf": "Dec 23 2026",
+    "totalRows": 3274,
+    "asOf": "Dec 24 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

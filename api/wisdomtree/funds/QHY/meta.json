@@ -1,12 +1,12 @@
 {
   "ticker": "QHY",
-  "name": "U.S. High Yield Corporate Bond",
+  "name": "WisdomTree U.S. High Yield Corporate Bond Fund",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Credit",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/qhy",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/qhy",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$44.09",
-    "value": 44.09,
-    "asOfDate": "Dec 21 2026"
+    "display": "$44.15",
+    "value": 44.148,
+    "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$44.10",
-    "value": 44.1,
-    "asOfDate": "Dec 21 2026"
+    "display": "$44.19",
+    "value": 44.19,
+    "asOfDate": "Dec 23 2026"
   },
   "premiumDiscount": {
-    "display": "0.02%",
-    "value": 0.024
+    "display": "0.10%",
+    "value": 0.096
   },
   "aum": {
     "display": "$251.31 M",
@@ -54,9 +54,9 @@
     "dividendYieldText": "6.44%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 6.13,
-    "secYield": 7.05,
-    "secYieldText": "7.05%",
+    "distributionRate": 6.12,
+    "secYield": 6.98,
+    "secYieldText": "6.98%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -1477,8 +1477,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2681,
-    "asOf": "Dec 23 2026",
+    "totalRows": 2682,
+    "asOf": "Dec 24 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

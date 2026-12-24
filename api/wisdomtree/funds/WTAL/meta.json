@@ -1,12 +1,12 @@
 {
   "ticker": "WTAL",
-  "name": "Global Alpha",
+  "name": "WisdomTree Global Alpha Fund",
   "category": "Capital Efficient ETFs",
   "categoryPath": "Capital Efficient ETFs / Long/Short",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/capital-efficient/wtal",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/capital-efficient/wtal",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$23.08",
-    "value": 23.077,
-    "asOfDate": "Dec 18 2026"
+    "display": "$23.18",
+    "value": 23.185,
+    "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$23.12",
-    "value": 23.12,
-    "asOfDate": "Dec 18 2026"
+    "display": "$23.23",
+    "value": 23.23,
+    "asOfDate": "Dec 23 2026"
   },
   "premiumDiscount": {
     "display": "0.19%",
-    "value": 0.187
+    "value": 0.194
   },
   "aum": {
     "display": "$4.62 M",
@@ -55,8 +55,8 @@
     "dividendYieldBasis": null,
     "dividendYieldKind": "indicated (latest distribution x inferred frequency / market price)",
     "distributionRate": 0,
-    "secYield": 3.45,
-    "secYieldText": "3.45%",
+    "secYield": 3.37,
+    "secYieldText": "3.37%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -147,8 +147,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 53,
-    "asOf": "Dec 23 2026",
+    "totalRows": 54,
+    "asOf": "Dec 24 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/capital-efficient/gdt",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/capital-efficient/gdt",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$29.16",
-    "value": 29.161,
-    "asOfDate": "Dec 22 2026"
+    "display": "$29.25",
+    "value": 29.245,
+    "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$29.23",
-    "value": 29.229,
-    "asOfDate": "Dec 22 2026"
+    "display": "$29.40",
+    "value": 29.4,
+    "asOfDate": "Dec 23 2026"
   },
   "premiumDiscount": {
-    "display": "0.23%",
-    "value": 0.234
+    "display": "0.53%",
+    "value": 0.529
   },
   "aum": {
     "display": "$9.54 M",
@@ -50,13 +50,13 @@
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 5.26,
-    "dividendYieldText": "5.26%",
+    "dividendYield": 5.25,
+    "dividendYieldText": "5.25%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
-    "distributionRate": 5.26,
-    "secYield": 6.23,
-    "secYieldText": "6.23%",
+    "distributionRate": 8.82,
+    "secYield": 5.68,
+    "secYieldText": "5.68%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -240,8 +240,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 233,
-    "asOf": "Dec 23 2026",
+    "totalRows": 234,
+    "asOf": "Dec 24 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

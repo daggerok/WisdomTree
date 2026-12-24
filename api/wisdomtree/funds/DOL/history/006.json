@@ -2,7 +2,7 @@
   "ticker": "DOL",
   "page": 6,
   "pageSize": 1000,
-  "totalRows": 5163,
+  "totalRows": 5164,
   "headers": [
     "Date",
     "Close",
@@ -987,6 +987,12 @@
       "Close": "70.76000213623047",
       "Adj Close": "70.76",
       "Volume": "11400"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "71.35749816894531",
+      "Adj Close": "71.36",
+      "Volume": "5976"
     }
   ]
 }

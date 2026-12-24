@@ -1,12 +1,12 @@
 {
   "ticker": "DXJ",
-  "name": "Japan Hedged Equity",
+  "name": "WisdomTree Japan Hedged Equity Fund",
   "category": "International Equity",
   "categoryPath": "International Equity / Regional/Single Country",
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/dxj",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/dxj",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$57.57",
-    "value": 57.568,
-    "asOfDate": "Dec 18 2026"
+    "display": "$58.57",
+    "value": 58.571,
+    "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$58.20",
-    "value": 58.2,
-    "asOfDate": "Dec 18 2026"
+    "display": "$59.11",
+    "value": 59.11,
+    "asOfDate": "Dec 23 2026"
   },
   "premiumDiscount": {
-    "display": "1.09%",
-    "value": 1.087
+    "display": "0.91%",
+    "value": 0.913
   },
   "aum": {
     "display": "$7.12 B",
@@ -54,9 +54,9 @@
     "dividendYieldText": "0.92%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 0.19,
-    "secYield": 2.1,
-    "secYieldText": "2.10%",
+    "distributionRate": 0.18,
+    "secYield": 2.04,
+    "secYieldText": "2.04%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -720,8 +720,8 @@
       "history/006.json"
     ],
     "pageSize": 1000,
-    "totalRows": 5163,
-    "asOf": "Dec 23 2026",
+    "totalRows": 5164,
+    "asOf": "Dec 24 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

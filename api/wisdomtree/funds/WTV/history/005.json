@@ -2,7 +2,7 @@
   "ticker": "WTV",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4991,
+  "totalRows": 4992,
   "headers": [
     "Date",
     "Close",
@@ -5955,6 +5955,12 @@
       "Close": "103.98999786376953",
       "Adj Close": "103.99",
       "Volume": "151800"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "104.95999908447266",
+      "Adj Close": "104.96",
+      "Volume": "133546"
     }
   ]
 }

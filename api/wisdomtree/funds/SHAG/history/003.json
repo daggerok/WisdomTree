@@ -2,7 +2,7 @@
   "ticker": "SHAG",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2413,
+  "totalRows": 2414,
   "headers": [
     "Date",
     "Close",
@@ -2487,6 +2487,12 @@
       "Close": "46.599998474121094",
       "Adj Close": "46.6",
       "Volume": "4300"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "46.649898529052734",
+      "Adj Close": "46.65",
+      "Volume": "322"
     }
   ]
 }
