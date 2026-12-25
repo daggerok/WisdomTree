@@ -2,7 +2,7 @@
   "ticker": "DEM",
   "page": 3,
   "pageSize": 250,
-  "totalRows": 534,
+  "totalRows": 532,
   "headers": [
     "Name",
     "Ticker",
@@ -14,310 +14,292 @@
   ],
   "rows": [
     {
-      "Name": "SCGJWD Logistics Public Company Limited NVDR",
-      "Ticker": "SJWD.R",
-      "Identifier": "",
-      "Weight": "0.005898",
-      "Market Value": "228240.68",
-      "Shares Held": "694300",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Guangdong CHJ Industry Co., Ltd. Class A",
-      "Ticker": "002345",
-      "Identifier": "",
-      "Weight": "0.005869",
-      "Market Value": "227138.49",
-      "Shares Held": "165700",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Bros Eastern Co., Ltd. Class A",
-      "Ticker": "601339",
-      "Identifier": "",
-      "Weight": "0.005641",
-      "Market Value": "218305.3",
-      "Shares Held": "187600",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Thai Life Insurance Public Co. Ltd. NVDR",
-      "Ticker": "TLI.R",
-      "Identifier": "",
-      "Weight": "0.005641",
-      "Market Value": "218288.7",
-      "Shares Held": "745200",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Shanghai Zhonggu Logistics Co. Ltd. Class A",
-      "Ticker": "603565",
-      "Identifier": "",
-      "Weight": "0.005399",
-      "Market Value": "208933.03",
-      "Shares Held": "107700",
-      "Asset Category": ""
-    },
-    {
-      "Name": "FESCO Group Co., Ltd. Class A",
-      "Ticker": "600861",
-      "Identifier": "",
-      "Weight": "0.005385",
-      "Market Value": "208397.23",
-      "Shares Held": "105400",
-      "Asset Category": ""
-    },
-    {
-      "Name": "China Reinsurance (Group) Corp. Class H",
-      "Ticker": "1508",
-      "Identifier": "",
-      "Weight": "0.005347",
-      "Market Value": "206928.24",
-      "Shares Held": "1410000",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Hangzhou Sunrise Technology Co., Ltd. Class A",
-      "Ticker": "300360",
-      "Identifier": "",
-      "Weight": "0.005249",
-      "Market Value": "203130.75",
-      "Shares Held": "122600",
-      "Asset Category": ""
-    },
-    {
-      "Name": "37 Interactive Entertainment Network Technology Group Co., Ltd.",
-      "Ticker": "002555",
-      "Identifier": "",
-      "Weight": "0.005192",
-      "Market Value": "200923.79",
-      "Shares Held": "89900",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Weifu High-Technology Group Co. Ltd. Class A",
-      "Ticker": "000581",
-      "Identifier": "",
-      "Weight": "0.005127",
-      "Market Value": "198402.29",
-      "Shares Held": "74100",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Daishin Securities Co., Ltd",
-      "Ticker": "003540",
-      "Identifier": "",
-      "Weight": "0.005102",
-      "Market Value": "197432.12",
-      "Shares Held": "11371",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Quality Houses Public Co. Ltd. NVDR",
-      "Ticker": "QH.R",
-      "Identifier": "",
-      "Weight": "0.005024",
-      "Market Value": "194408.45",
-      "Shares Held": "5017800",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Rojana Industrial Park Public Co. Ltd. NVDR",
-      "Ticker": "ROJNA.R",
-      "Identifier": "",
-      "Weight": "0.004982",
-      "Market Value": "192786.62",
-      "Shares Held": "1172900",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Regional, S.A.B. de C.V. Class A",
-      "Ticker": "R/A",
-      "Identifier": "",
-      "Weight": "0.00481",
-      "Market Value": "186130.08",
-      "Shares Held": "24004",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Caixa Seguridade Participacoes SA",
-      "Ticker": "CXSE3",
-      "Identifier": "",
-      "Weight": "0.00473",
-      "Market Value": "183029.28",
-      "Shares Held": "55025",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Guangdong LingXiao Pump Industry Co. Ltd. Class A",
-      "Ticker": "002884",
-      "Identifier": "",
-      "Weight": "0.004541",
-      "Market Value": "175716.9",
-      "Shares Held": "69700",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Abdullah Al Othaim Markets Co.",
-      "Ticker": "4001",
-      "Identifier": "",
-      "Weight": "0.00454",
-      "Market Value": "175692.14",
-      "Shares Held": "193300",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Bolsa Mexicana de Valores SAB de CV Class A",
-      "Ticker": "BOLSA/A",
-      "Identifier": "",
-      "Weight": "0.004468",
-      "Market Value": "172886.52",
-      "Shares Held": "86082",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Beijing Strong Biotechnologies Inc Class A",
-      "Ticker": "300406",
-      "Identifier": "",
-      "Weight": "0.004396",
-      "Market Value": "170133.95",
-      "Shares Held": "87700",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Blau Farmaceutica SA",
-      "Ticker": "BLAU3",
-      "Identifier": "",
-      "Weight": "0.004381",
-      "Market Value": "169524.32",
-      "Shares Held": "89809",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Dashang Co., Ltd. Class A",
-      "Ticker": "600694",
-      "Identifier": "",
-      "Weight": "0.004298",
-      "Market Value": "166341.03",
-      "Shares Held": "74130",
-      "Asset Category": ""
-    },
-    {
-      "Name": "De Rucci Healthy Sleep Co., Ltd. Class A",
-      "Ticker": "001323",
-      "Identifier": "",
-      "Weight": "0.004213",
-      "Market Value": "163020.19",
-      "Shares Held": "67000",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Opple Lighting Co., Ltd. Class A",
-      "Ticker": "603515",
-      "Identifier": "",
-      "Weight": "0.004177",
-      "Market Value": "161643.45",
-      "Shares Held": "69100",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Jingjin Equipment Inc. Class A",
-      "Ticker": "603279",
-      "Identifier": "",
-      "Weight": "0.004102",
-      "Market Value": "158753.93",
-      "Shares Held": "79100",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Saudia Dairy & Foodstuff Co.",
-      "Ticker": "2270",
-      "Identifier": "",
-      "Weight": "0.004048",
-      "Market Value": "156640.93",
-      "Shares Held": "3116",
-      "Asset Category": ""
-    },
-    {
-      "Name": "CIMC Vehicles (Group) Co., Ltd. Class A",
-      "Ticker": "301039",
-      "Identifier": "",
-      "Weight": "0.00399",
-      "Market Value": "154422.41",
-      "Shares Held": "126700",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Alujain Corporation",
-      "Ticker": "2170",
-      "Identifier": "",
-      "Weight": "0.003665",
-      "Market Value": "141841.85",
-      "Shares Held": "25078",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Anadolu Anonim Turk Sigorta Sirketi A.S.",
-      "Ticker": "ANSGR",
-      "Identifier": "",
-      "Weight": "0.003391",
-      "Market Value": "131227.97",
-      "Shares Held": "321696",
-      "Asset Category": ""
-    },
-    {
-      "Name": "United Electronics Co.",
-      "Ticker": "4003",
-      "Identifier": "",
-      "Weight": "0.003168",
-      "Market Value": "122594.79",
-      "Shares Held": "6814",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Anadolu Hayat Emeklilik A.S.",
-      "Ticker": "ANHYT",
-      "Identifier": "",
-      "Weight": "0.002906",
-      "Market Value": "112470.03",
-      "Shares Held": "72149",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Text S.A.",
-      "Ticker": "TXT",
-      "Identifier": "",
-      "Weight": "0.001616",
-      "Market Value": "62553.11",
-      "Shares Held": "6141",
-      "Asset Category": ""
-    },
-    {
-      "Name": "KG Mobility Platform Co. Ltd.",
-      "Ticker": "381970",
-      "Identifier": "",
-      "Weight": "0.000737",
-      "Market Value": "28506.56",
-      "Shares Held": "7895",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Celebi Hava Servisi A.S.",
-      "Ticker": "CLEBI",
-      "Identifier": "",
-      "Weight": "0.000074",
-      "Market Value": "2878.79",
-      "Shares Held": "120",
-      "Asset Category": ""
-    },
-    {
-      "Name": "EQUITY OTHER",
+      "Name": "MONDE NISSIN CORP",
       "Ticker": "-",
-      "Identifier": "",
-      "Weight": "0.000022",
-      "Market Value": "850.74",
-      "Shares Held": "850.74",
-      "Asset Category": ""
+      "Identifier": "PHY6142T1052",
+      "Weight": "0.06644685",
+      "Market Value": "2761279.11",
+      "Shares Held": "29318700",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "INDUSTRIAL BANK COMPANY LTD",
+      "Ticker": "-",
+      "Identifier": "CNE000001QZ7",
+      "Weight": "1.24659014",
+      "Market Value": "51803560.54",
+      "Shares Held": "19252700",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "HUAKU DEVELOPMENT COMPANY LTD",
+      "Ticker": "-",
+      "Identifier": "TW0002548005",
+      "Weight": "0.09586449",
+      "Market Value": "3983764.71",
+      "Shares Held": "1384293",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "RECHI PRECISION COMPANY LTD",
+      "Ticker": "-",
+      "Identifier": "TW0004532007",
+      "Weight": "0.06932454",
+      "Market Value": "2880865.24",
+      "Shares Held": "3690000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "TELKOM INDONESIA (PERSERO) TBK PT",
+      "Ticker": "-",
+      "Identifier": "ID1000129000",
+      "Weight": "0.3380884",
+      "Market Value": "14049672.06",
+      "Shares Held": "109667200",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "FAR EASTERN DEPARTMENT STORES COMPANY LTD",
+      "Ticker": "-",
+      "Identifier": "TW0002903002",
+      "Weight": "0.07468663",
+      "Market Value": "3103693.11",
+      "Shares Held": "4460000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "RESILIENT REIT LTD",
+      "Ticker": "-",
+      "Identifier": "ZAE000209557",
+      "Weight": "0.13814362",
+      "Market Value": "5740725.33",
+      "Shares Held": "1217830",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "AFRICAN RAINBOW MINERALS LTD",
+      "Ticker": "-",
+      "Identifier": "ZAE000054045",
+      "Weight": "0.09602864",
+      "Market Value": "3990586.06",
+      "Shares Held": "408787",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "POWERTECH TECHNOLOGY INC",
+      "Ticker": "-",
+      "Identifier": "TW0006239007",
+      "Weight": "0.31079296",
+      "Market Value": "12915377.24",
+      "Shares Held": "1420000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "JINNENG SCIENCE & TECHNOLOGY CO LTD",
+      "Ticker": "-",
+      "Identifier": "CNE100002RK4",
+      "Weight": "0.00301784",
+      "Market Value": "125410.05",
+      "Shares Held": "170300",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "FU HUA INNOVATION CO LTD",
+      "Ticker": "-",
+      "Identifier": "TW0003056008",
+      "Weight": "0.05389373",
+      "Market Value": "2239618.91",
+      "Shares Held": "5147000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "ENGIE BRASIL ENERGIA SA",
+      "Ticker": "-",
+      "Identifier": "BREGIEACNOR9",
+      "Weight": "0.1361886",
+      "Market Value": "5659481.75",
+      "Shares Held": "993800",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "MATRIX CONCEPTS HOLDINGS BHD",
+      "Ticker": "-",
+      "Identifier": "MYL5236OO004",
+      "Weight": "0.0574749",
+      "Market Value": "2388438.92",
+      "Shares Held": "8940650",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SHANGHAI COMMERCIAL & SAVINGS BANK LTD (THE)",
+      "Ticker": "-",
+      "Identifier": "TW0005876007",
+      "Weight": "0.03241705",
+      "Market Value": "1347129.55",
+      "Shares Held": "872400",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "REDEFINE PROPERTIES LTD",
+      "Ticker": "-",
+      "Identifier": "ZAE000190252",
+      "Weight": "0.22475755",
+      "Market Value": "9340071.91",
+      "Shares Held": "25229273",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "FOXSEMICON INTEGRATED TECHNOLOGY INC",
+      "Ticker": "-",
+      "Identifier": "TW0003413001",
+      "Weight": "0.08316087",
+      "Market Value": "3455850.7",
+      "Shares Held": "378000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SAUDIA DAIRY & FOODSTUFF COMPANY",
+      "Ticker": "-",
+      "Identifier": "SA000A0EAXM3",
+      "Weight": "0.07743623",
+      "Market Value": "3217956.14",
+      "Shares Held": "65703",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "OYAK CIMENTO FABRIKALARI AS",
+      "Ticker": "-",
+      "Identifier": "TRAMRDIN91F2",
+      "Weight": "0.06152739",
+      "Market Value": "2556845.18",
+      "Shares Held": "6204400",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "TIAN DI SCIENCE & TECHNOLOGY CO LTD",
+      "Ticker": "-",
+      "Identifier": "CNE000001B90",
+      "Weight": "0.00421327",
+      "Market Value": "175087.39",
+      "Shares Held": "239700",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "BEIJING GEOENVIRON ENGINEERING & TECHNOLOGY INC",
+      "Ticker": "-",
+      "Identifier": "CNE100001V11",
+      "Weight": "0.00541703",
+      "Market Value": "225111.17",
+      "Shares Held": "91300",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "BUDIMEX SA",
+      "Ticker": "-",
+      "Identifier": "PLBUDMX00013",
+      "Weight": "0.15103487",
+      "Market Value": "6276436.64",
+      "Shares Held": "36007",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "FLEURY SA",
+      "Ticker": "-",
+      "Identifier": "BRFLRYACNOR5",
+      "Weight": "0.1559564",
+      "Market Value": "6480956.77",
+      "Shares Held": "1471126",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "TAIWAN NAVIGATION COMPANY LTD",
+      "Ticker": "-",
+      "Identifier": "TW0002617008",
+      "Weight": "0.05131051",
+      "Market Value": "2132270.38",
+      "Shares Held": "2158000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "FLYTECH TECHNOLOGY COMPANY LTD",
+      "Ticker": "-",
+      "Identifier": "TW0006206006",
+      "Weight": "0.10662514",
+      "Market Value": "4430936.71",
+      "Shares Held": "1011000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SHENZHOU INTERNATIONAL GROUP HOLDINGS LTD",
+      "Ticker": "-",
+      "Identifier": "KYG8087W1015",
+      "Weight": "0.12835237",
+      "Market Value": "5333837.83",
+      "Shares Held": "1201300",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "CITIC LTD",
+      "Ticker": "-",
+      "Identifier": "HK0267001375",
+      "Weight": "0.58799983",
+      "Market Value": "24435043.81",
+      "Shares Held": "14614000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "REGIONAL CONTAINER LINES PCL",
+      "Ticker": "-",
+      "Identifier": "TH0133010R17",
+      "Weight": "0.12323785",
+      "Market Value": "5121297.97",
+      "Shares Held": "3797400",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "MEGACABLE HOLDINGS SAB DE CV",
+      "Ticker": "-",
+      "Identifier": "MX01ME090003",
+      "Weight": "0.14734164",
+      "Market Value": "6122959.79",
+      "Shares Held": "2139890",
+      "Asset Category": "EP"
+    },
+    {
+      "Name": "JS CORP INC",
+      "Ticker": "-",
+      "Identifier": "KR7194370003",
+      "Weight": "0.0584761",
+      "Market Value": "2430045.22",
+      "Shares Held": "261660",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "NEPI ROCKCASTLE NV",
+      "Ticker": "-",
+      "Identifier": "NL0015000RT3",
+      "Weight": "0.37636878",
+      "Market Value": "15640459.91",
+      "Shares Held": "1777529",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "PRIMA MARINE PCL",
+      "Ticker": "-",
+      "Identifier": "TH8170010R11",
+      "Weight": "0.07734014",
+      "Market Value": "3213963.19",
+      "Shares Held": "12395000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "TTET UNION CORP",
+      "Ticker": "-",
+      "Identifier": "TW0001232007",
+      "Weight": "0.08576046",
+      "Market Value": "3563879.42",
+      "Shares Held": "739000",
+      "Asset Category": "EC"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "EPS",
   "page": 3,
   "pageSize": 250,
-  "totalRows": 502,
+  "totalRows": 505,
   "headers": [
     "Name",
     "Ticker",
@@ -14,21 +14,48 @@
   ],
   "rows": [
     {
-      "Name": "Manhattan Associates, Inc.",
-      "Ticker": "MANH",
-      "Identifier": "",
-      "Weight": "0.007547",
-      "Market Value": "120817.2",
-      "Shares Held": "532",
-      "Asset Category": ""
+      "Name": "WILLIS TOWERS WATSON PLC",
+      "Ticker": "WTW",
+      "Identifier": "IE00BDB6Q211",
+      "Weight": "0.03788338",
+      "Market Value": "624882.64",
+      "Shares Held": "2168",
+      "Asset Category": "EC"
     },
     {
-      "Name": "TKO Group Holdings, Inc. Class A",
-      "Ticker": "TKO",
-      "Identifier": "87256C101",
-      "Weight": "0.007454",
-      "Market Value": "119322.71",
-      "Shares Held": "533",
+      "Name": "CASEY'S GENERAL STORES INC",
+      "Ticker": "CASY",
+      "Identifier": "147528103",
+      "Weight": "0.01353781",
+      "Market Value": "223304.82",
+      "Shares Held": "367",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "NRG ENERGY INC",
+      "Ticker": "NRG",
+      "Identifier": "629377508",
+      "Weight": "0.02538698",
+      "Market Value": "418755.7",
+      "Shares Held": "4378",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "APPLIED MATERIALS INC",
+      "Ticker": "AMAT",
+      "Identifier": "038222105",
+      "Weight": "0.5871837",
+      "Market Value": "9685537.2",
+      "Shares Held": "18940",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SHERWIN-WILLIAMS COMPANY (THE)",
+      "Ticker": "SHW",
+      "Identifier": "824348106",
+      "Weight": "0.08344904",
+      "Market Value": "1376483.66",
+      "Shares Held": "4258",
       "Asset Category": "EC"
     }
   ]

@@ -2,7 +2,7 @@
   "ticker": "WTBN",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 13,
+  "totalRows": 15,
   "headers": [
     "Name",
     "Ticker",
@@ -14,121 +14,139 @@
   ],
   "rows": [
     {
-      "Name": "iShares MBS ETF",
-      "Ticker": "MBB",
-      "Identifier": "464288588",
-      "Weight": "24.12257",
-      "Market Value": "25472456.03",
-      "Shares Held": "280441",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "iShares 3-7 Year Treasury Bond ETF",
-      "Ticker": "IEI",
-      "Identifier": "464288661",
-      "Weight": "14.033188",
-      "Market Value": "14818477.8",
-      "Shares Held": "129759",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "Schwab Short-Term US Treasury ETF",
-      "Ticker": "SCHO",
-      "Identifier": "808524862",
-      "Weight": "10.890863",
-      "Market Value": "11500310.34",
-      "Shares Held": "482598",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "iShares TIPS Bond ETF",
-      "Ticker": "TIP",
-      "Identifier": "",
-      "Weight": "10.010781",
-      "Market Value": "10570978.4",
-      "Shares Held": "101410",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Schwab Long-Term U.S. Treasury ETF",
+      "Name": "SCHWAB STRATEGIC TRUST",
       "Ticker": "SCHQ",
       "Identifier": "808524680",
-      "Weight": "9.722748",
-      "Market Value": "10266827.76",
-      "Shares Held": "352086",
+      "Weight": "8.98565612",
+      "Market Value": "9217236.5",
+      "Shares Held": "306730",
       "Asset Category": "EC"
     },
     {
-      "Name": "Vanguard Long-Term Corporate Bond ETF",
-      "Ticker": "VCLT",
-      "Identifier": "92206C813",
-      "Weight": "8.293827",
-      "Market Value": "8757945.57",
-      "Shares Held": "126177",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "Vanguard Intermediate-Term Corporate Bond ETF",
-      "Ticker": "VCIT",
-      "Identifier": "92206C870",
-      "Weight": "7.231461",
-      "Market Value": "7636129.36",
-      "Shares Held": "97016",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "Vanguard Short-Term Corporate Bond ETF",
-      "Ticker": "VCSH",
-      "Identifier": "92206C409",
-      "Weight": "5.993806",
-      "Market Value": "6329216.1",
-      "Shares Held": "82091",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "iShares 7-10 Year Treasury Bond ETF",
+      "Name": "ISHARES TRUST",
       "Ticker": "IEF",
       "Identifier": "464287440",
-      "Weight": "5.13247",
-      "Market Value": "5419680.75",
-      "Shares Held": "59721",
+      "Weight": "5.01748014",
+      "Market Value": "5146791.78",
+      "Shares Held": "55497",
       "Asset Category": "EC"
     },
     {
-      "Name": "iShares BBB Rated Corporate Bond ETF",
-      "Ticker": "LQDB",
-      "Identifier": "46436E494",
-      "Weight": "2.005716",
-      "Market Value": "2117954.45",
-      "Shares Held": "25697",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "iShares Agency Bond ETF",
+      "Name": "ISHARES TRUST",
       "Ticker": "AGZ",
       "Identifier": "464288166",
-      "Weight": "1.977949",
-      "Market Value": "2088633.6",
-      "Shares Held": "19584",
+      "Weight": "2.2532509",
+      "Market Value": "2311322.2",
+      "Shares Held": "21332",
       "Asset Category": "EC"
     },
     {
-      "Name": "iShares 20+ Year Treasury Bond ETF",
+      "Name": "ISHARES TRUST",
+      "Ticker": "IEI",
+      "Identifier": "464288661",
+      "Weight": "15.70670437",
+      "Market Value": "16111501.13",
+      "Shares Held": "138689",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "SPDR SERIES TRUST",
+      "Ticker": "CWB",
+      "Identifier": "78464A359",
+      "Weight": "5.10884136",
+      "Market Value": "5240507.58",
+      "Shares Held": "51282",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "ISHARES TRUST",
+      "Ticker": "MBB",
+      "Identifier": "464288588",
+      "Weight": "25.74124049",
+      "Market Value": "26404649.6",
+      "Shares Held": "283616",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "ISHARES TRUST",
       "Ticker": "TLT",
       "Identifier": "464287432",
-      "Weight": "0.563942",
-      "Market Value": "595500.06",
-      "Shares Held": "7454",
+      "Weight": "0.54108457",
+      "Market Value": "555029.52",
+      "Shares Held": "6726",
       "Asset Category": "EC"
     },
     {
-      "Name": "U.S. Dollar",
+      "Name": "VANGUARD SCOTTSDALE FUNDS",
+      "Ticker": "VCIT",
+      "Identifier": "92206C870",
+      "Weight": "6.36982437",
+      "Market Value": "6533988.93",
+      "Shares Held": "80577",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "DREY INST PREF GOV MM-M",
       "Ticker": "-",
-      "Identifier": "",
-      "Weight": "0.020679",
-      "Market Value": "21836.03",
-      "Shares Held": "21836.03",
-      "Asset Category": ""
+      "Identifier": "BYM4CH2D2",
+      "Weight": "10.56916955",
+      "Market Value": "10841560.6",
+      "Shares Held": "10841560.6",
+      "Asset Category": "STIV"
+    },
+    {
+      "Name": "SCHWAB STRATEGIC TRUST",
+      "Ticker": "SCHO",
+      "Identifier": "808524862",
+      "Weight": "13.10069504",
+      "Market Value": "13438329.14",
+      "Shares Held": "558302",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "ISHARES TRUST",
+      "Ticker": "LQDB",
+      "Identifier": "46436E494",
+      "Weight": "2.00300458",
+      "Market Value": "2054626.47",
+      "Shares Held": "24228",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "VANGUARD SCOTTSDALE FUNDS",
+      "Ticker": "VCSH",
+      "Identifier": "92206C409",
+      "Weight": "7.77780401",
+      "Market Value": "7978255.35",
+      "Shares Held": "101595",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "WisdomTree Treasury Money Market Digital Fund",
+      "Ticker": "-",
+      "Identifier": "BYM5QN7Q7",
+      "Weight": "9.84624045",
+      "Market Value": "10100000",
+      "Shares Held": "10100000",
+      "Asset Category": "STIV"
+    },
+    {
+      "Name": "DREYFUS TRSY OBLIG CASH M",
+      "Ticker": "-",
+      "Identifier": "X9USDDRET",
+      "Weight": "0.04904657",
+      "Market Value": "50310.61",
+      "Shares Held": "50310.61",
+      "Asset Category": "STIV"
+    },
+    {
+      "Name": "VANGUARD SCOTTSDALE FUNDS",
+      "Ticker": "VCLT",
+      "Identifier": "92206C813",
+      "Weight": "7.37961976",
+      "Market Value": "7569809",
+      "Shares Held": "104845",
+      "Asset Category": "EC"
     }
   ]
 }

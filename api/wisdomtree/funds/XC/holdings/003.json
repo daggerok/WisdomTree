@@ -2,7 +2,7 @@
   "ticker": "XC",
   "page": 3,
   "pageSize": 250,
-  "totalRows": 532,
+  "totalRows": 514,
   "headers": [
     "Name",
     "Ticker",
@@ -14,292 +14,130 @@
   ],
   "rows": [
     {
-      "Name": "OneSource Specialty Pharma Limited",
-      "Ticker": "ONESOURCE",
-      "Identifier": "",
-      "Weight": "0.030173",
-      "Market Value": "20260.91",
-      "Shares Held": "1401",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Azul S.A.",
-      "Ticker": "AZUL3",
-      "Identifier": "",
-      "Weight": "0.029882",
-      "Market Value": "20065.35",
-      "Shares Held": "10551",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Tata Elxsi Limited",
-      "Ticker": "TATAELXSI",
-      "Identifier": "",
-      "Weight": "0.029868",
-      "Market Value": "20056.05",
-      "Shares Held": "494",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Timken India Limited",
-      "Ticker": "TIMKEN",
-      "Identifier": "",
-      "Weight": "0.029855",
-      "Market Value": "20047.05",
-      "Shares Held": "592",
-      "Asset Category": ""
-    },
-    {
-      "Name": "PI Industries Limited",
-      "Ticker": "PIIND",
-      "Identifier": "",
-      "Weight": "0.029794",
-      "Market Value": "20006.23",
-      "Shares Held": "1436",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Sundram Fasteners Limited",
-      "Ticker": "SUNDRMFAST",
-      "Identifier": "",
-      "Weight": "0.029452",
-      "Market Value": "19776.46",
-      "Shares Held": "1815",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Thermax Limited.",
-      "Ticker": "THERMAX",
-      "Identifier": "",
-      "Weight": "0.029159",
-      "Market Value": "19580.03",
-      "Shares Held": "673",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Mindspace Business Parks REIT",
-      "Ticker": "MINDSPACE.RR",
-      "Identifier": "",
-      "Weight": "0.02825",
-      "Market Value": "18969.73",
-      "Shares Held": "3454",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Deepak Nitrite Limited",
-      "Ticker": "DEEPAKNTR",
-      "Identifier": "",
-      "Weight": "0.028129",
-      "Market Value": "18888.23",
-      "Shares Held": "1093",
-      "Asset Category": ""
-    },
-    {
-      "Name": "PT VKTR Teknologi Mobilitas Tbk",
-      "Ticker": "VKTR",
-      "Identifier": "",
-      "Weight": "0.028129",
-      "Market Value": "18888.21",
-      "Shares Held": "1596400",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Tata Technologies Limited",
-      "Ticker": "TATATECH",
-      "Identifier": "",
-      "Weight": "0.027933",
-      "Market Value": "18756.52",
-      "Shares Held": "2651",
-      "Asset Category": ""
-    },
-    {
-      "Name": "GPS Participacoes e Empreendimentos SA",
-      "Ticker": "GGPS3",
-      "Identifier": "",
-      "Weight": "0.027701",
-      "Market Value": "18601.26",
-      "Shares Held": "9700",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Sammaan Capital Ltd",
-      "Ticker": "SAMMAANCAP",
-      "Identifier": "",
-      "Weight": "0.027559",
-      "Market Value": "18505.89",
-      "Shares Held": "14563",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Ramco Cements Limited",
-      "Ticker": "RAMCOCEM",
-      "Identifier": "",
-      "Weight": "0.027532",
-      "Market Value": "18487.43",
-      "Shares Held": "2400",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Brigade Enterprises Limited",
-      "Ticker": "BRIGADE",
-      "Identifier": "",
-      "Weight": "0.026545",
-      "Market Value": "17824.63",
-      "Shares Held": "2978",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Tata Chemicals Limited",
-      "Ticker": "TATACHEM",
-      "Identifier": "",
-      "Weight": "0.026303",
-      "Market Value": "17662.07",
-      "Shares Held": "2540",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Bharti Hexacom Limited",
-      "Ticker": "BHARTIHEXA",
-      "Identifier": "",
-      "Weight": "0.025841",
-      "Market Value": "17352.02",
-      "Shares Held": "1078",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Kaynes Technology India Ltd.",
-      "Ticker": "KAYNES",
-      "Identifier": "",
-      "Weight": "0.025664",
-      "Market Value": "17233.01",
-      "Shares Held": "594",
-      "Asset Category": ""
-    },
-    {
-      "Name": "CarTrade Tech Ltd.",
-      "Ticker": "CARTRADE",
-      "Identifier": "",
-      "Weight": "0.025645",
-      "Market Value": "17220.03",
-      "Shares Held": "652",
-      "Asset Category": ""
-    },
-    {
-      "Name": "ZF Commercial Vehicle Control Systems India Limited",
-      "Ticker": "ZFCVINDIA",
-      "Identifier": "",
-      "Weight": "0.025478",
-      "Market Value": "17108.1",
-      "Shares Held": "823",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Patanjali Foods Limited",
-      "Ticker": "PATANJALI",
-      "Identifier": "",
-      "Weight": "0.025439",
-      "Market Value": "17082.04",
-      "Shares Held": "5348",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Atul Limited",
-      "Ticker": "ATUL",
-      "Identifier": "",
-      "Weight": "0.0247",
-      "Market Value": "16585.88",
-      "Shares Held": "317",
-      "Asset Category": ""
-    },
-    {
-      "Name": "AIA Engineering Limited",
-      "Ticker": "AIAENG",
-      "Identifier": "",
-      "Weight": "0.024352",
-      "Market Value": "16352.13",
-      "Shares Held": "485",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Kajaria Ceramics Limited",
-      "Ticker": "KAJARIACER",
-      "Identifier": "",
-      "Weight": "0.023769",
-      "Market Value": "15960.76",
-      "Shares Held": "1320",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Natura Cosmeticos SA",
-      "Ticker": "NATU3",
-      "Identifier": "",
-      "Weight": "0.022831",
-      "Market Value": "15330.98",
-      "Shares Held": "21365",
-      "Asset Category": ""
-    },
-    {
-      "Name": "City Union Bank Limited",
-      "Ticker": "CUB",
-      "Identifier": "",
-      "Weight": "0.022404",
-      "Market Value": "15043.93",
-      "Shares Held": "7055",
-      "Asset Category": ""
-    },
-    {
-      "Name": "E2E Networks Ltd",
-      "Ticker": "E2E",
-      "Identifier": "",
-      "Weight": "0.021428",
-      "Market Value": "14388.77",
-      "Shares Held": "3012",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Five-Star Business Finance Limited",
-      "Ticker": "FIVESTAR",
-      "Identifier": "",
-      "Weight": "0.020479",
-      "Market Value": "13751.3",
-      "Shares Held": "3705",
-      "Asset Category": ""
-    },
-    {
-      "Name": "AWL Agri Business Ltd",
-      "Ticker": "AWL",
-      "Identifier": "",
-      "Weight": "0.02043",
-      "Market Value": "13718.64",
-      "Shares Held": "8264",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Destek Finans Faktoring A.S.",
-      "Ticker": "DSTKF",
-      "Identifier": "",
-      "Weight": "0.019132",
-      "Market Value": "12846.84",
-      "Shares Held": "6503",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Inversiones de Capitales INCA SAB de CV Class O",
-      "Ticker": "INCA/O-1",
-      "Identifier": "",
-      "Weight": "0.015638",
-      "Market Value": "10500.9",
-      "Shares Held": "15662",
-      "Asset Category": ""
-    },
-    {
-      "Name": "EQUITY OTHER",
+      "Name": "MAX FINANCIAL SERVICES LTD",
       "Ticker": "-",
-      "Identifier": "",
-      "Weight": "0.000932",
-      "Market Value": "625.74",
-      "Shares Held": "625.74",
-      "Asset Category": ""
+      "Identifier": "INE180A01020",
+      "Weight": "0.09712633",
+      "Market Value": "71488.03",
+      "Shares Held": "4988",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "WEG SA",
+      "Ticker": "-",
+      "Identifier": "BRWEGEACNOR0",
+      "Weight": "0.5911921",
+      "Market Value": "435135.95",
+      "Shares Held": "45512",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "HYUNDAI MOTOR INDIA LTD",
+      "Ticker": "-",
+      "Identifier": "INE0V6F01027",
+      "Weight": "0.08160622",
+      "Market Value": "60064.74",
+      "Shares Held": "2834",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "MANAPPURAM FINANCE LTD",
+      "Ticker": "-",
+      "Identifier": "INE522D01027",
+      "Weight": "0.05030704",
+      "Market Value": "37027.56",
+      "Shares Held": "11234",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "COFORGE LTD",
+      "Ticker": "-",
+      "Identifier": "INE591G01025",
+      "Weight": "0.14690724",
+      "Market Value": "108128.34",
+      "Shares Held": "5924",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "AYALA LAND INC",
+      "Ticker": "-",
+      "Identifier": "PHY0488F1004",
+      "Weight": "0.05567887",
+      "Market Value": "40981.4",
+      "Shares Held": "168900",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "LTM LTD",
+      "Ticker": "-",
+      "Identifier": "INE214T01019",
+      "Weight": "0.10133713",
+      "Market Value": "74587.31",
+      "Shares Held": "1767",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "TRUE CORP PCL",
+      "Ticker": "-",
+      "Identifier": "THB231010R11",
+      "Weight": "0.26458455",
+      "Market Value": "194742.54",
+      "Shares Held": "514496",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "TURKIYE IS BANKASI AS",
+      "Ticker": "-",
+      "Identifier": "TRAISCTR91N2",
+      "Weight": "0.08413079",
+      "Market Value": "61922.9",
+      "Shares Held": "248793",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "GRUPO AEROPORTUARIO DEL PACIFICO SA DE CV",
+      "Ticker": "-",
+      "Identifier": "MX01GA000004",
+      "Weight": "0.37919746",
+      "Market Value": "279101.24",
+      "Shares Held": "13508",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "PEPKOR HOLDINGS LTD",
+      "Ticker": "-",
+      "Identifier": "ZAE000259479",
+      "Weight": "0.16752456",
+      "Market Value": "123303.34",
+      "Shares Held": "113579",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "MOTHERSON SUMI WIRING INDIA LTD",
+      "Ticker": "-",
+      "Identifier": "INE0FS801015",
+      "Weight": "0.02394008",
+      "Market Value": "17620.65",
+      "Shares Held": "49561",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "ICICI PRUDENTIAL LIFE INSURANCE CO LTD",
+      "Ticker": "-",
+      "Identifier": "INE726G01019",
+      "Weight": "0.04785828",
+      "Market Value": "35225.2",
+      "Shares Held": "7606",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "WAL-MART DE MEXICO SAB DE CV (WAL-MART DE MEXICO SA DE CV)",
+      "Ticker": "-",
+      "Identifier": "MX01WA000038",
+      "Weight": "0.54572852",
+      "Market Value": "401673.33",
+      "Shares Held": "156660",
+      "Asset Category": "EC"
     }
   ]
 }
