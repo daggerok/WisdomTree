@@ -2,7 +2,7 @@
   "ticker": "DRTW",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 10,
+  "totalRows": 11,
   "headers": [
     "Date",
     "Close",
@@ -66,6 +66,12 @@
     },
     {
       "Date": "Dec 23 2026",
+      "Close": "50.793399810791016",
+      "Adj Close": "50.79",
+      "Volume": "0"
+    },
+    {
+      "Date": "Dec 24 2026",
       "Close": "50.793399810791016",
       "Adj Close": "50.79",
       "Volume": "0"
