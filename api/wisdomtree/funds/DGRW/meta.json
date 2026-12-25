@@ -1,6 +1,6 @@
 {
   "ticker": "DGRW",
-  "name": "U.S. Quality Dividend Growth",
+  "name": "WisdomTree U.S. Quality Dividend Growth Fund",
   "category": "Domestic Equity",
   "categoryPath": "Domestic Equity / Large Cap Core",
   "source": {
@@ -44,14 +44,14 @@
     "value": -0.01
   },
   "aum": {
-    "display": "$16.17 B",
-    "value": 16166868250,
-    "asOfDate": "Dec 23 2026",
+    "display": "$16.45 B",
+    "value": 16448928768,
+    "asOfDate": "Dec 24 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 1.25,
-    "dividendYieldText": "1.25%",
+    "dividendYield": 1.24,
+    "dividendYieldText": "1.24%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 0.7,

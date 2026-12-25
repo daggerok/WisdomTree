@@ -1,6 +1,6 @@
 {
   "ticker": "WTV",
-  "name": "U.S. Value",
+  "name": "WisdomTree U.S. Value Fund",
   "category": "Domestic Equity",
   "categoryPath": "Domestic Equity / Large Cap Value",
   "source": {
@@ -44,14 +44,14 @@
     "value": 0.02
   },
   "aum": {
-    "display": "$3.35 B",
-    "value": 3352397390,
-    "asOfDate": "Dec 23 2026",
+    "display": "$3.40 B",
+    "value": 3401396736,
+    "asOfDate": "Dec 24 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 2.06,
-    "dividendYieldText": "2.06%",
+    "dividendYield": 2.04,
+    "dividendYieldText": "2.04%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 2.11,

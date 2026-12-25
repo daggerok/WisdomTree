@@ -1,6 +1,6 @@
 {
   "ticker": "DHS",
-  "name": "U.S. High Dividend",
+  "name": "WisdomTree U.S. High Dividend Fund",
   "category": "Domestic Equity",
   "categoryPath": "Domestic Equity / Large Cap Value",
   "source": {
@@ -44,14 +44,14 @@
     "value": -0.03
   },
   "aum": {
-    "display": "$1.57 B",
-    "value": 1566162000,
-    "asOfDate": "Dec 23 2026",
+    "display": "$1.59 B",
+    "value": 1591185152,
+    "asOfDate": "Dec 24 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 3.44,
-    "dividendYieldText": "3.44%",
+    "dividendYield": 3.4,
+    "dividendYieldText": "3.40%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 3.41,

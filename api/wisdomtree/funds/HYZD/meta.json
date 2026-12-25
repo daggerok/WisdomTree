@@ -1,6 +1,6 @@
 {
   "ticker": "HYZD",
-  "name": "Interest Rate Hedged High Yield Bond",
+  "name": "WisdomTree Interest Rate Hedged High Yield Bond Fund",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Credit",
   "source": {
@@ -44,14 +44,14 @@
     "value": 0.09
   },
   "aum": {
-    "display": "$342.22 M",
-    "value": 342224500,
-    "asOfDate": "Dec 23 2026",
+    "display": "$343.06 M",
+    "value": 343061312,
+    "asOfDate": "Dec 24 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 5.94,
-    "dividendYieldText": "5.94%",
+    "dividendYield": 5.93,
+    "dividendYieldText": "5.93%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 5.71,

@@ -1,6 +1,6 @@
 {
   "ticker": "DES",
-  "name": "U.S. SmallCap Dividend",
+  "name": "WisdomTree U.S. SmallCap Dividend Fund",
   "category": "Domestic Equity",
   "categoryPath": "Domestic Equity / Mid & Small Cap Value",
   "source": {
@@ -44,14 +44,14 @@
     "value": 0.09
   },
   "aum": {
-    "display": "$1.92 B",
-    "value": 1918874700,
-    "asOfDate": "Dec 23 2026",
+    "display": "$1.94 B",
+    "value": 1944125568,
+    "asOfDate": "Dec 24 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 2.53,
-    "dividendYieldText": "2.53%",
+    "dividendYield": 2.51,
+    "dividendYieldText": "2.51%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 1.99,

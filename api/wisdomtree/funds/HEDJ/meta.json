@@ -1,6 +1,6 @@
 {
   "ticker": "HEDJ",
-  "name": "Europe Hedged Equity",
+  "name": "WisdomTree Europe Hedged Equity Fund",
   "category": "International Equity",
   "categoryPath": "International Equity / Regional/Single Country",
   "source": {
@@ -44,14 +44,14 @@
     "value": 0.36
   },
   "aum": {
-    "display": "$1.77 B",
-    "value": 1768908150,
-    "asOfDate": "Dec 23 2026",
+    "display": "$1.79 B",
+    "value": 1791143936,
+    "asOfDate": "Dec 24 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 1.78,
-    "dividendYieldText": "1.78%",
+    "dividendYield": 1.77,
+    "dividendYieldText": "1.77%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 0.31,

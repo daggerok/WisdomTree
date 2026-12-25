@@ -1,6 +1,6 @@
 {
   "ticker": "EZM",
-  "name": "U.S. MidCap",
+  "name": "WisdomTree U.S. MidCap Fund",
   "category": "Domestic Equity",
   "categoryPath": "Domestic Equity / Mid & Small Cap Core",
   "source": {
@@ -44,14 +44,14 @@
     "value": -0.08
   },
   "aum": {
-    "display": "$899.39 M",
-    "value": 899388000,
-    "asOfDate": "Dec 23 2026",
+    "display": "$910.37 M",
+    "value": 910369152,
+    "asOfDate": "Dec 24 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 1.25,
-    "dividendYieldText": "1.25%",
+    "dividendYield": 1.24,
+    "dividendYieldText": "1.24%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 1.22,

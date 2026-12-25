@@ -1,6 +1,6 @@
 {
   "ticker": "QHY",
-  "name": "U.S. High Yield Corporate Bond",
+  "name": "WisdomTree U.S. High Yield Corporate Bond Fund",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Credit",
   "source": {
@@ -44,14 +44,14 @@
     "value": 0.1
   },
   "aum": {
-    "display": "$246.98 M",
-    "value": 246982400,
-    "asOfDate": "Dec 23 2026",
+    "display": "$247.54 M",
+    "value": 247536528,
+    "asOfDate": "Dec 24 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 6.43,
-    "dividendYieldText": "6.43%",
+    "dividendYield": 6.42,
+    "dividendYieldText": "6.42%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 6.12,

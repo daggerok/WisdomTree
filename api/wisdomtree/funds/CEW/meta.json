@@ -1,6 +1,6 @@
 {
   "ticker": "CEW",
-  "name": "Emerging Currency Strategy",
+  "name": "WisdomTree Emerging Currency Strategy Fund",
   "category": "Fixed Income",
   "categoryPath": "Fixed Income / Currency Strategies",
   "source": {
@@ -44,14 +44,14 @@
     "value": -0.03
   },
   "aum": {
-    "display": "$17.28 M",
-    "value": 17278200,
-    "asOfDate": "Dec 23 2026",
+    "display": "$17.36 M",
+    "value": 17362732,
+    "asOfDate": "Dec 24 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 2.43,
-    "dividendYieldText": "2.43%",
+    "dividendYield": 2.42,
+    "dividendYieldText": "2.42%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 2.43,
