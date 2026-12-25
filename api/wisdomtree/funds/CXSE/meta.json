@@ -35,18 +35,18 @@
     "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$30.18",
-    "value": 30.18,
-    "asOfDate": "Dec 23 2026"
+    "display": "$30.36",
+    "value": 30.36,
+    "asOfDate": "Dec 24 2026"
   },
   "premiumDiscount": {
     "display": "-0.36%",
     "value": -0.36
   },
   "aum": {
-    "display": "$349.84 M",
-    "value": 349835140,
-    "asOfDate": "Dec 22 2026",
+    "display": "$348.21 M",
+    "value": 348209400,
+    "asOfDate": "Dec 23 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -551,14 +551,13 @@
   },
   "holdings": {
     "pages": [
-      "holdings/001.json",
-      "holdings/002.json"
+      "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 264,
-    "asOfDate": "2026-09-30",
-    "asOf": "Sep 30 2026",
-    "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-048943, report period 2026-09-30)"
+    "totalRows": 239,
+    "asOfDate": "2026-12-23",
+    "asOf": "Dec 23 2026",
+    "source": "TradingView"
   },
   "history": {
     "pages": [

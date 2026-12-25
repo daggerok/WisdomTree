@@ -31,22 +31,22 @@
   },
   "nav": {
     "display": "$37.24",
-    "value": 37.243,
+    "value": 37.2425,
     "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$37.10",
-    "value": 37.104,
-    "asOfDate": "Dec 22 2026"
+    "display": "$37.69",
+    "value": 37.6895,
+    "asOfDate": "Dec 24 2026"
   },
   "premiumDiscount": {
-    "display": "0.48%",
-    "value": 0.48
+    "display": "0.73%",
+    "value": 0.73
   },
   "aum": {
-    "display": "$1.86 M",
-    "value": 1862130,
-    "asOfDate": "Dec 22 2026",
+    "display": "$1.85 M",
+    "value": 1846270,
+    "asOfDate": "Dec 23 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -139,10 +139,10 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 10,
-    "asOfDate": "2026-12-22",
-    "asOf": "Dec 22 2026",
-    "source": "WisdomTree product page top holdings (issuer fallback; full N-PORT filing unavailable)"
+    "totalRows": 38,
+    "asOfDate": "2026-12-23",
+    "asOf": "Dec 23 2026",
+    "source": "TradingView"
   },
   "history": {
     "pages": [

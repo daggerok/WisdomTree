@@ -2,7 +2,7 @@
   "ticker": "WCBR",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 27,
+  "totalRows": 25,
   "headers": [
     "Name",
     "Ticker",
@@ -14,247 +14,229 @@
   ],
   "rows": [
     {
-      "Name": "FORTINET INC",
-      "Ticker": "FTNT",
-      "Identifier": "34959E109",
-      "Weight": "4.28839361",
-      "Market Value": "8012738.24",
-      "Shares Held": "44824",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TREND MICRO INC",
-      "Ticker": "-",
-      "Identifier": "JP3637300009",
-      "Weight": "4.2766804",
-      "Market Value": "7990852.45",
-      "Shares Held": "192200",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ELASTIC NV",
-      "Ticker": "ESTC",
-      "Identifier": "NL0013056914",
-      "Weight": "3.13433879",
-      "Market Value": "5856420.5",
-      "Shares Held": "63865",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "NETSKOPE INC",
+      "Name": "Netskope, Inc. Class A",
       "Ticker": "NTSK",
       "Identifier": "64119N608",
-      "Weight": "4.40712",
-      "Market Value": "8234575.04",
-      "Shares Held": "472166",
+      "Weight": "8.15369",
+      "Market Value": "34454113.72",
+      "Shares Held": "882986",
       "Asset Category": "EC"
     },
     {
-      "Name": "AHNLAB INC",
-      "Ticker": "-",
-      "Identifier": "KR7053800009",
-      "Weight": "0.52768591",
-      "Market Value": "985965.72",
-      "Shares Held": "17699",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TENABLE HOLDINGS INC",
-      "Ticker": "TENB",
-      "Identifier": "88025T102",
-      "Weight": "4.33381778",
-      "Market Value": "8097611.97",
-      "Shares Held": "222523",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "AKAMAI TECHNOLOGIES INC",
-      "Ticker": "AKAM",
-      "Identifier": "00971T101",
-      "Weight": "2.84044599",
-      "Market Value": "5307290.4",
-      "Shares Held": "49904",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "RUBRIK INC",
-      "Ticker": "RBRK",
-      "Identifier": "781154109",
-      "Weight": "4.90718534",
-      "Market Value": "9168932.53",
-      "Shares Held": "80099",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "DREYFUS TRSY OBLIG CASH M",
-      "Ticker": "-",
-      "Identifier": "X9USDDRET",
-      "Weight": "0.00518247",
-      "Market Value": "9683.29",
-      "Shares Held": "9683.29",
-      "Asset Category": "STIV"
-    },
-    {
-      "Name": "FASTLY INC",
-      "Ticker": "FSLY",
-      "Identifier": "31188V100",
-      "Weight": "3.23383857",
-      "Market Value": "6042332.95",
-      "Shares Held": "235385",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "DREY INST PREF GOV MM-M",
-      "Ticker": "-",
-      "Identifier": "BYM4CH2D2",
-      "Weight": "2.32980998",
-      "Market Value": "4353181.92",
-      "Shares Held": "4353181.92",
-      "Asset Category": "STIV"
-    },
-    {
-      "Name": "F5 INC",
-      "Ticker": "FFIV",
-      "Identifier": "315616102",
-      "Weight": "3.19171767",
-      "Market Value": "5963631.28",
-      "Shares Held": "13396",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "CHECK POINT SOFTWARE TECHNOLOGIES LTD",
-      "Ticker": "CHKP",
-      "Identifier": "IL0010824113",
-      "Weight": "3.75232984",
-      "Market Value": "7011118.75",
-      "Shares Held": "54625",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "QUALYS INC",
-      "Ticker": "QLYS",
-      "Identifier": "74758T303",
-      "Weight": "3.31474915",
-      "Market Value": "6193512",
-      "Shares Held": "33085",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "DATADOG INC",
-      "Ticker": "DDOG",
-      "Identifier": "23804L103",
-      "Weight": "4.71378182",
-      "Market Value": "8807563.7",
-      "Shares Held": "32162",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "NETAPP INC",
-      "Ticker": "NTAP",
-      "Identifier": "64110D104",
-      "Weight": "4.36581958",
-      "Market Value": "8157406.4",
-      "Shares Held": "38830",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "COMMVAULT SYSTEMS INC",
-      "Ticker": "CVLT",
-      "Identifier": "204166102",
-      "Weight": "3.26050004",
-      "Market Value": "6092149.12",
-      "Shares Held": "40636",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ZSCALER INC",
+      "Name": "Zscaler, Inc.",
       "Ticker": "ZS",
       "Identifier": "98980G102",
-      "Weight": "6.18355745",
-      "Market Value": "11553796.54",
-      "Shares Held": "57937",
+      "Weight": "7.372854",
+      "Market Value": "31154624.88",
+      "Shares Held": "108462",
       "Asset Category": "EC"
     },
     {
-      "Name": "PALO ALTO NETWORKS INC",
-      "Ticker": "PANW",
-      "Identifier": "697435105",
-      "Weight": "4.4726514",
-      "Market Value": "8357018.54",
-      "Shares Held": "21034",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "RAPID7 INC",
-      "Ticker": "RPD",
-      "Identifier": "753422104",
-      "Weight": "3.31788812",
-      "Market Value": "6199377.08",
-      "Shares Held": "507314",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "OKTA INC",
-      "Ticker": "OKTA",
-      "Identifier": "679295105",
-      "Weight": "4.66506688",
-      "Market Value": "8716541.24",
-      "Shares Held": "41684",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "CROWDSTRIKE HOLDINGS INC",
-      "Ticker": "CRWD",
-      "Identifier": "22788C105",
-      "Weight": "6.42749648",
-      "Market Value": "12009589.5",
-      "Shares Held": "45362",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SENTINELONE INC",
+      "Name": "SentinelOne, Inc. Class A",
       "Ticker": "S",
       "Identifier": "81730H109",
-      "Weight": "6.07814077",
-      "Market Value": "11356828.56",
-      "Shares Held": "477981",
+      "Weight": "7.270487",
+      "Market Value": "30722062.8",
+      "Shares Held": "895165",
       "Asset Category": "EC"
     },
     {
-      "Name": "VARONIS SYSTEMS INC",
-      "Ticker": "VRNS",
-      "Identifier": "922280102",
-      "Weight": "3.97882785",
-      "Market Value": "7434323.65",
-      "Shares Held": "156677",
+      "Name": "Tenable Holdings, Inc.",
+      "Ticker": "TENB",
+      "Identifier": "88025T102",
+      "Weight": "5.444956",
+      "Market Value": "23008127.22",
+      "Shares Held": "416286",
       "Asset Category": "EC"
     },
     {
-      "Name": "CLOUDFLARE INC",
-      "Ticker": "NET",
-      "Identifier": "18915M107",
-      "Weight": "4.25608188",
-      "Market Value": "7952364.72",
-      "Shares Held": "22899",
+      "Name": "CrowdStrike Holdings, Inc. Class A",
+      "Ticker": "CRWD",
+      "Identifier": "22788C105",
+      "Weight": "5.164779",
+      "Market Value": "21824214.72",
+      "Shares Held": "84896",
       "Asset Category": "EC"
     },
     {
-      "Name": "ONESPAN INC",
-      "Ticker": "OSPN",
-      "Identifier": "68287N100",
-      "Weight": "1.65330527",
-      "Market Value": "3089152.62",
-      "Shares Held": "172482",
+      "Name": "Rubrik, Inc. Class A",
+      "Ticker": "RBRK",
+      "Identifier": "781154109",
+      "Weight": "5.012561",
+      "Market Value": "21181002.5",
+      "Shares Held": "149954",
       "Asset Category": "EC"
     },
     {
-      "Name": "SAILPOINT INC",
+      "Name": "SailPoint, Inc.",
       "Ticker": "SAIL",
       "Identifier": "78781J109",
-      "Weight": "4.40340779",
-      "Market Value": "8227638.88",
-      "Shares Held": "404108",
+      "Weight": "4.965336",
+      "Market Value": "20981452.16",
+      "Shares Held": "755816",
       "Asset Category": "EC"
+    },
+    {
+      "Name": "Palo Alto Networks, Inc.",
+      "Ticker": "PANW",
+      "Identifier": "697435105",
+      "Weight": "4.632724",
+      "Market Value": "19575972",
+      "Shares Held": "39420",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Check Point Software Technologies Ltd.",
+      "Ticker": "CHKP",
+      "Identifier": "IL0010824113",
+      "Weight": "4.472708",
+      "Market Value": "18899807.68",
+      "Shares Held": "102128",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Rapid7 Inc.",
+      "Ticker": "RPD",
+      "Identifier": "753422104",
+      "Weight": "4.318532",
+      "Market Value": "18248327.51",
+      "Shares Held": "950929",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Okta, Inc. Class A",
+      "Ticker": "OKTA",
+      "Identifier": "679295105",
+      "Weight": "4.261051",
+      "Market Value": "18005436.54",
+      "Shares Held": "77922",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Trend Micro Incorporated",
+      "Ticker": "4704",
+      "Identifier": "",
+      "Weight": "4.220938",
+      "Market Value": "17835933.92",
+      "Shares Held": "360200",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Cloudflare Inc Class A",
+      "Ticker": "NET",
+      "Identifier": "18915M107",
+      "Weight": "4.007514",
+      "Market Value": "16934092.47",
+      "Shares Held": "42831",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Fortinet, Inc.",
+      "Ticker": "FTNT",
+      "Identifier": "34959E109",
+      "Weight": "3.960277",
+      "Market Value": "16734487.2",
+      "Shares Held": "83920",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "NetApp, Inc.",
+      "Ticker": "NTAP",
+      "Identifier": "64110D104",
+      "Weight": "3.485217",
+      "Market Value": "14727080.64",
+      "Shares Held": "72608",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Qualys, Inc.",
+      "Ticker": "QLYS",
+      "Identifier": "74758T303",
+      "Weight": "3.453873",
+      "Market Value": "14594633.85",
+      "Shares Held": "61881",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Commvault Systems, Inc.",
+      "Ticker": "CVLT",
+      "Identifier": "204166102",
+      "Weight": "3.274213",
+      "Market Value": "13835467.64",
+      "Shares Held": "75994",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Datadog, Inc. Class A",
+      "Ticker": "DDOG",
+      "Identifier": "23804L103",
+      "Weight": "2.777646",
+      "Market Value": "11737180.8",
+      "Shares Held": "60129",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "F5, Inc.",
+      "Ticker": "FFIV",
+      "Identifier": "315616102",
+      "Weight": "2.659664",
+      "Market Value": "11238635.36",
+      "Shares Held": "25084",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Akamai Technologies, Inc.",
+      "Ticker": "AKAM",
+      "Identifier": "00971T101",
+      "Weight": "2.595128",
+      "Market Value": "10965935.64",
+      "Shares Held": "93343",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Elastic NV",
+      "Ticker": "ESTC",
+      "Identifier": "NL0013056914",
+      "Weight": "2.192882",
+      "Market Value": "9266209.23",
+      "Shares Held": "119703",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Fastly, Inc. Class A",
+      "Ticker": "FSLY",
+      "Identifier": "31188V100",
+      "Weight": "2.149872",
+      "Market Value": "9084468.96",
+      "Shares Held": "440139",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "AhnLab, Inc.",
+      "Ticker": "053800",
+      "Identifier": "",
+      "Weight": "2.088205",
+      "Market Value": "8823889.3",
+      "Shares Held": "33284",
+      "Asset Category": ""
+    },
+    {
+      "Name": "OneSpan Inc.",
+      "Ticker": "OSPN",
+      "Identifier": "68287N100",
+      "Weight": "2.006172",
+      "Market Value": "8477250.19",
+      "Shares Held": "322697",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "U.S. Dollar",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.058721",
+      "Market Value": "248130.45",
+      "Shares Held": "248130.45",
+      "Asset Category": ""
     }
   ]
 }

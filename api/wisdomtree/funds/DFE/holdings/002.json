@@ -2,7 +2,7 @@
   "ticker": "DFE",
   "page": 2,
   "pageSize": 250,
-  "totalRows": 378,
+  "totalRows": 427,
   "headers": [
     "Name",
     "Ticker",
@@ -14,1156 +14,1597 @@
   ],
   "rows": [
     {
-      "Name": "NICHOLS PLC",
-      "Ticker": "-",
-      "Identifier": "GB0006389398",
-      "Weight": "0.11546963",
-      "Market Value": "190905.7",
-      "Shares Held": "13184",
-      "Asset Category": "EC"
+      "Name": "Bytes Technology Group Plc",
+      "Ticker": "BYIT",
+      "Identifier": "",
+      "Weight": "0.134221",
+      "Market Value": "198514.88",
+      "Shares Held": "33430",
+      "Asset Category": ""
     },
     {
-      "Name": "SANOMA OYJ",
-      "Ticker": "-",
-      "Identifier": "FI0009007694",
-      "Weight": "0.10268047",
-      "Market Value": "169761.4",
-      "Shares Held": "15408",
-      "Asset Category": "EC"
+      "Name": "ChemoMetec A/S",
+      "Ticker": "CHEMM",
+      "Identifier": "",
+      "Weight": "0.133919",
+      "Market Value": "198067.82",
+      "Shares Held": "1869",
+      "Asset Category": ""
     },
     {
-      "Name": "BARCO NV",
-      "Ticker": "-",
-      "Identifier": "BE0974362940",
-      "Weight": "0.18505925",
-      "Market Value": "305958.08",
-      "Shares Held": "37516",
-      "Asset Category": "EC"
+      "Name": "Kitron ASA",
+      "Ticker": "KIT",
+      "Identifier": "",
+      "Weight": "0.132881",
+      "Market Value": "196533.04",
+      "Shares Held": "20584",
+      "Asset Category": ""
     },
     {
-      "Name": "NORBIT ASA",
-      "Ticker": "-",
-      "Identifier": "NO0010856511",
-      "Weight": "0.16710235",
-      "Market Value": "276269.96",
-      "Shares Held": "16648",
-      "Asset Category": "EC"
+      "Name": "Panoro Energy ASA",
+      "Ticker": "PEN",
+      "Identifier": "",
+      "Weight": "0.132752",
+      "Market Value": "196342.24",
+      "Shares Held": "65108",
+      "Asset Category": ""
     },
     {
-      "Name": "PNE AG",
-      "Ticker": "-",
-      "Identifier": "DE000A0JBPG2",
-      "Weight": "0.03349502",
-      "Market Value": "55377.25",
-      "Shares Held": "6762",
-      "Asset Category": "EC"
+      "Name": "CTT - Correios de Portugal SA",
+      "Ticker": "CTT",
+      "Identifier": "",
+      "Weight": "0.131575",
+      "Market Value": "194601.57",
+      "Shares Held": "32628",
+      "Asset Category": ""
     },
     {
-      "Name": "NCC AB",
-      "Ticker": "-",
-      "Identifier": "SE0000117970",
-      "Weight": "0.63604926",
-      "Market Value": "1051578.92",
-      "Shares Held": "58491",
-      "Asset Category": "EC"
+      "Name": "SATS ASA",
+      "Ticker": "SATS",
+      "Identifier": "",
+      "Weight": "0.131559",
+      "Market Value": "194577.26",
+      "Shares Held": "40044",
+      "Asset Category": ""
     },
     {
-      "Name": "FORESIGHT GROUP HOLDINGS LTD",
-      "Ticker": "-",
-      "Identifier": "GG00BMD8MJ76",
-      "Weight": "0.31697982",
-      "Market Value": "524062.08",
-      "Shares Held": "87860",
-      "Asset Category": "EC"
+      "Name": "Genus plc",
+      "Ticker": "GNS",
+      "Identifier": "",
+      "Weight": "0.130234",
+      "Market Value": "192617.85",
+      "Shares Held": "7201",
+      "Asset Category": ""
     },
     {
-      "Name": "BTG CONSULTING PLC",
-      "Ticker": "-",
-      "Identifier": "GB00B0305S97",
-      "Weight": "0.0840052",
-      "Market Value": "138885.62",
-      "Shares Held": "91708",
-      "Asset Category": "EC"
+      "Name": "Bloomsbury Publishing Plc",
+      "Ticker": "BMY",
+      "Identifier": "",
+      "Weight": "0.129924",
+      "Market Value": "192159.91",
+      "Shares Held": "23646",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Mears Group PLC",
+      "Ticker": "MER",
+      "Identifier": "",
+      "Weight": "0.129657",
+      "Market Value": "191765.1",
+      "Shares Held": "33908",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Ascopiave S.p.A.",
+      "Ticker": "ASC",
+      "Identifier": "",
+      "Weight": "0.128754",
+      "Market Value": "190429.78",
+      "Shares Held": "61545",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Piaggio & C. S.p.a.",
+      "Ticker": "PIA",
+      "Identifier": "",
+      "Weight": "0.128204",
+      "Market Value": "189616.41",
+      "Shares Held": "78015",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Hbx Group International Plc",
+      "Ticker": "HBX",
+      "Identifier": "",
+      "Weight": "0.127999",
+      "Market Value": "189312.33",
+      "Shares Held": "24973",
+      "Asset Category": ""
+    },
+    {
+      "Name": "JOST Werke SE",
+      "Ticker": "JST",
+      "Identifier": "",
+      "Weight": "0.127026",
+      "Market Value": "187873.9",
+      "Shares Held": "2925",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Volution Group plc",
+      "Ticker": "FAN",
+      "Identifier": "",
+      "Weight": "0.126564",
+      "Market Value": "187189.84",
+      "Shares Held": "23364",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Intercos S.p.A.",
+      "Ticker": "ICOS",
+      "Identifier": "",
+      "Weight": "0.125412",
+      "Market Value": "185486.96",
+      "Shares Held": "11652",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Friedrich Vorwerk Group SE",
+      "Ticker": "VH2",
+      "Identifier": "",
+      "Weight": "0.125212",
+      "Market Value": "185190.52",
+      "Shares Held": "2042",
+      "Asset Category": ""
+    },
+    {
+      "Name": "NorAm Drilling AS",
+      "Ticker": "NORAM",
+      "Identifier": "",
+      "Weight": "0.124581",
+      "Market Value": "184257.85",
+      "Shares Held": "40779",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Electrolux Professional AB Class B",
+      "Ticker": "EPRO_B",
+      "Identifier": "",
+      "Weight": "0.123839",
+      "Market Value": "183159.91",
+      "Shares Held": "33649",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Atalaya Mining Copper SA",
+      "Ticker": "ATYM",
+      "Identifier": "",
+      "Weight": "0.121728",
+      "Market Value": "180038.29",
+      "Shares Held": "18846",
+      "Asset Category": ""
+    },
+    {
+      "Name": "SeSa S.p.A.",
+      "Ticker": "SES",
+      "Identifier": "",
+      "Weight": "0.120059",
+      "Market Value": "177569.51",
+      "Shares Held": "1888",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Currys PLC",
+      "Ticker": "CURY",
+      "Identifier": "",
+      "Weight": "0.119665",
+      "Market Value": "176986.06",
+      "Shares Held": "111875",
+      "Asset Category": ""
+    },
+    {
+      "Name": "ABC arbitrage SA",
+      "Ticker": "ABCA",
+      "Identifier": "",
+      "Weight": "0.119476",
+      "Market Value": "176707.17",
+      "Shares Held": "27929",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Vitrolife AB",
+      "Ticker": "VITR",
+      "Identifier": "",
+      "Weight": "0.119222",
+      "Market Value": "176331.59",
+      "Shares Held": "13873",
+      "Asset Category": ""
+    },
+    {
+      "Name": "RWS Holdings plc",
+      "Ticker": "RWS",
+      "Identifier": "",
+      "Weight": "0.117974",
+      "Market Value": "174484.86",
+      "Shares Held": "106190",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Fiskars Oyj Abp",
+      "Ticker": "FSKRS",
+      "Identifier": "",
+      "Weight": "0.117967",
+      "Market Value": "174475.46",
+      "Shares Held": "12445",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Tessenderlo Group N.V.",
+      "Ticker": "TESB",
+      "Identifier": "",
+      "Weight": "0.11756",
+      "Market Value": "173872.57",
+      "Shares Held": "10393",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Prosegur Cash SA",
+      "Ticker": "CASH",
+      "Identifier": "",
+      "Weight": "0.11591",
+      "Market Value": "171432.67",
+      "Shares Held": "257906",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Card Factory Plc",
+      "Ticker": "CARD",
+      "Identifier": "",
+      "Weight": "0.115084",
+      "Market Value": "170210.73",
+      "Shares Held": "167246",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Harvia Oyj",
+      "Ticker": "HARVIA",
+      "Identifier": "",
+      "Weight": "0.1148",
+      "Market Value": "169791.02",
+      "Shares Held": "4348",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Storskogen Group AB Class B",
+      "Ticker": "STOR_B",
+      "Identifier": "",
+      "Weight": "0.114585",
+      "Market Value": "169472.76",
+      "Shares Held": "152414",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Zignago Vetro SpA",
+      "Ticker": "ZV",
+      "Identifier": "",
+      "Weight": "0.113944",
+      "Market Value": "168524.76",
+      "Shares Held": "24375",
+      "Asset Category": ""
+    },
+    {
+      "Name": "C&C Group Plc",
+      "Ticker": "CCR",
+      "Identifier": "",
+      "Weight": "0.112993",
+      "Market Value": "167119.18",
+      "Shares Held": "127381",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Tatton Asset Management Plc",
+      "Ticker": "TAM",
+      "Identifier": "",
+      "Weight": "0.111558",
+      "Market Value": "164995.55",
+      "Shares Held": "19990",
+      "Asset Category": ""
+    },
+    {
+      "Name": "GRK Infra Plc",
+      "Ticker": "GRK",
+      "Identifier": "",
+      "Weight": "0.111187",
+      "Market Value": "164448.1",
+      "Shares Held": "7357",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Renew Holdings plc",
+      "Ticker": "RNWH",
+      "Identifier": "",
+      "Weight": "0.110936",
+      "Market Value": "164075.47",
+      "Shares Held": "13266",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Gas Plus S.p.A.",
+      "Ticker": "GSP",
+      "Identifier": "",
+      "Weight": "0.110663",
+      "Market Value": "163672.34",
+      "Shares Held": "22526",
+      "Asset Category": ""
+    },
+    {
+      "Name": "LU-VE S.p.A.",
+      "Ticker": "LUVE",
+      "Identifier": "",
+      "Weight": "0.11056",
+      "Market Value": "163519.91",
+      "Shares Held": "2202",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Secure Trust Bank Plc",
+      "Ticker": "STB",
+      "Identifier": "",
+      "Weight": "0.110349",
+      "Market Value": "163207.79",
+      "Shares Held": "9811",
+      "Asset Category": ""
+    },
+    {
+      "Name": "FastPartner AB",
+      "Ticker": "FPAR_A",
+      "Identifier": "",
+      "Weight": "0.11012",
+      "Market Value": "162869.54",
+      "Shares Held": "42177",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Intea Fastigheter AB Class B",
+      "Ticker": "INTEA_B",
+      "Identifier": "",
+      "Weight": "0.109151",
+      "Market Value": "161435.4",
+      "Shares Held": "21403",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Hays plc",
+      "Ticker": "HAS",
+      "Identifier": "",
+      "Weight": "0.109049",
+      "Market Value": "161285.62",
+      "Shares Held": "163384",
+      "Asset Category": ""
+    },
+    {
+      "Name": "VBG Group AB Class B",
+      "Ticker": "VBG_B",
+      "Identifier": "",
+      "Weight": "0.108757",
+      "Market Value": "160852.82",
+      "Shares Held": "4831",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Lassila & Tikanoja Plc",
+      "Ticker": "LASTIK",
+      "Identifier": "",
+      "Weight": "0.108429",
+      "Market Value": "160367.7",
+      "Shares Held": "22739",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Anora Group Oyj",
+      "Ticker": "ANORA",
+      "Identifier": "",
+      "Weight": "0.108387",
+      "Market Value": "160305.64",
+      "Shares Held": "29518",
+      "Asset Category": ""
+    },
+    {
+      "Name": "RVRC GROUP AB",
+      "Ticker": "RVRC",
+      "Identifier": "",
+      "Weight": "0.107911",
+      "Market Value": "159602.34",
+      "Shares Held": "28166",
+      "Asset Category": ""
+    },
+    {
+      "Name": "SKAN Group AG",
+      "Ticker": "SKAN",
+      "Identifier": "",
+      "Weight": "0.106826",
+      "Market Value": "157997.12",
+      "Shares Held": "2160",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Johnson Service Group PLC",
+      "Ticker": "JSG",
+      "Identifier": "",
+      "Weight": "0.105453",
+      "Market Value": "155967.36",
+      "Shares Held": "96188",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Moltiply Group S.p.A.",
+      "Ticker": "MOL",
+      "Identifier": "",
+      "Weight": "0.105372",
+      "Market Value": "155846.19",
+      "Shares Held": "4035",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Lectra SA",
+      "Ticker": "LSS",
+      "Identifier": "",
+      "Weight": "0.105368",
+      "Market Value": "155840.75",
+      "Shares Held": "6906",
+      "Asset Category": ""
+    },
+    {
+      "Name": "discoverIE Group PLC",
+      "Ticker": "DSCV",
+      "Identifier": "",
+      "Weight": "0.105147",
+      "Market Value": "155513.53",
+      "Shares Held": "15129",
+      "Asset Category": ""
+    },
+    {
+      "Name": "F.I.L.A. - Fabbrica Italiana Lapis ed Affini S.p.A.",
+      "Ticker": "FILA",
+      "Identifier": "",
+      "Weight": "0.102886",
+      "Market Value": "152169.7",
+      "Shares Held": "16488",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Coor Service Management Holding AB",
+      "Ticker": "COOR",
+      "Identifier": "",
+      "Weight": "0.102786",
+      "Market Value": "152022.11",
+      "Shares Held": "27544",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Vetropack Holding AG Class A",
+      "Ticker": "VETN",
+      "Identifier": "",
+      "Weight": "0.102563",
+      "Market Value": "151692.74",
+      "Shares Held": "6627",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Proact IT Group AB",
+      "Ticker": "PACT",
+      "Identifier": "",
+      "Weight": "0.101143",
+      "Market Value": "149592.13",
+      "Shares Held": "9113",
+      "Asset Category": ""
+    },
+    {
+      "Name": "ABG Sundal Collier Holding ASA",
+      "Ticker": "ABG",
+      "Identifier": "",
+      "Weight": "0.100136",
+      "Market Value": "148102.86",
+      "Shares Held": "213313",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Zehnder Group AG Class A",
+      "Ticker": "ZEHN",
+      "Identifier": "",
+      "Weight": "0.097319",
+      "Market Value": "143937.01",
+      "Shares Held": "1851",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Property Franchise Group PLC",
+      "Ticker": "TPFG",
+      "Identifier": "",
+      "Weight": "0.096962",
+      "Market Value": "143408.06",
+      "Shares Held": "26967",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Eastnine AB",
+      "Ticker": "EAST",
+      "Identifier": "",
+      "Weight": "0.096713",
+      "Market Value": "143039.91",
+      "Shares Held": "30450",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Yu Group PLC",
+      "Ticker": "YU.",
+      "Identifier": "",
+      "Weight": "0.096626",
+      "Market Value": "142911.2",
+      "Shares Held": "6393",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Storytel AB Class B",
+      "Ticker": "STORY_B",
+      "Identifier": "",
+      "Weight": "0.096545",
+      "Market Value": "142791.12",
+      "Shares Held": "11251",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Marimekko Oyj",
+      "Ticker": "MEKKO",
+      "Identifier": "",
+      "Weight": "0.096222",
+      "Market Value": "142314.46",
+      "Shares Held": "14327",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Kendrion N.V.",
+      "Ticker": "KENDR",
+      "Identifier": "",
+      "Weight": "0.095805",
+      "Market Value": "141696.83",
+      "Shares Held": "6177",
+      "Asset Category": ""
+    },
+    {
+      "Name": "SThree plc",
+      "Ticker": "STEM",
+      "Identifier": "",
+      "Weight": "0.095306",
+      "Market Value": "140959.48",
+      "Shares Held": "36106",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Bittium Corporation",
+      "Ticker": "BITTI",
+      "Identifier": "",
+      "Weight": "0.094603",
+      "Market Value": "139920.04",
+      "Shares Held": "3442",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Nordrest Holding AB",
+      "Ticker": "NREST",
+      "Identifier": "",
+      "Weight": "0.094367",
+      "Market Value": "139570.62",
+      "Shares Held": "4833",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Recticel SA",
+      "Ticker": "RECT",
+      "Identifier": "",
+      "Weight": "0.093491",
+      "Market Value": "138275.19",
+      "Shares Held": "10764",
+      "Asset Category": ""
+    },
+    {
+      "Name": "AEP Plantations Plc",
+      "Ticker": "AEP",
+      "Identifier": "",
+      "Weight": "0.091985",
+      "Market Value": "136046.6",
+      "Shares Held": "73056",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Eckert & Ziegler SE",
+      "Ticker": "EUZ",
+      "Identifier": "",
+      "Weight": "0.091864",
+      "Market Value": "135868.49",
+      "Shares Held": "7504",
+      "Asset Category": ""
+    },
+    {
+      "Name": "REVO Insurance S.p.A.",
+      "Ticker": "REVO",
+      "Identifier": "",
+      "Weight": "0.091087",
+      "Market Value": "134719.09",
+      "Shares Held": "5792",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Dr. Martens Plc",
+      "Ticker": "DOCS",
+      "Identifier": "",
+      "Weight": "0.090279",
+      "Market Value": "133524.79",
+      "Shares Held": "254437",
+      "Asset Category": ""
+    },
+    {
+      "Name": "CVS Group plc",
+      "Ticker": "CVSG",
+      "Identifier": "",
+      "Weight": "0.090127",
+      "Market Value": "133298.77",
+      "Shares Held": "7556",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Nichols plc",
+      "Ticker": "NICL",
+      "Identifier": "",
+      "Weight": "0.087719",
+      "Market Value": "129737.62",
+      "Shares Held": "9431",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Orsero SpA",
+      "Ticker": "ORS",
+      "Identifier": "",
+      "Weight": "0.087324",
+      "Market Value": "129154.3",
+      "Shares Held": "8070",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Vertu Motors PLC",
+      "Ticker": "VTU",
+      "Identifier": "",
+      "Weight": "0.086816",
+      "Market Value": "128402.64",
+      "Shares Held": "109931",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Rank Group Plc",
+      "Ticker": "RNK",
+      "Identifier": "",
+      "Weight": "0.086497",
+      "Market Value": "127930.92",
+      "Shares Held": "123538",
+      "Asset Category": ""
+    },
+    {
+      "Name": "PetroNor E&P ASA",
+      "Ticker": "PNOR",
+      "Identifier": "",
+      "Weight": "0.086338",
+      "Market Value": "127695.08",
+      "Shares Held": "109687",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Deceuninck nv",
+      "Ticker": "DECB",
+      "Identifier": "",
+      "Weight": "0.086252",
+      "Market Value": "127567.96",
+      "Shares Held": "51984",
+      "Asset Category": ""
+    },
+    {
+      "Name": "MHA Plc",
+      "Ticker": "MHA",
+      "Identifier": "",
+      "Weight": "0.086049",
+      "Market Value": "127267.78",
+      "Shares Held": "65951",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Marshalls plc",
+      "Ticker": "MSLH",
+      "Identifier": "",
+      "Weight": "0.08554",
+      "Market Value": "126515.66",
+      "Shares Held": "62156",
+      "Asset Category": ""
+    },
+    {
+      "Name": "NCAB Group AB",
+      "Ticker": "NCAB",
+      "Identifier": "",
+      "Weight": "0.08528",
+      "Market Value": "126130.67",
+      "Shares Held": "17727",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Volati AB",
+      "Ticker": "VOLO",
+      "Identifier": "",
+      "Weight": "0.084981",
+      "Market Value": "125688.76",
+      "Shares Held": "50308",
+      "Asset Category": ""
+    },
+    {
+      "Name": "S4 Capital plc",
+      "Ticker": "SFOR",
+      "Identifier": "",
+      "Weight": "0.084704",
+      "Market Value": "125278.63",
+      "Shares Held": "254145",
+      "Asset Category": ""
+    },
+    {
+      "Name": "FRP Advisory Group Plc",
+      "Ticker": "FRP",
+      "Identifier": "",
+      "Weight": "0.084583",
+      "Market Value": "125100.08",
+      "Shares Held": "86915",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Baltic Classifieds Group Plc",
+      "Ticker": "BCG",
+      "Identifier": "",
+      "Weight": "0.084445",
+      "Market Value": "124896.15",
+      "Shares Held": "44240",
+      "Asset Category": ""
     },
     {
       "Name": "NYAB AB",
-      "Ticker": "-",
-      "Identifier": "SE0022242434",
-      "Weight": "0.06342427",
-      "Market Value": "104859.22",
-      "Shares Held": "135362",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "GALLIFORD TRY HOLDINGS PLC",
-      "Ticker": "-",
-      "Identifier": "GB00BKY40Q38",
-      "Weight": "0.29597356",
-      "Market Value": "489332.47",
-      "Shares Held": "52174",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ELMERA GROUP ASA",
-      "Ticker": "-",
-      "Identifier": "NO0010815673",
-      "Weight": "0.20198848",
-      "Market Value": "333947.14",
-      "Shares Held": "70677",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "F-SECURE OYJ",
-      "Ticker": "-",
-      "Identifier": "FI4000519236",
-      "Weight": "0.05441673",
-      "Market Value": "89967.06",
-      "Shares Held": "51433",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ORIGIN ENTERPRISES PLC",
-      "Ticker": "-",
-      "Identifier": "IE00B1WV4493",
-      "Weight": "0.10793095",
-      "Market Value": "178442.02",
-      "Shares Held": "39275",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "KONTRON AG",
-      "Ticker": "-",
-      "Identifier": "AT0000A0E9W5",
-      "Weight": "0.22112596",
-      "Market Value": "365587.09",
-      "Shares Held": "15579",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SPAREBANKEN MORE ASA",
-      "Ticker": "-",
-      "Identifier": "NO0012483207",
-      "Weight": "0.05891798",
-      "Market Value": "97408.98",
-      "Shares Held": "8450",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "GESTAMP AUTOMOCION SA",
-      "Ticker": "-",
-      "Identifier": "ES0105223004",
-      "Weight": "0.38591679",
-      "Market Value": "638035.43",
-      "Shares Held": "184778",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "PERSONAL GROUP HOLDINGS PLC",
-      "Ticker": "-",
-      "Identifier": "GB0002760279",
-      "Weight": "0.10423524",
-      "Market Value": "172331.91",
-      "Shares Held": "29994",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "LSL PROPERTY SERVICES PLC",
-      "Ticker": "-",
-      "Identifier": "GB00B1G5HX72",
-      "Weight": "0.10189151",
-      "Market Value": "168457.02",
-      "Shares Held": "48772",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "HILTON FOOD GROUP PLC",
-      "Ticker": "-",
-      "Identifier": "GB00B1V9NW54",
-      "Weight": "0.26296418",
-      "Market Value": "434758.14",
-      "Shares Held": "45517",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "HILL & SMITH PLC",
-      "Ticker": "-",
-      "Identifier": "GB0004270301",
-      "Weight": "0.77034316",
-      "Market Value": "1273606.75",
-      "Shares Held": "28877",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SOFTWAREONE HOLDING AG",
-      "Ticker": "-",
-      "Identifier": "CH0496451508",
-      "Weight": "0.51687677",
-      "Market Value": "854551.29",
-      "Shares Held": "82966",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "RAISIO PLC",
-      "Ticker": "-",
-      "Identifier": "FI0009002943",
-      "Weight": "0.05843172",
-      "Market Value": "96605.04",
-      "Shares Held": "37385",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "VERTU MOTORS PLC",
-      "Ticker": "-",
-      "Identifier": "GB00B1GK4645",
-      "Weight": "0.08881971",
-      "Market Value": "146845.44",
-      "Shares Held": "127349",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "JOHNSON SERVICE GROUP PLC",
-      "Ticker": "-",
-      "Identifier": "GB0004762810",
-      "Weight": "0.1230602",
-      "Market Value": "203455.17",
-      "Shares Held": "111141",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "KONINKLIJKE HEIJMANS NV",
-      "Ticker": "-",
-      "Identifier": "NL0009269109",
-      "Weight": "0.66630079",
-      "Market Value": "1101593.71",
-      "Shares Held": "10782",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "AF GRUPPEN ASA",
-      "Ticker": "-",
-      "Identifier": "NO0003078107",
-      "Weight": "0.19911669",
-      "Market Value": "329199.21",
-      "Shares Held": "16070",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ALLIGO AB",
-      "Ticker": "-",
-      "Identifier": "SE0009922305",
-      "Weight": "0.0767413",
-      "Market Value": "126876.24",
-      "Shares Held": "9922",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "LINEA DIRECTA ASEGURADORA SA",
-      "Ticker": "-",
-      "Identifier": "ES0105546008",
-      "Weight": "0.18674454",
-      "Market Value": "308744.36",
-      "Shares Held": "219208",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "FONIX PLC",
-      "Ticker": "-",
-      "Identifier": "GB00BN789668",
-      "Weight": "0.08119423",
-      "Market Value": "134238.25",
-      "Shares Held": "52087",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "CHEMOMETEC A/S",
-      "Ticker": "-",
-      "Identifier": "DK0060055861",
-      "Weight": "0.09252513",
-      "Market Value": "152971.61",
-      "Shares Held": "1925",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "BYTES TECHNOLOGY GROUP PLC",
-      "Ticker": "-",
-      "Identifier": "GB00BMH18Q19",
-      "Weight": "0.42146286",
-      "Market Value": "696803.67",
-      "Shares Held": "118136",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TELEVISION FRANCAISE 1 SA",
-      "Ticker": "-",
-      "Identifier": "FR0000054900",
-      "Weight": "0.48426107",
-      "Market Value": "800627.82",
-      "Shares Held": "115081",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "CONSTRUCCIONES Y AUXILIAR DE FERROCARRILES SA",
-      "Ticker": "-",
-      "Identifier": "ES0121975009",
-      "Weight": "0.6520416",
-      "Market Value": "1078019.03",
-      "Shares Held": "12374",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "VETROPACK HOLDING AG",
-      "Ticker": "-",
-      "Identifier": "CH0530235594",
-      "Weight": "0.08370906",
-      "Market Value": "138396.02",
-      "Shares Held": "6069",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "OMA SAASTOPANKKI OYJ",
-      "Ticker": "-",
-      "Identifier": "FI4000306733",
-      "Weight": "0.1366726",
-      "Market Value": "225960.53",
-      "Shares Held": "11566",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "STROEER SE & CO. KGAA",
-      "Ticker": "-",
-      "Identifier": "DE0007493991",
-      "Weight": "0.78288935",
-      "Market Value": "1294349.33",
-      "Shares Held": "32136",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "AKTIA BANK PLC",
-      "Ticker": "-",
-      "Identifier": "FI4000058870",
-      "Weight": "0.2692756",
-      "Market Value": "445192.79",
-      "Shares Held": "29738",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TELECOM PLUS PLC",
-      "Ticker": "-",
-      "Identifier": "GB0008794710",
-      "Weight": "0.26047254",
-      "Market Value": "430638.71",
-      "Shares Held": "40070",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "PLANISWARE SA",
-      "Ticker": "-",
-      "Identifier": "FR001400PFU4",
-      "Weight": "0.18820252",
-      "Market Value": "311154.84",
-      "Shares Held": "11438",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "JUPITER FUND MANAGEMENT PLC",
-      "Ticker": "-",
-      "Identifier": "GB00B53P2009",
-      "Weight": "0.31873302",
-      "Market Value": "526960.64",
-      "Shares Held": "228762",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "BRUNEL INTERNATIONAL NV",
-      "Ticker": "-",
-      "Identifier": "NL0010776944",
-      "Weight": "0.16750752",
-      "Market Value": "276939.84",
-      "Shares Held": "34244",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "VICTORIAN PLUMBING GROUP PLC",
-      "Ticker": "-",
-      "Identifier": "GB00BNVVHD43",
-      "Weight": "0.05588663",
-      "Market Value": "92397.25",
-      "Shares Held": "90211",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "HEBA FASTIGHETS AB",
-      "Ticker": "-",
-      "Identifier": "SE0017911480",
-      "Weight": "0.05404077",
-      "Market Value": "89345.5",
-      "Shares Held": "37938",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ATALAYA MINING COPPER SA",
-      "Ticker": "-",
-      "Identifier": "CY0106002112",
-      "Weight": "0.16019521",
-      "Market Value": "264850.41",
-      "Shares Held": "18460",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "A.G. BARR PLC",
-      "Ticker": "-",
-      "Identifier": "GB00B6XZKY75",
-      "Weight": "0.20172216",
-      "Market Value": "333506.83",
-      "Shares Held": "43585",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "KAINOS GROUP PLC (THE)",
-      "Ticker": "-",
-      "Identifier": "GB00BZ0D6727",
-      "Weight": "0.32854168",
-      "Market Value": "543177.28",
-      "Shares Held": "33378",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "IMMOBILIARE GRANDE DISTRIBUZIONE SOCIETA' DI INVESTIMENTO IMMOBILIARE QUOTATA PA",
-      "Ticker": "-",
-      "Identifier": "IT0005322612",
-      "Weight": "0.11766604",
-      "Market Value": "194537.02",
-      "Shares Held": "45672",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "HAVAS NV",
-      "Ticker": "-",
-      "Identifier": "NL0015002K83",
-      "Weight": "0.67832372",
-      "Market Value": "1121471.2",
-      "Shares Held": "55940",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "GAMMA COMMUNICATIONS PLC",
-      "Ticker": "-",
-      "Identifier": "GB00BQS10J50",
-      "Weight": "0.16499666",
-      "Market Value": "272788.64",
-      "Shares Held": "18269",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "BORREGAARD ASA",
-      "Ticker": "-",
-      "Identifier": "NO0010657505",
-      "Weight": "0.20580111",
-      "Market Value": "340250.54",
-      "Shares Held": "21155",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "BEIJER ALMA AB",
-      "Ticker": "-",
-      "Identifier": "SE0011090547",
-      "Weight": "0.2240476",
-      "Market Value": "370417.44",
-      "Shares Held": "12219",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ADDLIFE AB",
-      "Ticker": "-",
-      "Identifier": "SE0014401378",
-      "Weight": "0.0966885",
-      "Market Value": "159854.89",
-      "Shares Held": "9274",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "PALFINGER AG",
-      "Ticker": "-",
-      "Identifier": "AT0000758305",
-      "Weight": "0.18225066",
-      "Market Value": "301314.63",
-      "Shares Held": "9664",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TROAX GROUP AB",
-      "Ticker": "-",
-      "Identifier": "SE0012729366",
-      "Weight": "0.13697679",
-      "Market Value": "226463.45",
-      "Shares Held": "14617",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "NEW WAVE GROUP AB",
-      "Ticker": "-",
-      "Identifier": "SE0020356970",
-      "Weight": "0.16021776",
-      "Market Value": "264887.69",
-      "Shares Held": "29649",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "BALTIC CLASSIFIEDS GROUP PLC",
-      "Ticker": "-",
-      "Identifier": "GB00BN44P254",
-      "Weight": "0.07434472",
-      "Market Value": "122913.97",
-      "Shares Held": "53307",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "GREENCORE GROUP PLC",
-      "Ticker": "-",
-      "Identifier": "IE0003864109",
-      "Weight": "0.10917947",
-      "Market Value": "180506.19",
-      "Shares Held": "53495",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ENGCON AB",
-      "Ticker": "-",
-      "Identifier": "SE0017769847",
-      "Weight": "0.05623859",
-      "Market Value": "92979.14",
-      "Shares Held": "13179",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "GLOBAL DOMINION ACCESS SA",
-      "Ticker": "-",
-      "Identifier": "ES0105130001",
-      "Weight": "0.08305037",
-      "Market Value": "137307",
-      "Shares Held": "45531",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "MORELD ASA",
-      "Ticker": "-",
-      "Identifier": "NO0013325506",
-      "Weight": "0.1067398",
-      "Market Value": "176472.69",
-      "Shares Held": "74044",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "DECEUNINCK",
-      "Ticker": "-",
-      "Identifier": "BE0003789063",
-      "Weight": "0.10121516",
-      "Market Value": "167338.82",
-      "Shares Held": "59048",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "HARVIA OYJ",
-      "Ticker": "-",
-      "Identifier": "FI4000306873",
-      "Weight": "0.12524662",
-      "Market Value": "207069.98",
-      "Shares Held": "4220",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "CLAS OHLSON AB",
-      "Ticker": "-",
-      "Identifier": "SE0000584948",
-      "Weight": "0.4651494",
-      "Market Value": "769030.53",
-      "Shares Held": "17780",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SMITHS NEWS PLC",
-      "Ticker": "-",
-      "Identifier": "GB00B17WCR61",
-      "Weight": "0.14266867",
-      "Market Value": "235873.82",
-      "Shares Held": "234862",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "DERICHEBOURG SA",
-      "Ticker": "-",
-      "Identifier": "FR0000053381",
-      "Weight": "0.18270543",
-      "Market Value": "302066.51",
-      "Shares Held": "32235",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "VOLUTION GROUP PLC",
-      "Ticker": "-",
-      "Identifier": "GB00BN3ZZ526",
-      "Weight": "0.15407156",
-      "Market Value": "254726.19",
-      "Shares Held": "29364",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ELEKTA AB",
-      "Ticker": "-",
-      "Identifier": "SE0000163628",
-      "Weight": "0.61539516",
-      "Market Value": "1017431.54",
-      "Shares Held": "192283",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "OXFORD INSTRUMENTS PLC",
-      "Ticker": "-",
-      "Identifier": "GB0006650450",
-      "Weight": "0.16600479",
-      "Market Value": "274455.37",
-      "Shares Held": "6841",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ANTIN INFRASTRUCTURE PARTNERS SA",
-      "Ticker": "-",
-      "Identifier": "FR0014005AL0",
-      "Weight": "0.16266914",
-      "Market Value": "268940.55",
-      "Shares Held": "32524",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "FERRETTI SPA",
-      "Ticker": "-",
-      "Identifier": "IT0005383291",
-      "Weight": "0.22652905",
-      "Market Value": "374520.01",
-      "Shares Held": "120779",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ATTENDO AB",
-      "Ticker": "-",
-      "Identifier": "SE0007666110",
-      "Weight": "0.21418835",
-      "Market Value": "354117.15",
-      "Shares Held": "27758",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "RUSTA AB",
-      "Ticker": "-",
-      "Identifier": "SE0020848356",
-      "Weight": "0.16440616",
-      "Market Value": "271812.36",
-      "Shares Held": "36358",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "GENUIT GROUP PLC",
-      "Ticker": "-",
-      "Identifier": "GB00BKRC5K31",
-      "Weight": "0.18363506",
-      "Market Value": "303603.47",
-      "Shares Held": "78267",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "DOF GROUP ASA",
-      "Ticker": "-",
-      "Identifier": "NO0012851874",
-      "Weight": "1.77316605",
-      "Market Value": "2931571.74",
-      "Shares Held": "221133",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "WACKER NEUSON SE",
-      "Ticker": "-",
-      "Identifier": "DE000WACK012",
-      "Weight": "0.35554929",
-      "Market Value": "587828.91",
-      "Shares Held": "21474",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "NAGARRO SE",
-      "Ticker": "-",
-      "Identifier": "DE000A3H2200",
-      "Weight": "0.15938709",
-      "Market Value": "263514.34",
-      "Shares Held": "2946",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "YU GROUP PLC",
-      "Ticker": "-",
-      "Identifier": "GB00BYQDPD80",
-      "Weight": "0.09725104",
-      "Market Value": "160784.95",
-      "Shares Held": "7380",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "GAROFALO HEALTH CARE SPA",
-      "Ticker": "-",
-      "Identifier": "IT0005345233",
-      "Weight": "0.06512296",
-      "Market Value": "107667.65",
-      "Shares Held": "17489",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ELOPAK ASA",
-      "Ticker": "-",
-      "Identifier": "NO0011002586",
-      "Weight": "0.19681093",
-      "Market Value": "325387.1",
-      "Shares Held": "88625",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "HENRY BOOT PLC",
-      "Ticker": "-",
-      "Identifier": "GB0001110096",
-      "Weight": "0.05439412",
-      "Market Value": "89929.69",
-      "Shares Held": "45740",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "REJLERS AB",
-      "Ticker": "-",
-      "Identifier": "SE0000123671",
-      "Weight": "0.04030187",
-      "Market Value": "66630.99",
-      "Shares Held": "4818",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "BERGMAN & BEVING AB",
-      "Ticker": "-",
-      "Identifier": "SE0000101362",
-      "Weight": "0.0433183",
-      "Market Value": "71618.06",
-      "Shares Held": "2707",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "KITRON ASA",
-      "Ticker": "-",
-      "Identifier": "NO0003079709",
-      "Weight": "0.09981453",
-      "Market Value": "165023.16",
-      "Shares Held": "16136",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "GREGGS PLC",
-      "Ticker": "-",
-      "Identifier": "GB00B63QSB39",
-      "Weight": "0.70323943",
-      "Market Value": "1162664.29",
-      "Shares Held": "43156",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "COHORT PLC",
-      "Ticker": "-",
-      "Identifier": "GB00B0YD2B94",
-      "Weight": "0.04697671",
-      "Market Value": "77666.5",
-      "Shares Held": "4872",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "FAGRON NV",
-      "Ticker": "-",
-      "Identifier": "BE0003874915",
-      "Weight": "0.19998486",
-      "Market Value": "330634.55",
-      "Shares Held": "12520",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "NORWEGIAN AIR SHUTTLE ASA",
-      "Ticker": "-",
-      "Identifier": "NO0010196140",
-      "Weight": "0.64815292",
-      "Market Value": "1071589.87",
-      "Shares Held": "848716",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "WETHERSPOON (JD) PLC",
-      "Ticker": "-",
-      "Identifier": "GB0001638955",
-      "Weight": "0.19496705",
-      "Market Value": "322338.62",
-      "Shares Held": "29827",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "RANK GROUP PLC (THE)",
-      "Ticker": "-",
-      "Identifier": "GB00B1L5QH97",
-      "Weight": "0.09062792",
-      "Market Value": "149834.95",
-      "Shares Held": "147437",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ELIXIRR INTERNATIONAL PLC",
-      "Ticker": "-",
-      "Identifier": "GB00BLPHTX84",
-      "Weight": "0.05796186",
-      "Market Value": "95828.22",
-      "Shares Held": "14256",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "AJ BELL PLC",
-      "Ticker": "-",
-      "Identifier": "GB00BFZNLB60",
-      "Weight": "0.65326098",
-      "Market Value": "1080035.02",
-      "Shares Held": "139213",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "REACH SUBSEA ASA",
-      "Ticker": "-",
-      "Identifier": "NO0003117202",
-      "Weight": "0.06532938",
-      "Market Value": "108008.93",
-      "Shares Held": "158822",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "GRANGES AB",
-      "Ticker": "-",
-      "Identifier": "SE0006288015",
-      "Weight": "0.32302809",
-      "Market Value": "534061.67",
-      "Shares Held": "28822",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "PPHE HOTEL GROUP LTD",
-      "Ticker": "-",
-      "Identifier": "GG00B1Z5FH87",
-      "Weight": "0.14793736",
-      "Market Value": "244584.53",
-      "Shares Held": "12307",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "DEUTZ AG",
-      "Ticker": "-",
-      "Identifier": "DE0006305006",
-      "Weight": "0.21183752",
-      "Market Value": "350230.53",
-      "Shares Held": "27506",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "MATAS A/S",
-      "Ticker": "-",
-      "Identifier": "DK0060497295",
-      "Weight": "0.04909986",
-      "Market Value": "81176.7",
-      "Shares Held": "6406",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "KELLER GROUP PLC",
-      "Ticker": "-",
-      "Identifier": "GB0004866223",
-      "Weight": "0.60429788",
-      "Market Value": "999084.43",
-      "Shares Held": "22517",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SEMAPA SOCIEDADE DE INVESTIMENTO E GESTAO SGPS SA",
-      "Ticker": "-",
-      "Identifier": "PTSEM0AM0004",
-      "Weight": "0.24985216",
-      "Market Value": "413080.05",
-      "Shares Held": "17871",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "MONY GROUP PLC",
-      "Ticker": "-",
-      "Identifier": "GB00B1ZBKY84",
-      "Weight": "0.48070896",
-      "Market Value": "794755.13",
-      "Shares Held": "339726",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ENERGEAN PLC",
-      "Ticker": "-",
-      "Identifier": "GB00BG12Y042",
-      "Weight": "1.04565873",
-      "Market Value": "1728785.41",
-      "Shares Held": "183548",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "FAGERHULT GROUP AB",
-      "Ticker": "-",
-      "Identifier": "SE0010048884",
-      "Weight": "0.03975544",
-      "Market Value": "65727.58",
-      "Shares Held": "37223",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "XPS PENSIONS GROUP PLC",
-      "Ticker": "-",
-      "Identifier": "GB00BDDN1T20",
-      "Weight": "0.17391365",
-      "Market Value": "287531.08",
-      "Shares Held": "71315",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "BROOKS MACDONALD GROUP PLC",
-      "Ticker": "-",
-      "Identifier": "GB00B067N833",
-      "Weight": "0.1121896",
-      "Market Value": "185482.83",
-      "Shares Held": "9466",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "PIHLAJALINNA OYJ",
-      "Ticker": "-",
-      "Identifier": "FI4000092556",
-      "Weight": "0.06778883",
-      "Market Value": "112075.13",
-      "Shares Held": "9069",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "MORROW BANK AB",
-      "Ticker": "-",
-      "Identifier": "SE0026852725",
-      "Weight": "0.10401957",
-      "Market Value": "171975.34",
-      "Shares Held": "102391",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "C&C GROUP PLC",
-      "Ticker": "-",
-      "Identifier": "IE00B010DT83",
-      "Weight": "0.11299533",
-      "Market Value": "186814.95",
-      "Shares Held": "140066",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "PEXIP HOLDING ASA",
-      "Ticker": "-",
-      "Identifier": "NO0010840507",
-      "Weight": "0.25194751",
-      "Market Value": "416544.3",
-      "Shares Held": "54040",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SANLORENZO SPA",
-      "Ticker": "-",
-      "Identifier": "IT0003549422",
-      "Weight": "0.2610689",
-      "Market Value": "431624.67",
-      "Shares Held": "10411",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "NP3 FASTIGHETER AB",
-      "Ticker": "-",
-      "Identifier": "SE0006342333",
-      "Weight": "0.17329286",
-      "Market Value": "286504.72",
-      "Shares Held": "12878",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "IMPLENIA AG",
-      "Ticker": "-",
-      "Identifier": "CH0023868554",
-      "Weight": "0.10469197",
-      "Market Value": "173087.01",
-      "Shares Held": "2157",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "GB GROUP PLC",
-      "Ticker": "-",
-      "Identifier": "GB0006870611",
-      "Weight": "0.0536534",
-      "Market Value": "88705.05",
-      "Shares Held": "44575",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SPAREBANK 1 NORD-NORGE ASA",
-      "Ticker": "-",
-      "Identifier": "NO0006000801",
-      "Weight": "0.7533919",
-      "Market Value": "1245581.26",
-      "Shares Held": "68364",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "WIIT SPA",
-      "Ticker": "-",
-      "Identifier": "IT0005440893",
-      "Weight": "0.09072074",
-      "Market Value": "149988.41",
-      "Shares Held": "4530",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "FASTPARTNER AB",
-      "Ticker": "-",
-      "Identifier": "SE0013512506",
-      "Weight": "0.09248455",
-      "Market Value": "152904.51",
-      "Shares Held": "39682",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "RESTORE PLC",
-      "Ticker": "-",
-      "Identifier": "GB00B5NR1S72",
-      "Weight": "0.06974607",
-      "Market Value": "115311.04",
-      "Shares Held": "28091",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "LANDIS+GYR GROUP AG",
-      "Ticker": "-",
-      "Identifier": "CH0371153492",
-      "Weight": "0.20354803",
-      "Market Value": "336525.54",
-      "Shares Held": "5564",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "CRANEWARE PLC",
-      "Ticker": "-",
-      "Identifier": "GB00B2425G68",
-      "Weight": "0.06705366",
-      "Market Value": "110859.68",
-      "Shares Held": "7656",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "MLP SE",
-      "Ticker": "-",
-      "Identifier": "DE0006569908",
-      "Weight": "0.359957",
-      "Market Value": "595116.16",
-      "Shares Held": "53084",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "DERMAPHARM HOLDING SE",
-      "Ticker": "-",
-      "Identifier": "DE000A2GS5D8",
-      "Weight": "0.38605893",
-      "Market Value": "638270.42",
-      "Shares Held": "14335",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "PARETO BANK ASA",
-      "Ticker": "-",
-      "Identifier": "NO0010397581",
-      "Weight": "0.08341841",
-      "Market Value": "137915.48",
-      "Shares Held": "24486",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "KID ASA",
-      "Ticker": "-",
-      "Identifier": "NO0010743545",
-      "Weight": "0.17479087",
-      "Market Value": "288981.38",
-      "Shares Held": "23243",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "CMC MARKETS PLC",
-      "Ticker": "-",
-      "Identifier": "GB00B14SKR37",
-      "Weight": "0.76628847",
-      "Market Value": "1266903.13",
-      "Shares Held": "142765",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "PAN AFRICAN RESOURCES PLC",
-      "Ticker": "-",
-      "Identifier": "GB0004300496",
-      "Weight": "0.48432975",
-      "Market Value": "800741.37",
-      "Shares Held": "503983",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TUBACEX SA",
-      "Ticker": "-",
-      "Identifier": "ES0132945017",
-      "Weight": "0.15011231",
-      "Market Value": "248180.37",
-      "Shares Held": "74700",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "PENNON GROUP PLC",
-      "Ticker": "-",
-      "Identifier": "GB00BNNTLN49",
-      "Weight": "1.08079",
-      "Market Value": "1786867.87",
-      "Shares Held": "293685",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "CAIRN HOMES PLC",
-      "Ticker": "-",
-      "Identifier": "IE00BWY4ZF18",
-      "Weight": "0.53436365",
-      "Market Value": "883462.31",
-      "Shares Held": "284387",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "FULLER SMITH & TURNER PLC",
-      "Ticker": "-",
-      "Identifier": "GB00B1YPC344",
-      "Weight": "0.07324553",
-      "Market Value": "121096.69",
-      "Shares Held": "12767",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TESSENDERLO GROUP NV/SA",
-      "Ticker": "-",
-      "Identifier": "BE0003555639",
-      "Weight": "0.19781744",
-      "Market Value": "327051.17",
-      "Shares Held": "14184",
-      "Asset Category": "EC"
+      "Ticker": "NYAB",
+      "Identifier": "",
+      "Weight": "0.084396",
+      "Market Value": "124823.57",
+      "Shares Held": "166539",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Michael Page PLC",
+      "Ticker": "PAGE",
+      "Identifier": "",
+      "Weight": "0.084211",
+      "Market Value": "124549.58",
+      "Shares Held": "42440",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Ion Beam Applications SA",
+      "Ticker": "IBAB",
+      "Identifier": "",
+      "Weight": "0.084121",
+      "Market Value": "124417.05",
+      "Shares Held": "7774",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Zinzino AB Class B",
+      "Ticker": "ZZ_B",
+      "Identifier": "",
+      "Weight": "0.083559",
+      "Market Value": "123584.43",
+      "Shares Held": "10441",
+      "Asset Category": ""
+    },
+    {
+      "Name": "PFISTERER Holding SE",
+      "Ticker": "PFS0",
+      "Identifier": "",
+      "Weight": "0.083037",
+      "Market Value": "122812.78",
+      "Shares Held": "1752",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Nederman Holding AB",
+      "Ticker": "NMAN",
+      "Identifier": "",
+      "Weight": "0.082894",
+      "Market Value": "122601.08",
+      "Shares Held": "8547",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Uniphar PLC",
+      "Ticker": "UPR",
+      "Identifier": "",
+      "Weight": "0.082314",
+      "Market Value": "121743.38",
+      "Shares Held": "26785",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Next 15 Group plc",
+      "Ticker": "NFG",
+      "Identifier": "",
+      "Weight": "0.082033",
+      "Market Value": "121328.73",
+      "Shares Held": "34512",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Fuller, Smith & Turner P.L.C. Class A",
+      "Ticker": "FSTA",
+      "Identifier": "",
+      "Weight": "0.08183",
+      "Market Value": "121027.56",
+      "Shares Held": "10373",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Volex plc",
+      "Ticker": "VLX",
+      "Identifier": "",
+      "Weight": "0.081009",
+      "Market Value": "119813.98",
+      "Shares Held": "17484",
+      "Asset Category": ""
+    },
+    {
+      "Name": "AMG Critical Materials N.V.",
+      "Ticker": "AMG",
+      "Identifier": "",
+      "Weight": "0.080991",
+      "Market Value": "119787.25",
+      "Shares Held": "4856",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Instalco AB",
+      "Ticker": "INSTAL",
+      "Identifier": "",
+      "Weight": "0.080964",
+      "Market Value": "119746.63",
+      "Shares Held": "27167",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Apotea AB",
+      "Ticker": "APOTEA",
+      "Identifier": "",
+      "Weight": "0.080515",
+      "Market Value": "119082.49",
+      "Shares Held": "11273",
+      "Asset Category": ""
+    },
+    {
+      "Name": "WIIT SpA",
+      "Ticker": "WIIT",
+      "Identifier": "",
+      "Weight": "0.080153",
+      "Market Value": "118547.65",
+      "Shares Held": "4718",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Vitec Software Group AB Class B",
+      "Ticker": "VIT_B",
+      "Identifier": "",
+      "Weight": "0.079304",
+      "Market Value": "117292.34",
+      "Shares Held": "4243",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Costain Group PLC",
+      "Ticker": "COST",
+      "Identifier": "",
+      "Weight": "0.079077",
+      "Market Value": "116955.67",
+      "Shares Held": "34454",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Svedbergs Group AB Class B",
+      "Ticker": "SVED_B",
+      "Identifier": "",
+      "Weight": "0.078304",
+      "Market Value": "115812.97",
+      "Shares Held": "20840",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Coffee Stain Group AB Class B",
+      "Ticker": "COFFEE_B",
+      "Identifier": "",
+      "Weight": "0.07707",
+      "Market Value": "113988.32",
+      "Shares Held": "57276",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Young & Co.'s Brewery, P.L.C. Class A",
+      "Ticker": "YNGA",
+      "Identifier": "",
+      "Weight": "0.076189",
+      "Market Value": "112684.37",
+      "Shares Held": "8829",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Brooks Macdonald Group plc",
+      "Ticker": "BRK",
+      "Identifier": "",
+      "Weight": "0.074839",
+      "Market Value": "110687.66",
+      "Shares Held": "6485",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Pharma Mar SA",
+      "Ticker": "PHM",
+      "Identifier": "",
+      "Weight": "0.074428",
+      "Market Value": "110080.76",
+      "Shares Held": "1943",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Personal Group Holdings Plc",
+      "Ticker": "PGH",
+      "Identifier": "",
+      "Weight": "0.07348",
+      "Market Value": "108677.68",
+      "Shares Held": "20810",
+      "Asset Category": ""
+    },
+    {
+      "Name": "GFT Technologies SE",
+      "Ticker": "GFT",
+      "Identifier": "",
+      "Weight": "0.073069",
+      "Market Value": "108070.73",
+      "Shares Held": "3844",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Future plc",
+      "Ticker": "FUTR",
+      "Identifier": "",
+      "Weight": "0.072471",
+      "Market Value": "107185.93",
+      "Shares Held": "30075",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Moonpig Group Plc",
+      "Ticker": "MOON",
+      "Identifier": "",
+      "Weight": "0.07186",
+      "Market Value": "106282.7",
+      "Shares Held": "38991",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Verkkokauppa.com Oyj",
+      "Ticker": "VERK",
+      "Identifier": "",
+      "Weight": "0.071826",
+      "Market Value": "106232.54",
+      "Shares Held": "30402",
+      "Asset Category": ""
+    },
+    {
+      "Name": "LSL Property Services plc",
+      "Ticker": "LSL",
+      "Identifier": "",
+      "Weight": "0.07171",
+      "Market Value": "106060.4",
+      "Shares Held": "31781",
+      "Asset Category": ""
+    },
+    {
+      "Name": "F-Secure Oyj",
+      "Ticker": "FSECURE",
+      "Identifier": "",
+      "Weight": "0.071166",
+      "Market Value": "105255.24",
+      "Shares Held": "57623",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Origin Enterprises Plc",
+      "Ticker": "OIZ",
+      "Identifier": "",
+      "Weight": "0.070886",
+      "Market Value": "104841.93",
+      "Shares Held": "23396",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Raisio Plc Class V",
+      "Ticker": "RAIVV",
+      "Identifier": "",
+      "Weight": "0.069135",
+      "Market Value": "102251.14",
+      "Shares Held": "43961",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Truecaller AB Class B",
+      "Ticker": "TRUE_B",
+      "Identifier": "",
+      "Weight": "0.069069",
+      "Market Value": "102154.04",
+      "Shares Held": "34041",
+      "Asset Category": ""
+    },
+    {
+      "Name": "EnQuest PLC",
+      "Ticker": "ENQ",
+      "Identifier": "",
+      "Weight": "0.068959",
+      "Market Value": "101991.34",
+      "Shares Held": "306788",
+      "Asset Category": ""
+    },
+    {
+      "Name": "BTG Consulting plc",
+      "Ticker": "BTG",
+      "Identifier": "",
+      "Weight": "0.068208",
+      "Market Value": "100880.65",
+      "Shares Held": "70714",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Luceco PLC",
+      "Ticker": "LUCE",
+      "Identifier": "",
+      "Weight": "0.068067",
+      "Market Value": "100671.6",
+      "Shares Held": "44402",
+      "Asset Category": ""
+    },
+    {
+      "Name": "YouGov plc",
+      "Ticker": "YOU",
+      "Identifier": "",
+      "Weight": "0.065405",
+      "Market Value": "96734.94",
+      "Shares Held": "29120",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Byggmax Group AB",
+      "Ticker": "BMAX",
+      "Identifier": "",
+      "Weight": "0.065165",
+      "Market Value": "96379.61",
+      "Shares Held": "15349",
+      "Asset Category": ""
+    },
+    {
+      "Name": "INVISIO AB",
+      "Ticker": "IVSO",
+      "Identifier": "",
+      "Weight": "0.064175",
+      "Market Value": "94915.45",
+      "Shares Held": "4713",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Pihlajalinna Plc",
+      "Ticker": "PIHLIS",
+      "Identifier": "",
+      "Weight": "0.063686",
+      "Market Value": "94192.46",
+      "Shares Held": "9886",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Avon Technologies PLC",
+      "Ticker": "AVON",
+      "Identifier": "",
+      "Weight": "0.063296",
+      "Market Value": "93616.47",
+      "Shares Held": "2934",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Smartoptics Group ASA",
+      "Ticker": "SMOP",
+      "Identifier": "",
+      "Weight": "0.06318",
+      "Market Value": "93443.54",
+      "Shares Held": "13716",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Gofore Plc",
+      "Ticker": "GOFORE",
+      "Identifier": "",
+      "Weight": "0.062756",
+      "Market Value": "92816.97",
+      "Shares Held": "6492",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Hanza AB",
+      "Ticker": "HANZA",
+      "Identifier": "",
+      "Weight": "0.062402",
+      "Market Value": "92293.95",
+      "Shares Held": "5675",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Corem Property Group AB Class B",
+      "Ticker": "CORE_B",
+      "Identifier": "",
+      "Weight": "0.061702",
+      "Market Value": "91258.23",
+      "Shares Held": "380609",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Logistea AB Class B",
+      "Ticker": "LOGI_B",
+      "Identifier": "",
+      "Weight": "0.061673",
+      "Market Value": "91215.52",
+      "Shares Held": "54869",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Lumibird SA",
+      "Ticker": "LBIRD",
+      "Identifier": "",
+      "Weight": "0.061519",
+      "Market Value": "90988.27",
+      "Shares Held": "2987",
+      "Asset Category": ""
+    },
+    {
+      "Name": "RaySearch Laboratories AB Class B",
+      "Ticker": "RAY_B",
+      "Identifier": "",
+      "Weight": "0.060759",
+      "Market Value": "89863.97",
+      "Shares Held": "5800",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Norcros plc",
+      "Ticker": "NXR",
+      "Identifier": "",
+      "Weight": "0.060508",
+      "Market Value": "89492.5",
+      "Shares Held": "24144",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Restore PLC",
+      "Ticker": "RST",
+      "Identifier": "",
+      "Weight": "0.058625",
+      "Market Value": "86707.9",
+      "Shares Held": "21959",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Ascom Holding AG",
+      "Ticker": "ASCN",
+      "Identifier": "",
+      "Weight": "0.058309",
+      "Market Value": "86239.68",
+      "Shares Held": "14831",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Knowit AB",
+      "Ticker": "KNOW",
+      "Identifier": "",
+      "Weight": "0.058268",
+      "Market Value": "86179.73",
+      "Shares Held": "6536",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Next Geosolutions Europe SpA",
+      "Ticker": "NXT",
+      "Identifier": "",
+      "Weight": "0.058252",
+      "Market Value": "86156.22",
+      "Shares Held": "5000",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Fonix plc",
+      "Ticker": "FNX",
+      "Identifier": "",
+      "Weight": "0.057917",
+      "Market Value": "85660.05",
+      "Shares Held": "36450",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Bonduelle SCA",
+      "Ticker": "BON",
+      "Identifier": "",
+      "Weight": "0.057631",
+      "Market Value": "85236.72",
+      "Shares Held": "9924",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Elior Group SA",
+      "Ticker": "ELIOR",
+      "Identifier": "",
+      "Weight": "0.056963",
+      "Market Value": "84249.92",
+      "Shares Held": "47058",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Keystone Law Group Plc",
+      "Ticker": "KEYS",
+      "Identifier": "",
+      "Weight": "0.055564",
+      "Market Value": "82180.23",
+      "Shares Held": "8379",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Craneware plc",
+      "Ticker": "CRW",
+      "Identifier": "",
+      "Weight": "0.055518",
+      "Market Value": "82112.59",
+      "Shares Held": "5715",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Alantra Partners SA",
+      "Ticker": "ALNT",
+      "Identifier": "",
+      "Weight": "0.054585",
+      "Market Value": "80732.38",
+      "Shares Held": "8315",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Stabilus SE",
+      "Ticker": "STM",
+      "Identifier": "",
+      "Weight": "0.05286",
+      "Market Value": "78180.76",
+      "Shares Held": "4885",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Everplay Group Plc",
+      "Ticker": "EVPL",
+      "Identifier": "",
+      "Weight": "0.052556",
+      "Market Value": "77731.03",
+      "Shares Held": "19011",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Tristel Plc",
+      "Ticker": "TSTL",
+      "Identifier": "",
+      "Weight": "0.0523",
+      "Market Value": "77353.2",
+      "Shares Held": "16303",
+      "Asset Category": ""
+    },
+    {
+      "Name": "CellaVision AB",
+      "Ticker": "CEVI",
+      "Identifier": "",
+      "Weight": "0.051625",
+      "Market Value": "76354.45",
+      "Shares Held": "3472",
+      "Asset Category": ""
+    },
+    {
+      "Name": "B&C Speakers S.p.A.",
+      "Ticker": "BEC",
+      "Identifier": "",
+      "Weight": "0.051051",
+      "Market Value": "75505.28",
+      "Shares Held": "6772",
+      "Asset Category": ""
+    },
+    {
+      "Name": "HEBA Fastighets AB Class B",
+      "Ticker": "HEBA_B",
+      "Identifier": "",
+      "Weight": "0.050933",
+      "Market Value": "75330.79",
+      "Shares Held": "27727",
+      "Asset Category": ""
+    },
+    {
+      "Name": "engcon AB Class B",
+      "Ticker": "ENGCON_B",
+      "Identifier": "",
+      "Weight": "0.050596",
+      "Market Value": "74831.71",
+      "Shares Held": "15692",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Cheffelo AB",
+      "Ticker": "CHEF",
+      "Identifier": "",
+      "Weight": "0.05018",
+      "Market Value": "74216.5",
+      "Shares Held": "9778",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Midwich Group Plc",
+      "Ticker": "MIDW",
+      "Identifier": "",
+      "Weight": "0.049651",
+      "Market Value": "73434.81",
+      "Shares Held": "35283",
+      "Asset Category": ""
+    },
+    {
+      "Name": "TXT e-solutions S.p.A.",
+      "Ticker": "TXT",
+      "Identifier": "",
+      "Weight": "0.049396",
+      "Market Value": "73057.06",
+      "Shares Held": "1364",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Cohort plc",
+      "Ticker": "CHRT",
+      "Identifier": "",
+      "Weight": "0.048863",
+      "Market Value": "72269.51",
+      "Shares Held": "4866",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Elixirr International Plc",
+      "Ticker": "ELIX",
+      "Identifier": "",
+      "Weight": "0.047247",
+      "Market Value": "69879.64",
+      "Shares Held": "9362",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Momentum Group AB Class B",
+      "Ticker": "MMGR_B",
+      "Identifier": "",
+      "Weight": "0.047121",
+      "Market Value": "69692.12",
+      "Shares Held": "5355",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Warpaint London PLC",
+      "Ticker": "W7L",
+      "Identifier": "",
+      "Weight": "0.046337",
+      "Market Value": "68532.78",
+      "Shares Held": "32412",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Forterra Plc",
+      "Ticker": "FORT",
+      "Identifier": "",
+      "Weight": "0.046328",
+      "Market Value": "68519.69",
+      "Shares Held": "37513",
+      "Asset Category": ""
+    },
+    {
+      "Name": "GlobalData Plc",
+      "Ticker": "DATA",
+      "Identifier": "",
+      "Weight": "0.045569",
+      "Market Value": "67397.89",
+      "Shares Held": "89988",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Enity Holding AB",
+      "Ticker": "ENITY",
+      "Identifier": "",
+      "Weight": "0.045341",
+      "Market Value": "67059.93",
+      "Shares Held": "8161",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Victorian Plumbing Group Plc",
+      "Ticker": "VIC",
+      "Identifier": "",
+      "Weight": "0.045267",
+      "Market Value": "66951.27",
+      "Shares Held": "61838",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Ariston Holding NV",
+      "Ticker": "ARIS",
+      "Identifier": "",
+      "Weight": "0.044856",
+      "Market Value": "66342.61",
+      "Shares Held": "22128",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Mortgage Advice Bureau (Holdings) plc",
+      "Ticker": "MAB1",
+      "Identifier": "",
+      "Weight": "0.044256",
+      "Market Value": "65455.6",
+      "Shares Held": "13814",
+      "Asset Category": ""
+    },
+    {
+      "Name": "EQUITY OTHER",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.042918",
+      "Market Value": "63476.29",
+      "Shares Held": "63476.29",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Essentra PLC",
+      "Ticker": "ESNT",
+      "Identifier": "",
+      "Weight": "0.042658",
+      "Market Value": "63091.18",
+      "Shares Held": "44146",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Liontrust Asset Management PLC",
+      "Ticker": "LIO",
+      "Identifier": "",
+      "Weight": "0.042528",
+      "Market Value": "62899.11",
+      "Shares Held": "21996",
+      "Asset Category": ""
+    },
+    {
+      "Name": "EVS SA",
+      "Ticker": "EVS",
+      "Identifier": "",
+      "Weight": "0.04246",
+      "Market Value": "62799.4",
+      "Shares Held": "3822",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Zotefoams plc",
+      "Ticker": "ZTF",
+      "Identifier": "",
+      "Weight": "0.042208",
+      "Market Value": "62425.88",
+      "Shares Held": "10891",
+      "Asset Category": ""
+    },
+    {
+      "Name": "SEMCO Technologies",
+      "Ticker": "ALSEM",
+      "Identifier": "",
+      "Weight": "0.038116",
+      "Market Value": "56374.01",
+      "Shares Held": "1284",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Lime Technologies AB",
+      "Ticker": "LIME",
+      "Identifier": "",
+      "Weight": "0.037401",
+      "Market Value": "55316.34",
+      "Shares Held": "2348",
+      "Asset Category": ""
+    },
+    {
+      "Name": "BRCK Group PLC",
+      "Ticker": "BRCK",
+      "Identifier": "",
+      "Weight": "0.037292",
+      "Market Value": "55154.81",
+      "Shares Held": "140588",
+      "Asset Category": ""
+    },
+    {
+      "Name": "NCC Group plc",
+      "Ticker": "NCC",
+      "Identifier": "",
+      "Weight": "0.037154",
+      "Market Value": "54951.31",
+      "Shares Held": "24851",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Focusrite PLC",
+      "Ticker": "TUNE",
+      "Identifier": "",
+      "Weight": "0.036117",
+      "Market Value": "53418.05",
+      "Shares Held": "17474",
+      "Asset Category": ""
+    },
+    {
+      "Name": "FW Thorpe Plc",
+      "Ticker": "TFW",
+      "Identifier": "",
+      "Weight": "0.035941",
+      "Market Value": "53158",
+      "Shares Held": "16828",
+      "Asset Category": ""
+    },
+    {
+      "Name": "DFS Furniture PLC",
+      "Ticker": "DFS",
+      "Identifier": "",
+      "Weight": "0.034369",
+      "Market Value": "50832.24",
+      "Shares Held": "38558",
+      "Asset Category": ""
+    },
+    {
+      "Name": "NORMA Group SE",
+      "Ticker": "NOEJ",
+      "Identifier": "",
+      "Weight": "0.029557",
+      "Market Value": "43715.61",
+      "Shares Held": "3375",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Hemnet Group AB",
+      "Ticker": "HEM",
+      "Identifier": "",
+      "Weight": "0.02935",
+      "Market Value": "43409.87",
+      "Shares Held": "9422",
+      "Asset Category": ""
+    },
+    {
+      "Name": "POLYTEC HOLDING AG",
+      "Ticker": "PYT",
+      "Identifier": "",
+      "Weight": "0.029209",
+      "Market Value": "43200.72",
+      "Shares Held": "9924",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Industrie De Nora SpA",
+      "Ticker": "DNR",
+      "Identifier": "",
+      "Weight": "0.027444",
+      "Market Value": "40589.88",
+      "Shares Held": "6082",
+      "Asset Category": ""
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "WTLS",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 5,
+  "totalRows": 4,
   "headers": [
     "Name",
     "Ticker",
@@ -16,59 +16,48 @@
   ],
   "rows": [
     {
-      "Name": "DREYFUS TRSY OBLIG CASH M",
-      "Ticker": "-",
-      "Identifier": "X9USDDRET",
-      "Weight": "6.01395988",
-      "Market Value": "1179270.23",
-      "Shares Held": "1179270.23",
-      "Asset Category": "STIV",
+      "Name": "United States Treasury Bills 0.0% 14-JAN-2027",
+      "Ticker": "US912797VT13",
+      "Identifier": "",
+      "Weight": "44.314153",
+      "Market Value": "8579422.57",
+      "Shares Held": "8600000",
+      "Asset Category": "",
       "Coupon": "",
-      "Maturity": "-"
+      "Maturity": ""
     },
     {
-      "Name": "GOLDMAN SACHS BANK USA",
+      "Name": "United States Treasury Bills 0.0% 18-MAR-2027",
       "Ticker": "-",
-      "Identifier": "BYM6Q4803",
-      "Weight": "-0.8777992",
-      "Market Value": "-172126.6",
-      "Shares Held": "1",
-      "Asset Category": "DE",
+      "Identifier": "912797UD7",
+      "Weight": "43.975099",
+      "Market Value": "8513780.27",
+      "Shares Held": "8600000",
+      "Asset Category": "",
       "Coupon": "",
-      "Maturity": "-"
+      "Maturity": ""
     },
     {
-      "Name": "UNITED STATES OF AMERICA - BUREAU OF THE PUBLIC DEBT",
+      "Name": "U.S. Dollar",
       "Ticker": "-",
-      "Identifier": "912797UM7",
-      "Weight": "47.75614469",
-      "Market Value": "9364445.53",
-      "Shares Held": "9400000",
-      "Asset Category": "DBT",
-      "Coupon": "0",
-      "Maturity": "2026-11-05"
-    },
-    {
-      "Name": "CHICAGO MERCANTILE EXCHANGE INC.",
-      "Ticker": "-",
-      "Identifier": "BBG012FFK314",
-      "Weight": "-0.83796021",
-      "Market Value": "-164314.62",
-      "Shares Held": "51",
-      "Asset Category": "DE",
+      "Identifier": "",
+      "Weight": "12.208238",
+      "Market Value": "2363570.78",
+      "Shares Held": "2363570.78",
+      "Asset Category": "",
       "Coupon": "",
-      "Maturity": "-"
+      "Maturity": ""
     },
     {
-      "Name": "UNITED STATES OF AMERICA - BUREAU OF THE PUBLIC DEBT",
+      "Name": "DERIVATIVE SECURITIES (OTHER)",
       "Ticker": "-",
-      "Identifier": "912797VT1",
-      "Weight": "47.37411932",
-      "Market Value": "9289534.63",
-      "Shares Held": "9400000",
-      "Asset Category": "DBT",
-      "Coupon": "0",
-      "Maturity": "2027-01-14"
+      "Identifier": "",
+      "Weight": "-0.497491",
+      "Market Value": "-96316.48",
+      "Shares Held": "-96316.48",
+      "Asset Category": "",
+      "Coupon": "",
+      "Maturity": ""
     }
   ]
 }

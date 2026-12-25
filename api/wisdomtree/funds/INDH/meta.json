@@ -30,23 +30,23 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$39.27",
-    "value": 39.267,
-    "asOfDate": "Dec 18 2026"
+    "display": "$38.88",
+    "value": 38.88,
+    "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$38.97",
-    "value": 38.97,
-    "asOfDate": "Dec 18 2026"
+    "display": "$38.53",
+    "value": 38.5304,
+    "asOfDate": "Dec 24 2026"
   },
   "premiumDiscount": {
-    "display": "-0.76%",
-    "value": -0.763
+    "display": "-0.31%",
+    "value": -0.31
   },
   "aum": {
     "display": "$5.83 M",
-    "value": 5831930,
-    "asOfDate": "Dec 22 2026",
+    "value": 5826150,
+    "asOfDate": "Dec 23 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -224,10 +224,10 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 81,
-    "asOfDate": "2026-09-30",
-    "asOf": "Sep 30 2026",
-    "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-048697, report period 2026-09-30)"
+    "totalRows": 76,
+    "asOfDate": "2026-12-23",
+    "asOf": "Dec 23 2026",
+    "source": "TradingView"
   },
   "history": {
     "pages": [

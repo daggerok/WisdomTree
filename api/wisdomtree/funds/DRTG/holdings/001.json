@@ -2,7 +2,7 @@
   "ticker": "DRTG",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 4,
+  "totalRows": 6,
   "headers": [
     "Name",
     "Ticker",
@@ -14,40 +14,58 @@
   ],
   "rows": [
     {
-      "Name": "US Treasury Bill",
-      "Ticker": "-",
-      "Identifier": "-",
-      "Weight": "25.02",
-      "Market Value": "-",
-      "Shares Held": "-",
-      "Asset Category": "-"
+      "Name": "United States Treasury Bills 0.0% 23-MAR-2027",
+      "Ticker": "US912797XJ13",
+      "Identifier": "",
+      "Weight": "22.868401",
+      "Market Value": "448192.83",
+      "Shares Held": "453000",
+      "Asset Category": ""
     },
     {
-      "Name": "US Treasury Bill",
-      "Ticker": "-",
-      "Identifier": "-",
-      "Weight": "25",
-      "Market Value": "-",
-      "Shares Held": "-",
-      "Asset Category": "-"
+      "Name": "United States Treasury Bills 0.0% 30-MAR-2027",
+      "Ticker": "US912797XK85",
+      "Identifier": "",
+      "Weight": "22.846674",
+      "Market Value": "447767.01",
+      "Shares Held": "453000",
+      "Asset Category": ""
     },
     {
-      "Name": "US Treasury Bill",
-      "Ticker": "-",
-      "Identifier": "-",
-      "Weight": "25",
-      "Market Value": "-",
-      "Shares Held": "-",
-      "Asset Category": "-"
+      "Name": "United States Treasury Bills 0.0% 01-APR-2027",
+      "Ticker": "US912797WM50",
+      "Identifier": "",
+      "Weight": "22.840331",
+      "Market Value": "447642.7",
+      "Shares Held": "453000",
+      "Asset Category": ""
     },
     {
-      "Name": "US Treasury Bill",
+      "Name": "United States Treasury Bills 0.0% 06-APR-2027",
+      "Ticker": "US912797XQ55",
+      "Identifier": "",
+      "Weight": "22.825552",
+      "Market Value": "447353.04",
+      "Shares Held": "453000",
+      "Asset Category": ""
+    },
+    {
+      "Name": "U.S. Dollar",
       "Ticker": "-",
-      "Identifier": "-",
-      "Weight": "24.98",
-      "Market Value": "-",
-      "Shares Held": "-",
-      "Asset Category": "-"
+      "Identifier": "",
+      "Weight": "17.492857",
+      "Market Value": "342838.72",
+      "Shares Held": "342838.72",
+      "Asset Category": ""
+    },
+    {
+      "Name": "DERIVATIVE SECURITIES (OTHER)",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "-8.873815",
+      "Market Value": "-173915.98",
+      "Shares Held": "-173915.98",
+      "Asset Category": ""
     }
   ]
 }

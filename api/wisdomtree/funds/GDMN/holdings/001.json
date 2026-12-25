@@ -2,7 +2,7 @@
   "ticker": "GDMN",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 59,
+  "totalRows": 55,
   "headers": [
     "Name",
     "Ticker",
@@ -14,535 +14,499 @@
   ],
   "rows": [
     {
-      "Name": "CME GROUP INC.",
-      "Ticker": "-",
-      "Identifier": "BBG01R0FYFC1",
-      "Weight": "5.25250685",
-      "Market Value": "11604794.26",
-      "Shares Held": "466",
-      "Asset Category": "DCO"
-    },
-    {
-      "Name": "WESTGOLD RESOURCES LTD",
-      "Ticker": "-",
-      "Identifier": "AU000000WGX6",
-      "Weight": "0.31757746",
-      "Market Value": "701649.94",
-      "Shares Held": "153700",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ALAMOS GOLD INC",
-      "Ticker": "AGI",
-      "Identifier": "011532108",
-      "Weight": "2.26067843",
-      "Market Value": "4994702.3",
-      "Shares Held": "136430",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "GREATLAND RESOURCES LTD",
-      "Ticker": "-",
-      "Identifier": "AU0000397705",
-      "Weight": "0.42051739",
-      "Market Value": "929083.56",
-      "Shares Held": "109403",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "EVOLUTION MINING LTD",
-      "Ticker": "-",
-      "Identifier": "AU000000EVN4",
-      "Weight": "3.19215374",
-      "Market Value": "7052687.12",
-      "Shares Held": "661370",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ENDEAVOUR MINING PLC",
-      "Ticker": "-",
-      "Identifier": "GB00BL6K5J42",
-      "Weight": "1.83425858",
-      "Market Value": "4052577.94",
-      "Shares Held": "65540",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SSR MINING INC",
-      "Ticker": "SSRM",
-      "Identifier": "784730103",
-      "Weight": "1.23505953",
-      "Market Value": "2728718.33",
-      "Shares Held": "72553",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "OR ROYALTIES INC",
-      "Ticker": "OR",
-      "Identifier": "68390D106",
-      "Weight": "0.89724166",
-      "Market Value": "1982349.6",
-      "Shares Held": "53635",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "WESDOME GOLD MINES LTD",
-      "Ticker": "-",
-      "Identifier": "95083R100",
-      "Weight": "0.53492717",
-      "Market Value": "1181858.47",
-      "Shares Held": "49320",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "VAULT MINERALS LTD",
-      "Ticker": "-",
-      "Identifier": "AU0000355588",
-      "Weight": "0.35132424",
-      "Market Value": "776209.47",
-      "Shares Held": "162385",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "EQUINOX GOLD CORP",
-      "Ticker": "EQX",
-      "Identifier": "29446Y502",
-      "Weight": "0.55222083",
-      "Market Value": "1220066.78",
-      "Shares Held": "94873",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "CATALYST METALS LTD",
-      "Ticker": "-",
-      "Identifier": "AU000000CYL6",
-      "Weight": "0.08500937",
-      "Market Value": "187818.18",
-      "Shares Held": "40196",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ARTEMIS GOLD INC",
-      "Ticker": "-",
-      "Identifier": "04302L100",
-      "Weight": "0.51544666",
-      "Market Value": "1138818.58",
-      "Shares Held": "37769",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "B2GOLD CORP",
-      "Ticker": "BTG",
-      "Identifier": "11777Q209",
-      "Weight": "0.89791227",
-      "Market Value": "1983831.24",
-      "Shares Held": "362013",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ELDORADO GOLD CORP",
-      "Ticker": "EGO",
-      "Identifier": "284902509",
-      "Weight": "1.27056495",
-      "Market Value": "2807163.36",
-      "Shares Held": "62604",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "IAMGOLD CORP",
-      "Ticker": "IAG",
-      "Identifier": "450913108",
-      "Weight": "1.51088169",
-      "Market Value": "3338114.85",
-      "Shares Held": "163233",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ANGLOGOLD ASHANTI PLC",
-      "Ticker": "AU",
-      "Identifier": "GB00BRXH2664",
-      "Weight": "5.94522007",
-      "Market Value": "13135262.4",
-      "Shares Held": "116945",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "FORTUNA MINING CORP",
-      "Ticker": "-",
-      "Identifier": "349942102",
-      "Weight": "0.31177713",
-      "Market Value": "688834.79",
-      "Shares Held": "57079",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "GOLD FIELDS LTD",
-      "Ticker": "GFI",
-      "Identifier": "38059T106",
-      "Weight": "4.57833492",
-      "Market Value": "10115290.91",
-      "Shares Held": "218143",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "DREYFUS TRSY OBLIG CASH M",
-      "Ticker": "-",
-      "Identifier": "X9USDDRET",
-      "Weight": "0.04217454",
-      "Market Value": "93179.66",
-      "Shares Held": "93179.66",
-      "Asset Category": "STIV"
-    },
-    {
-      "Name": "ALKANE RESOURCES LTD",
-      "Ticker": "-",
-      "Identifier": "AU000000ALK9",
-      "Weight": "0.11547",
-      "Market Value": "255117.35",
-      "Shares Held": "187361",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "PAN AMERICAN SILVER CORP",
-      "Ticker": "PAAS",
-      "Identifier": "697900108",
-      "Weight": "2.93270252",
-      "Market Value": "6479460.24",
-      "Shares Held": "124797",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "NEWMONT CORP",
+      "Name": "Newmont Corporation",
       "Ticker": "NEM",
       "Identifier": "651639106",
-      "Weight": "11.65861932",
-      "Market Value": "25758344.04",
-      "Shares Held": "204334",
+      "Weight": "12.610368",
+      "Market Value": "14312821.6",
+      "Shares Held": "132772",
       "Asset Category": "EC"
     },
     {
-      "Name": "AGNICO EAGLE MINES LTD",
+      "Name": "Agnico Eagle Mines Limited",
       "Ticker": "AEM",
       "Identifier": "008474108",
-      "Weight": "7.22777419",
-      "Market Value": "15968914.42",
-      "Shares Held": "78622",
+      "Weight": "7.664671",
+      "Market Value": "8699434.7",
+      "Shares Held": "51095",
       "Asset Category": "EC"
     },
     {
-      "Name": "ZHAOJIN MINING INDUSTRY COMPANY LTD",
+      "Name": "Barrick Mining Corporation",
+      "Ticker": "ABX",
+      "Identifier": "",
+      "Weight": "7.08435",
+      "Market Value": "8040767.64",
+      "Shares Held": "226948",
+      "Asset Category": ""
+    },
+    {
+      "Name": "MUTUAL FUND (OTHER)",
       "Ticker": "-",
-      "Identifier": "CNE1000004R6",
-      "Weight": "0.63315557",
-      "Market Value": "1398882.55",
-      "Shares Held": "473500",
+      "Identifier": "",
+      "Weight": "6.368045",
+      "Market Value": "7227758.05",
+      "Shares Held": "7227758.05",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Anglogold Ashanti PLC",
+      "Ticker": "AU",
+      "Identifier": "GB00BRXH2664",
+      "Weight": "5.062926",
+      "Market Value": "5746443.03",
+      "Shares Held": "75981",
       "Asset Category": "EC"
     },
     {
-      "Name": "OCEANAGOLD CORP",
-      "Ticker": "-",
-      "Identifier": "675222400",
-      "Weight": "1.0277337",
-      "Market Value": "2270656.37",
-      "Shares Held": "77209",
+      "Name": "Gold Fields Limited Sponsored ADR",
+      "Ticker": "GFI",
+      "Identifier": "38059T106",
+      "Weight": "4.610058",
+      "Market Value": "5232435.42",
+      "Shares Held": "141762",
       "Asset Category": "EC"
     },
     {
-      "Name": "PETROPAVLOVSK PLC",
-      "Ticker": "-",
-      "Identifier": "GB0031544546",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "40769",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "G MINING VENTURES CORP (NEW)",
-      "Ticker": "-",
-      "Identifier": "36270K102",
-      "Weight": "0.6424758",
-      "Market Value": "1419474.49",
-      "Shares Held": "37676",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "FRESNILLO PLC",
-      "Ticker": "-",
-      "Identifier": "GB00B2QPKJ12",
-      "Weight": "1.28941504",
-      "Market Value": "2848810.42",
-      "Shares Held": "66284",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ZIJIN MINING GROUP CO LTD",
-      "Ticker": "-",
-      "Identifier": "CNE100000B24",
-      "Weight": "1.33680709",
-      "Market Value": "2953517.56",
-      "Shares Held": "589300",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "RAMELIUS RESOURCES LTD",
-      "Ticker": "-",
-      "Identifier": "AU000000RMS4",
-      "Weight": "0.37118553",
-      "Market Value": "820090.63",
-      "Shares Held": "298783",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "REGIS RESOURCES LTD",
-      "Ticker": "-",
-      "Identifier": "AU000000RRL8",
-      "Weight": "0.75284843",
-      "Market Value": "1663329.8",
-      "Shares Held": "279636",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "BARRICK MINING CORP",
-      "Ticker": "B",
-      "Identifier": "06849F108",
-      "Weight": "7.08846914",
-      "Market Value": "15661136.35",
-      "Shares Held": "349345",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "ORA BANDA MINING LTD",
-      "Ticker": "-",
-      "Identifier": "AU0000050130",
-      "Weight": "0.12135167",
-      "Market Value": "268112.19",
-      "Shares Held": "244522",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "DPM METALS INC",
-      "Ticker": "-",
-      "Identifier": "26139R109",
-      "Weight": "1.38802583",
-      "Market Value": "3066679.33",
-      "Shares Held": "67772",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "K92 MINING INC",
-      "Ticker": "-",
-      "Identifier": "499113108",
-      "Weight": "0.7519705",
-      "Market Value": "1661390.1",
-      "Shares Held": "78607",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "COEUR MINING INC",
-      "Ticker": "CDE",
-      "Identifier": "192108504",
-      "Weight": "1.92692944",
-      "Market Value": "4257323.28",
-      "Shares Held": "204876",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SOLIDCORE RES PLC",
-      "Ticker": "-",
-      "Identifier": "JE00B6T5S470",
-      "Weight": "0.02378443",
-      "Market Value": "52548.9",
-      "Shares Held": "4821",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "FRANCO-NEVADA CORP",
-      "Ticker": "-",
-      "Identifier": "351858105",
-      "Weight": "3.7530721",
-      "Market Value": "8291970.07",
-      "Shares Held": "31529",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "WHEATON PRECIOUS METALS CORP",
+      "Name": "Wheaton Precious Metals Corp",
       "Ticker": "WPM",
       "Identifier": "962879102",
-      "Weight": "4.03777665",
-      "Market Value": "8920991.18",
-      "Shares Held": "59146",
+      "Weight": "4.593315",
+      "Market Value": "5213432.51",
+      "Shares Held": "38467",
       "Asset Category": "EC"
     },
     {
-      "Name": "PERSEUS MINING LTD",
-      "Ticker": "-",
-      "Identifier": "AU000000PRU3",
-      "Weight": "0.96100192",
-      "Market Value": "2123220.37",
-      "Shares Held": "457207",
-      "Asset Category": "EC"
+      "Name": "Franco-Nevada Corporation",
+      "Ticker": "FNV",
+      "Identifier": "",
+      "Weight": "4.413077",
+      "Market Value": "5008861.73",
+      "Shares Held": "19717",
+      "Asset Category": ""
     },
     {
-      "Name": "ST BARBARA LTD",
-      "Ticker": "-",
-      "Identifier": "AU000000SBM8",
-      "Weight": "0.05558388",
-      "Market Value": "122806.02",
-      "Shares Held": "222547",
-      "Asset Category": "EC"
+      "Name": "Kinross Gold Corporation",
+      "Ticker": "K",
+      "Identifier": "",
+      "Weight": "3.700946",
+      "Market Value": "4200589.92",
+      "Shares Held": "225112",
+      "Asset Category": ""
     },
     {
-      "Name": "GOGOLD RESOURCES INC",
-      "Ticker": "-",
-      "Identifier": "38045Y102",
-      "Weight": "0.13590531",
-      "Market Value": "300266.75",
-      "Shares Held": "96580",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "LUNDIN GOLD INC",
-      "Ticker": "-",
-      "Identifier": "550371108",
-      "Weight": "0.92745686",
-      "Market Value": "2049106.53",
-      "Shares Held": "28778",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "OREZONE GOLD CORP",
-      "Ticker": "-",
-      "Identifier": "68616T109",
-      "Weight": "0.08325487",
-      "Market Value": "183941.82",
-      "Shares Held": "94795",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "HARMONY GOLD MINING COMPANY LTD",
-      "Ticker": "HMY",
-      "Identifier": "413216300",
-      "Weight": "1.63499931",
-      "Market Value": "3612338.1",
-      "Shares Held": "183834",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "TOREX GOLD RESOURCES INC",
-      "Ticker": "-",
-      "Identifier": "891054603",
-      "Weight": "0.67883464",
-      "Market Value": "1499805.06",
-      "Shares Held": "30689",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "SHANDONG GOLD MINING COMPANY LTD",
-      "Ticker": "-",
-      "Identifier": "CNE000001FR7",
-      "Weight": "0.26393405",
-      "Market Value": "583131.14",
-      "Shares Held": "103500",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "KINROSS GOLD CORP",
-      "Ticker": "KGC",
-      "Identifier": "496902404",
-      "Weight": "4.81687138",
-      "Market Value": "10642309.08",
-      "Shares Held": "346881",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "Dreyfus Treasury Obligations Cash Management",
-      "Ticker": "-",
-      "Identifier": "261908107",
-      "Weight": "0.40649081",
-      "Market Value": "898093.49",
-      "Shares Held": "898093.49",
-      "Asset Category": "STIV"
-    },
-    {
-      "Name": "ROYAL GOLD INC",
+      "Name": "Royal Gold, Inc.",
       "Ticker": "RGLD",
       "Identifier": "780287108",
-      "Weight": "2.64750292",
-      "Market Value": "5849345.37",
-      "Shares Held": "22371",
+      "Weight": "3.309597",
+      "Market Value": "3756406.31",
+      "Shares Held": "14549",
       "Asset Category": "EC"
     },
     {
-      "Name": "GENESIS MINERALS LTD",
+      "Name": "U.S. Dollar",
       "Ticker": "-",
-      "Identifier": "AU000000GMD9",
-      "Weight": "0.1717094",
-      "Market Value": "379371.66",
-      "Shares Held": "64400",
+      "Identifier": "",
+      "Weight": "3.260155",
+      "Market Value": "3700289.73",
+      "Shares Held": "3700289.73",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Northern Star Resources Ltd",
+      "Ticker": "NST",
+      "Identifier": "",
+      "Weight": "3.218198",
+      "Market Value": "3652668.73",
+      "Shares Held": "252348",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Evolution Mining Limited",
+      "Ticker": "EVN",
+      "Identifier": "",
+      "Weight": "2.906399",
+      "Market Value": "3298775.91",
+      "Shares Held": "413368",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Pan American Silver Corp.",
+      "Ticker": "PAAS",
+      "Identifier": "697900108",
+      "Weight": "2.419229",
+      "Market Value": "2745835.58",
+      "Shares Held": "81022",
       "Asset Category": "EC"
     },
     {
-      "Name": "NORTHERN STAR RESOURCES LTD",
-      "Ticker": "-",
-      "Identifier": "AU000000NST8",
-      "Weight": "3.06872559",
-      "Market Value": "6779987.17",
-      "Shares Held": "403612",
+      "Name": "Alamos Gold Inc.",
+      "Ticker": "AGI",
+      "Identifier": "011532108",
+      "Weight": "2.175625",
+      "Market Value": "2469343.24",
+      "Shares Held": "88634",
       "Asset Category": "EC"
     },
     {
-      "Name": "INTEGRA RESOURCES CORP",
-      "Ticker": "-",
-      "Identifier": "45826T509",
-      "Weight": "0.00547119",
-      "Market Value": "12087.95",
-      "Shares Held": "4264",
+      "Name": "Endeavour Mining PLC",
+      "Ticker": "EDV",
+      "Identifier": "",
+      "Weight": "1.657129",
+      "Market Value": "1880848.27",
+      "Shares Held": "40968",
+      "Asset Category": ""
+    },
+    {
+      "Name": "IAMGOLD Corporation",
+      "Ticker": "IMG",
+      "Identifier": "",
+      "Weight": "1.628464",
+      "Market Value": "1848313.54",
+      "Shares Held": "106286",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Harmony Gold Mining Co. Ltd. Sponsored ADR",
+      "Ticker": "HMY",
+      "Identifier": "413216300",
+      "Weight": "1.536853",
+      "Market Value": "1744335",
+      "Shares Held": "119475",
       "Asset Category": "EC"
     },
     {
-      "Name": "COMPANIA DE MINAS BUENAVENTURA SA",
+      "Name": "Coeur Mining, Inc.",
+      "Ticker": "CDE",
+      "Identifier": "192108504",
+      "Weight": "1.458114",
+      "Market Value": "1654966.05",
+      "Shares Held": "132929",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Zijin Mining Group Co., Ltd. Class A",
+      "Ticker": "601899",
+      "Identifier": "",
+      "Weight": "1.203906",
+      "Market Value": "1366438.8",
+      "Shares Held": "368900",
+      "Asset Category": ""
+    },
+    {
+      "Name": "DPM Metals Inc.",
+      "Ticker": "DPM",
+      "Identifier": "",
+      "Weight": "1.151272",
+      "Market Value": "1306698.5",
+      "Shares Held": "42233",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Lundin Gold Inc.",
+      "Ticker": "LUG",
+      "Identifier": "",
+      "Weight": "1.077514",
+      "Market Value": "1222982.45",
+      "Shares Held": "18007",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Fresnillo PLC",
+      "Ticker": "FRES",
+      "Identifier": "",
+      "Weight": "1.064754",
+      "Market Value": "1208500.76",
+      "Shares Held": "41395",
+      "Asset Category": ""
+    },
+    {
+      "Name": "OR Royalties Inc.",
+      "Ticker": "OR",
+      "Identifier": "68390D106",
+      "Weight": "1.062908",
+      "Market Value": "1206404.96",
+      "Shares Held": "34948",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "OceanaGold Corporation",
+      "Ticker": "OGC",
+      "Identifier": "",
+      "Weight": "1.034241",
+      "Market Value": "1173868.26",
+      "Shares Held": "48295",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Eldorado Gold Corporation",
+      "Ticker": "ELD",
+      "Identifier": "",
+      "Weight": "1.0339",
+      "Market Value": "1173481.04",
+      "Shares Held": "40633",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Perseus Mining Limited",
+      "Ticker": "PRU",
+      "Identifier": "",
+      "Weight": "1.029415",
+      "Market Value": "1168390.66",
+      "Shares Held": "285849",
+      "Asset Category": ""
+    },
+    {
+      "Name": "B2Gold Corp.",
+      "Ticker": "BTO",
+      "Identifier": "",
+      "Weight": "1.014915",
+      "Market Value": "1151932.41",
+      "Shares Held": "235569",
+      "Asset Category": ""
+    },
+    {
+      "Name": "SSR Mining Inc",
+      "Ticker": "SSRM",
+      "Identifier": "784730103",
+      "Weight": "1.009873",
+      "Market Value": "1146210.63",
+      "Shares Held": "47111",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Compania de Minas Buenaventura SAA Sponsored ADR",
       "Ticker": "BVN",
       "Identifier": "204448104",
-      "Weight": "1.21912388",
-      "Market Value": "2693510.4",
-      "Shares Held": "78528",
+      "Weight": "0.941055",
+      "Market Value": "1068102",
+      "Shares Held": "50862",
       "Asset Category": "EC"
     },
     {
-      "Name": "DREY INST PREF GOV MM-M",
-      "Ticker": "-",
-      "Identifier": "BYM4CH2D2",
-      "Weight": "0.4625056",
-      "Market Value": "1021851.57",
-      "Shares Held": "1021851.57",
-      "Asset Category": "STIV"
+      "Name": "Torex Resources Inc.",
+      "Ticker": "TXR",
+      "Identifier": "",
+      "Weight": "0.794229",
+      "Market Value": "901453.58",
+      "Shares Held": "19225",
+      "Asset Category": ""
     },
     {
-      "Name": "RESOLUTE MINING LTD",
-      "Ticker": "-",
-      "Identifier": "AU000000RSG6",
-      "Weight": "0.13000632",
-      "Market Value": "287233.63",
-      "Shares Held": "292555",
+      "Name": "Centerra Gold Inc.",
+      "Ticker": "CG",
+      "Identifier": "",
+      "Weight": "0.777289",
+      "Market Value": "882226.32",
+      "Shares Held": "45915",
+      "Asset Category": ""
+    },
+    {
+      "Name": "K92 Mining, Inc.",
+      "Ticker": "KNT",
+      "Identifier": "",
+      "Weight": "0.697018",
+      "Market Value": "791118.58",
+      "Shares Held": "48983",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Regis Resources Limited",
+      "Ticker": "RRL",
+      "Identifier": "",
+      "Weight": "0.66167",
+      "Market Value": "750997.98",
+      "Shares Held": "174588",
+      "Asset Category": ""
+    },
+    {
+      "Name": "G Mining Ventures Corp",
+      "Ticker": "GMIN",
+      "Identifier": "",
+      "Weight": "0.651219",
+      "Market Value": "739136.9",
+      "Shares Held": "23556",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Zhaojin Mining Industry Co., Ltd. Class H",
+      "Ticker": "1818",
+      "Identifier": "",
+      "Weight": "0.525263",
+      "Market Value": "596175.37",
+      "Shares Held": "294000",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Genesis Minerals Limited",
+      "Ticker": "GMD",
+      "Identifier": "",
+      "Weight": "0.513532",
+      "Market Value": "582861.24",
+      "Shares Held": "118051",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Equinox Gold Corp.",
+      "Ticker": "EQX",
+      "Identifier": "29446Y502",
+      "Weight": "0.504724",
+      "Market Value": "572863.68",
+      "Shares Held": "61731",
       "Asset Category": "EC"
     },
     {
-      "Name": "CENTERRA GOLD INC",
-      "Ticker": "-",
-      "Identifier": "152006102",
-      "Weight": "0.76108079",
-      "Market Value": "1681518.23",
-      "Shares Held": "73397",
-      "Asset Category": "EC"
+      "Name": "Artemis Gold Inc",
+      "Ticker": "ARTG",
+      "Identifier": "",
+      "Weight": "0.498138",
+      "Market Value": "565388.93",
+      "Shares Held": "23612",
+      "Asset Category": ""
     },
     {
-      "Name": "ARIS MINING CORP",
+      "Name": "Wesdome Gold Mines Ltd.",
+      "Ticker": "WDO",
+      "Identifier": "",
+      "Weight": "0.458779",
+      "Market Value": "520715.72",
+      "Shares Held": "30696",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Greatland Resources Limited",
+      "Ticker": "GGP",
+      "Identifier": "",
+      "Weight": "0.431036",
+      "Market Value": "489227.65",
+      "Shares Held": "68550",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Ramelius Resources Limited",
+      "Ticker": "RMS",
+      "Identifier": "",
+      "Weight": "0.410516",
+      "Market Value": "465937.65",
+      "Shares Held": "187019",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Westgold Resources Ltd",
+      "Ticker": "WGX",
+      "Identifier": "",
+      "Weight": "0.327148",
+      "Market Value": "371314.88",
+      "Shares Held": "96511",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Fortuna Mining Corp.",
+      "Ticker": "FVI",
+      "Identifier": "",
+      "Weight": "0.259016",
+      "Market Value": "293984.11",
+      "Shares Held": "35474",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Aris Mining Corp",
+      "Ticker": "ARIS",
+      "Identifier": "",
+      "Weight": "0.246967",
+      "Market Value": "280308.1",
+      "Shares Held": "20886",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Shandong Gold Mining Co., Ltd. Class A",
+      "Ticker": "600547",
+      "Identifier": "",
+      "Weight": "0.201546",
+      "Market Value": "228756.02",
+      "Shares Held": "64400",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Resolute Mining Limited",
+      "Ticker": "RSG",
+      "Identifier": "",
+      "Weight": "0.128547",
+      "Market Value": "145901.74",
+      "Shares Held": "183575",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Ora Banda Mining Ltd.",
+      "Ticker": "OBM",
+      "Identifier": "",
+      "Weight": "0.124236",
+      "Market Value": "141008.2",
+      "Shares Held": "153595",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Alkane Resources Ltd",
+      "Ticker": "ALK",
+      "Identifier": "",
+      "Weight": "0.115791",
+      "Market Value": "131423.79",
+      "Shares Held": "117770",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Gogold Resources, Inc.",
+      "Ticker": "GGD",
+      "Identifier": "",
+      "Weight": "0.105554",
+      "Market Value": "119803.91",
+      "Shares Held": "60302",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Orezone Gold Corporation",
+      "Ticker": "ORE",
+      "Identifier": "",
+      "Weight": "0.088677",
+      "Market Value": "100649.26",
+      "Shares Held": "60878",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Catalyst Metals Limited",
+      "Ticker": "CYL",
+      "Identifier": "",
+      "Weight": "0.068178",
+      "Market Value": "77382.74",
+      "Shares Held": "24952",
+      "Asset Category": ""
+    },
+    {
+      "Name": "St. Barbara Ltd.",
+      "Ticker": "SBM",
+      "Identifier": "",
+      "Weight": "0.063312",
+      "Market Value": "71859.14",
+      "Shares Held": "146698",
+      "Asset Category": ""
+    },
+    {
+      "Name": "EQUITY OTHER",
       "Ticker": "-",
-      "Identifier": "04040Y109",
-      "Weight": "0.30438",
-      "Market Value": "672491.7",
-      "Shares Held": "33644",
-      "Asset Category": "EC"
+      "Identifier": "",
+      "Weight": "0.042476",
+      "Market Value": "48210",
+      "Shares Held": "48210",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Integra Resources Corp",
+      "Ticker": "ITR",
+      "Identifier": "",
+      "Weight": "0.003865",
+      "Market Value": "4386.4",
+      "Shares Held": "2794",
+      "Asset Category": ""
     }
   ]
 }

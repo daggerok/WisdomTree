@@ -2,7 +2,7 @@
   "ticker": "WTPI",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 7,
+  "totalRows": 5,
   "headers": [
     "Name",
     "Ticker",
@@ -16,81 +16,59 @@
   ],
   "rows": [
     {
-      "Name": "MORGAN STANLEY & CO. LLC",
-      "Ticker": "-",
-      "Identifier": "BYM7K6TB5",
-      "Weight": "-1.73828735",
-      "Market Value": "-9177933.96",
-      "Shares Held": "-3436",
-      "Asset Category": "DE",
+      "Name": "United States Treasury Bills 0.0% 14-JAN-2027",
+      "Ticker": "US912797VT13",
+      "Identifier": "",
+      "Weight": "47.979262",
+      "Market Value": "265363535.15",
+      "Shares Held": "266000000",
+      "Asset Category": "",
       "Coupon": "",
-      "Maturity": "-"
+      "Maturity": ""
     },
     {
-      "Name": "MORGAN STANLEY & CO. LLC",
+      "Name": "United States Treasury Bills 0.0% 18-MAR-2027",
       "Ticker": "-",
-      "Identifier": "BYM7M43E0",
-      "Weight": "-1.40999496",
-      "Market Value": "-7444592.28",
-      "Shares Held": "-3522",
-      "Asset Category": "DE",
+      "Identifier": "912797UD7",
+      "Weight": "47.612166",
+      "Market Value": "263333203.7",
+      "Shares Held": "266000000",
+      "Asset Category": "",
       "Coupon": "",
-      "Maturity": "-"
+      "Maturity": ""
     },
     {
-      "Name": "MORGAN STANLEY & CO. LLC",
-      "Ticker": "-",
-      "Identifier": "BYM7K6TB5",
-      "Weight": "-0.02782474",
-      "Market Value": "-146911.05",
-      "Shares Held": "-55",
-      "Asset Category": "DE",
-      "Coupon": "",
-      "Maturity": "-"
-    },
-    {
-      "Name": "WisdomTree Trust",
+      "Name": "WisdomTree Floating Rate Treasury Fund",
       "Ticker": "USFR",
       "Identifier": "97717Y527",
-      "Weight": "4.3628233",
-      "Market Value": "23035146.64",
-      "Shares Held": "457228",
+      "Weight": "4.424268",
+      "Market Value": "24469725.68",
+      "Shares Held": "484741",
       "Asset Category": "EC",
       "Coupon": "",
       "Maturity": "-"
     },
     {
-      "Name": "UNITED STATES OF AMERICA - BUREAU OF THE PUBLIC DEBT",
+      "Name": "U.S. Dollar",
       "Ticker": "-",
-      "Identifier": "912797UM7",
-      "Weight": "48.72250227",
-      "Market Value": "257248553.94",
-      "Shares Held": "259000000",
-      "Asset Category": "DBT",
-      "Coupon": "0",
-      "Maturity": "2026-11-05"
-    },
-    {
-      "Name": "DREYFUS TRSY OBLIG CASH M",
-      "Ticker": "-",
-      "Identifier": "X9USDDRET",
-      "Weight": "0.55447379",
-      "Market Value": "2927550.37",
-      "Shares Held": "2927550.37",
-      "Asset Category": "STIV",
+      "Identifier": "",
+      "Weight": "0.21022",
+      "Market Value": "1162684.63",
+      "Shares Held": "1162684.63",
+      "Asset Category": "",
       "Coupon": "",
-      "Maturity": "-"
+      "Maturity": ""
     },
     {
-      "Name": "UNITED STATES OF AMERICA - BUREAU OF THE PUBLIC DEBT",
+      "Name": "OPTIONS",
       "Ticker": "-",
-      "Identifier": "912797VT1",
-      "Weight": "48.35530197",
-      "Market Value": "255309783.54",
-      "Shares Held": "259000000",
-      "Asset Category": "DBT",
-      "Coupon": "0",
-      "Maturity": "2027-01-14"
+      "Identifier": "",
+      "Weight": "-0.225915",
+      "Market Value": "-1249491.87",
+      "Shares Held": "-1249491.87",
+      "Asset Category": "",
+      "Coupon": "",
+      "Maturity": ""
     }
   ]
 }

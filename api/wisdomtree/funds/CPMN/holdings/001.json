@@ -2,7 +2,7 @@
   "ticker": "CPMN",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 10,
+  "totalRows": 38,
   "headers": [
     "Name",
     "Ticker",
@@ -14,94 +14,346 @@
   ],
   "rows": [
     {
-      "Name": "WT EFF COPPER PLUS COPPER MINERS CAYMAN",
+      "Name": "EQUITY OTHER",
       "Ticker": "-",
-      "Identifier": "-",
-      "Weight": "11.17",
-      "Market Value": "-",
-      "Shares Held": "-",
-      "Asset Category": "-"
+      "Identifier": "",
+      "Weight": "11.320384",
+      "Market Value": "210823.7",
+      "Shares Held": "210823.7",
+      "Asset Category": ""
     },
     {
-      "Name": "Lundin Mining Corp",
-      "Ticker": "-",
-      "Identifier": "-",
-      "Weight": "4.74",
-      "Market Value": "-",
-      "Shares Held": "-",
-      "Asset Category": "-"
+      "Name": "Lundin Mining Corporation",
+      "Ticker": "LUN",
+      "Identifier": "",
+      "Weight": "4.70217",
+      "Market Value": "87570.25",
+      "Shares Held": "4856",
+      "Asset Category": ""
     },
     {
-      "Name": "Grupo Mexico SAB de CV",
-      "Ticker": "-",
-      "Identifier": "-",
-      "Weight": "4.71",
-      "Market Value": "-",
-      "Shares Held": "-",
-      "Asset Category": "-"
+      "Name": "Grupo Mexico S.A.B. de C.V. Class B",
+      "Ticker": "GMEXICO/B",
+      "Identifier": "",
+      "Weight": "4.678978",
+      "Market Value": "87138.33",
+      "Shares Held": "8225",
+      "Asset Category": ""
     },
     {
-      "Name": "Antofagasta PLC",
-      "Ticker": "-",
-      "Identifier": "-",
-      "Weight": "4.61",
-      "Market Value": "-",
-      "Shares Held": "-",
-      "Asset Category": "-"
+      "Name": "Antofagasta plc",
+      "Ticker": "ANTO",
+      "Identifier": "",
+      "Weight": "4.589346",
+      "Market Value": "85469.08",
+      "Shares Held": "2317",
+      "Asset Category": ""
     },
     {
-      "Name": "Freeport-McMoRan Inc",
+      "Name": "Freeport-McMoRan, Inc.",
       "Ticker": "FCX",
       "Identifier": "-",
-      "Weight": "4.57",
-      "Market Value": "-",
-      "Shares Held": "-",
+      "Weight": "4.582075",
+      "Market Value": "85333.68",
+      "Shares Held": "1656",
       "Asset Category": "-"
     },
     {
-      "Name": "CAPSTONE COPPER CORP",
-      "Ticker": "CSCCY",
-      "Identifier": "-",
-      "Weight": "4.52",
-      "Market Value": "-",
-      "Shares Held": "-",
-      "Asset Category": "-"
+      "Name": "Capstone Copper Corp.",
+      "Ticker": "CS",
+      "Identifier": "",
+      "Weight": "4.510291",
+      "Market Value": "83996.81",
+      "Shares Held": "13571",
+      "Asset Category": ""
     },
     {
-      "Name": "Southern Copper Corp",
+      "Name": "Southern Copper Corporation",
       "Ticker": "SCCO",
       "Identifier": "-",
-      "Weight": "4.46",
-      "Market Value": "-",
-      "Shares Held": "-",
+      "Weight": "4.444171",
+      "Market Value": "82765.44",
+      "Shares Held": "576",
       "Asset Category": "-"
     },
     {
-      "Name": "IVANHOE MINES LTD-CL A",
-      "Ticker": "-",
-      "Identifier": "-",
-      "Weight": "4.25",
-      "Market Value": "-",
-      "Shares Held": "-",
-      "Asset Category": "-"
-    },
-    {
-      "Name": "Nippon Mining Holdings Inc",
-      "Ticker": "-",
-      "Identifier": "-",
-      "Weight": "4.13",
-      "Market Value": "-",
-      "Shares Held": "-",
-      "Asset Category": "-"
+      "Name": "Ivanhoe Mines Ltd. Class A",
+      "Ticker": "IVN",
+      "Identifier": "",
+      "Weight": "4.115663",
+      "Market Value": "76647.51",
+      "Shares Held": "17912",
+      "Asset Category": ""
     },
     {
       "Name": "Sandfire Resources Ltd",
+      "Ticker": "SFR",
+      "Identifier": "",
+      "Weight": "4.095092",
+      "Market Value": "76264.42",
+      "Shares Held": "6226",
+      "Asset Category": ""
+    },
+    {
+      "Name": "JX Advanced Metals Corporation",
+      "Ticker": "5016",
+      "Identifier": "",
+      "Weight": "4.042752",
+      "Market Value": "75289.67",
+      "Shares Held": "6430",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Trekor Metals Limited",
+      "Ticker": "TKO",
+      "Identifier": "",
+      "Weight": "4.009673",
+      "Market Value": "74673.63",
+      "Shares Held": "12174",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Hudbay Minerals Inc",
+      "Ticker": "HBM",
+      "Identifier": "",
+      "Weight": "4.000976",
+      "Market Value": "74511.66",
+      "Shares Held": "3986",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Ero Copper Corp.",
+      "Ticker": "ERO",
+      "Identifier": "",
+      "Weight": "3.776461",
+      "Market Value": "70330.42",
+      "Shares Held": "3496",
+      "Asset Category": ""
+    },
+    {
+      "Name": "KGHM Polska Miedz S.A.",
+      "Ticker": "KGH",
+      "Identifier": "",
+      "Weight": "3.689347",
+      "Market Value": "68708.07",
+      "Shares Held": "1209",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Mueller Industries, Inc.",
+      "Ticker": "MLI",
+      "Identifier": "",
+      "Weight": "3.354759",
+      "Market Value": "62476.92",
+      "Shares Held": "1188",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Aurubis AG",
+      "Ticker": "NDA",
+      "Identifier": "",
+      "Weight": "2.95836",
+      "Market Value": "55094.63",
+      "Shares Held": "425",
+      "Asset Category": ""
+    },
+    {
+      "Name": "First Quantum Minerals Ltd.",
+      "Ticker": "FM",
+      "Identifier": "",
+      "Weight": "2.499436",
+      "Market Value": "46547.92",
+      "Shares Held": "2394",
+      "Asset Category": ""
+    },
+    {
+      "Name": "PT Amman Mineral Internasional Tbk",
+      "Ticker": "AMMN",
+      "Identifier": "",
+      "Weight": "2.169673",
+      "Market Value": "40406.63",
+      "Shares Held": "209127",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Iljin Electric Co., Ltd.",
+      "Ticker": "103590",
+      "Identifier": "",
+      "Weight": "2.089339",
+      "Market Value": "38910.54",
+      "Shares Held": "835",
+      "Asset Category": ""
+    },
+    {
+      "Name": "NGEX Minerals Limited",
+      "Ticker": "NGEX",
+      "Identifier": "",
+      "Weight": "2.03144",
+      "Market Value": "37832.25",
+      "Shares Held": "3029",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Atalaya Mining Copper SA",
+      "Ticker": "ATYM",
+      "Identifier": "",
+      "Weight": "1.925156",
+      "Market Value": "35852.9",
+      "Shares Held": "3753",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Teck Resources Limited Class B",
+      "Ticker": "TECK.B",
+      "Identifier": "",
+      "Weight": "1.779517",
+      "Market Value": "33140.6",
+      "Shares Held": "683",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Amerigo Resources Ltd",
+      "Ticker": "ARG",
+      "Identifier": "",
+      "Weight": "1.72362",
+      "Market Value": "32099.61",
+      "Shares Held": "6330",
+      "Asset Category": ""
+    },
+    {
+      "Name": "FireFly Metals Ltd",
+      "Ticker": "FFM",
+      "Identifier": "",
+      "Weight": "1.495878",
+      "Market Value": "27858.29",
+      "Shares Held": "29715",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Mitsubishi Materials Corp.",
+      "Ticker": "5711",
+      "Identifier": "",
+      "Weight": "1.483365",
+      "Market Value": "27625.26",
+      "Shares Held": "1171",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Faraday Copper Corp",
+      "Ticker": "FDY",
+      "Identifier": "",
+      "Weight": "1.289019",
+      "Market Value": "24005.88",
+      "Shares Held": "10194",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Solaris Resources Inc",
+      "Ticker": "SLS",
+      "Identifier": "",
+      "Weight": "1.259072",
+      "Market Value": "23448.16",
+      "Shares Held": "4892",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Nittetsu Mining Co., Ltd.",
+      "Ticker": "1515",
+      "Identifier": "",
+      "Weight": "1.146229",
+      "Market Value": "21346.65",
+      "Shares Held": "1469",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Osisko Metals Incorporated",
+      "Ticker": "OM",
+      "Identifier": "",
+      "Weight": "1.028521",
+      "Market Value": "19154.53",
+      "Shares Held": "25770",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Sarkuysan Elektrolitik Bakir Sanayi ve Ticaret A.S.",
+      "Ticker": "SARKY",
+      "Identifier": "",
+      "Weight": "0.984286",
+      "Market Value": "18330.73",
+      "Shares Held": "74013",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Ivanhoe Electric Inc.",
+      "Ticker": "IE",
+      "Identifier": "",
+      "Weight": "0.738129",
+      "Market Value": "13746.45",
+      "Shares Held": "2433",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Hua Eng Wire & Cable Co., Ltd.",
+      "Ticker": "1608",
+      "Identifier": "",
+      "Weight": "0.658617",
+      "Market Value": "12265.66",
+      "Shares Held": "16016",
+      "Asset Category": ""
+    },
+    {
+      "Name": "U.S. Dollar",
       "Ticker": "-",
-      "Identifier": "-",
-      "Weight": "4.11",
-      "Market Value": "-",
-      "Shares Held": "-",
-      "Asset Category": "-"
+      "Identifier": "",
+      "Weight": "0.606978",
+      "Market Value": "11303.98",
+      "Shares Held": "11303.98",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Aeris Resources Limited",
+      "Ticker": "AIS",
+      "Identifier": "",
+      "Weight": "0.512274",
+      "Market Value": "9540.27",
+      "Shares Held": "43894",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Northern Dynasty Minerals Ltd.",
+      "Ticker": "NDM",
+      "Identifier": "",
+      "Weight": "0.48032",
+      "Market Value": "8945.17",
+      "Shares Held": "33018",
+      "Asset Category": ""
+    },
+    {
+      "Name": "ATEX Resources Inc.",
+      "Ticker": "ATX",
+      "Identifier": "",
+      "Weight": "0.449341",
+      "Market Value": "8368.24",
+      "Shares Held": "8031",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Imperial Metals Corporation",
+      "Ticker": "III",
+      "Identifier": "",
+      "Weight": "0.402046",
+      "Market Value": "7487.45",
+      "Shares Held": "2591",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Asta Energy Solutions AG",
+      "Ticker": "1AST",
+      "Identifier": "",
+      "Weight": "0.377244",
+      "Market Value": "7025.55",
+      "Shares Held": "141",
+      "Asset Category": ""
     }
   ]
 }
