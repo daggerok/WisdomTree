@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/uniy",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/uniy",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,7 +44,7 @@
     "value": 0.03
   },
   "aum": {
-    "display": "$1,187.82 M",
+    "display": "$1.19 B",
     "value": 1187815500,
     "asOfDate": "Dec 23 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
@@ -657,8 +657,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 974,
-    "asOf": "Dec 23 2026",
+    "totalRows": 975,
+    "asOf": "Dec 24 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
