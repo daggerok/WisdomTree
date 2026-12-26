@@ -4,7 +4,7 @@
 import { readFile as outputReadFile, readdir as outputReadDir } from 'node:fs/promises';
 import { createHash as outputCreateHash } from 'node:crypto';
 import { join as outputJoin } from 'node:path';
-import { fileURLToPath as outputFileURLToPath } from 'node:url';
+import { fileURLToPath as outputFileURLToPath, pathToFileURL } from 'node:url';
 
 // Console presentation; no changes to provider requests or persisted data.
 /** Presentation only: no requests, writes, filtering, or changes to updater state. */
@@ -96,11 +96,11 @@ function outputConfigEntries(config: Record<string, any>): [string, string][] {
     } else if (['AUM', 'TER', 'DIVIDEND_YIELD', 'SEC_YIELD'].includes(name)) {
       values.set(name, range(value));
     } else {
-      values.set(name, value instanceof Set ? [...value].join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
+      values.set(name, value instanceof Set ? Array.from(value).join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a), bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
   });
@@ -283,7 +283,7 @@ function outputCreateReporter(root: URL | string, total: number) {
     /** First [ done ] line: the statuses of every fund line this reporter printed. */
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
-      const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
+      const statuses = [...order, ...Array.from(tally.keys()).filter(status => !order.includes(status))];
       return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
@@ -353,7 +353,7 @@ const SOFT_DEADLINE_MS = 25 * 60_000;
 // Replaced from the resolved SEC_UA control in main(); the repository secret SEC_UA overrides the default.
 let SEC_UA = DEFAULT_SEC_UA;
 
-let API_ROOT = new URL('../api/wisdomtree/', import.meta.url);
+let API_ROOT = new URL('../api/wisdomtree/', pathToFileURL(__filename).href);
 let INDEX_FILE = new URL('index.json', API_ROOT);
 let STATE_FILE = new URL('update-state.json', API_ROOT);
 
@@ -1739,7 +1739,7 @@ async function writePages(fundDir: URL, ticker: string, kind: 'holdings' | 'hist
   } catch {
     // Directory may not exist on a zero-row first run.
   }
-  const manifest = { pages: [...kept].sort().map((name) => `${kind}/${name}`), pageSize, totalRows: rows.length, ...(kind === 'holdings' ? { asOfDate, asOf: asOfDate ? formatDate(asOfDate) : '—', source } : { asOf: asOfDate ? formatDate(asOfDate) : '—', source }) };
+  const manifest = { pages: Array.from(kept).sort().map((name) => `${kind}/${name}`), pageSize, totalRows: rows.length, ...(kind === 'holdings' ? { asOfDate, asOf: asOfDate ? formatDate(asOfDate) : '—', source } : { asOf: asOfDate ? formatDate(asOfDate) : '—', source }) };
   return { manifest, stale };
 }
 
@@ -1766,7 +1766,7 @@ function matchesReturnFilters(metrics: JsonRecord, config: UpdaterConfig): strin
 export function isinFromCusip(cusip: string): string | null {
   const c = String(cusip ?? '').trim().toUpperCase();
   if (!/^[0-9A-Z]{8}[0-9]$/.test(c)) return null;
-  const digits = [...`US${c}`].map((ch) => (/\d/.test(ch) ? ch : String(ch.charCodeAt(0) - 55))).join('');
+  const digits = Array.from(`US${c}`).map((ch) => (/\d/.test(ch) ? ch : String(ch.charCodeAt(0) - 55))).join('');
   let sum = 0;
   let double = true;
   for (let i = digits.length - 1; i >= 0; i -= 1) {
@@ -2294,7 +2294,7 @@ function configLines(config: UpdaterConfig): string[] {
     `CONCURRENCY=${config.concurrency}`,
     `AUM=${config.aum ? JSON.stringify(config.aum) : '—'}`,
     `TER=${config.ter ? JSON.stringify(config.ter) : '—'}`,
-    `TICKERS=${config.tickers ? [...config.tickers].join(',') : 'all'}`,
+    `TICKERS=${config.tickers ? Array.from(config.tickers).join(',') : 'all'}`,
     `EDGAR_FALLBACK=${config.edgarFallback}`,
     `HISTORY_RANGE=${config.historyRange}`,
   ];
@@ -2397,7 +2397,7 @@ export const CONTROL_NAMES = [
   ...['PERFORMANCE', 'TOTAL_RETURN'].flatMap((prefix) => ['YTD', '1Y', '3Y', '5Y', '10Y'].map((period) => `${prefix}_${period}`)),
 ] as const;
 export type ControlName = (typeof CONTROL_NAMES)[number];
-export const CONFIG_FILE_URL = new URL('./update-data.config.json', import.meta.url);
+export const CONFIG_FILE_URL = new URL('./update-data.config.json', pathToFileURL(__filename).href);
 
 export function resolveControls(
   file: unknown = {},
@@ -2529,7 +2529,7 @@ export async function runUpdate(config: UpdaterConfig, deadlineMs: number = SOFT
   if (!catalog.size) previous.forEach((row, ticker) => catalog.set(ticker, parsePreviousFund(ticker, row)));
   if (live) previous.forEach((row, ticker) => { if (!catalog.has(ticker) && row.dataFile) catalog.set(ticker, parsePreviousFund(ticker, row)); });
 
-  const universe = [...catalog.values()].sort((a, b) => a.ticker.localeCompare(b.ticker));
+  const universe = Array.from(catalog.values()).sort((a, b) => a.ticker.localeCompare(b.ticker));
   if (!universe.length) throw new Error('No catalog rows available. Run this where www.wisdomtree.com is reachable or seed api/wisdomtree/index.json first.');
   console.log(`[ ${'catalog'.padEnd(9)} ] ${universe.length} WisdomTree ETFs (${catalogSource})`);
   const noteLines: string[] = [];
@@ -2599,7 +2599,7 @@ export async function runUpdate(config: UpdaterConfig, deadlineMs: number = SOFT
   for (const row of catalogOnly) mergedRows.set(String(row.ticker), row);
   for (const row of results) mergedRows.set(String(row.ticker), row);
   const funds: JsonRecord[] = [];
-  for (const row of [...mergedRows.values()].sort((a, b) => String(a.ticker).localeCompare(String(b.ticker)))) funds.push(normalizeIndexRow(row, await hasMetaFile(String(row.ticker))));
+  for (const row of Array.from(mergedRows.values()).sort((a, b) => String(a.ticker).localeCompare(String(b.ticker)))) funds.push(normalizeIndexRow(row, await hasMetaFile(String(row.ticker))));
   const counts = { funds: funds.length, holdings: funds.reduce((sum, row) => sum + (numberOrNull(row.holdings) || 0), 0), history: funds.reduce((sum, row) => sum + (numberOrNull(row.history) || 0), 0) };
   // Closed funds keep their published row as it is, marked closed (written even when this run updated nothing).
   // the 52-week range and the swing metrics of every row from its published history pages (shared range-52w and swing blocks),
@@ -2647,9 +2647,9 @@ export async function runUpdate(config: UpdaterConfig, deadlineMs: number = SOFT
   }
 }
 
-if ((import.meta as { main?: boolean }).main) {
+if (require.main === module) {
   if (process.argv.some((arg) => ['-h', '--help', 'help'].includes(arg))) console.log(USAGE.trim());
-  else await main().catch((error) => { console.error(error instanceof Error ? error.stack : String(error)); process.exitCode = 1; });
+  else main().catch((error) => { console.error(error instanceof Error ? error.stack : String(error)); process.exitCode = 1; });
 }
 
 // <holdings-guard> shared block of .claude/tools/etfs/etf-std/holdings-guard.block.ts, applied by apply-holdings-guard.ts: never edit it in one repo

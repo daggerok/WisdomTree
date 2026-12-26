@@ -17,14 +17,14 @@ import {
 // ---------------------------------------------------------------------------
 // Shared setup: clean environment, pinned TZ, restored fetch / exit code / console / api root
 // ---------------------------------------------------------------------------
-const scriptsDir = new URL('.', import.meta.url).pathname;
-const read = (path: string) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
+const scriptsDir = new URL('.', pathToFileURL(__filename).href).pathname;
+const read = (path: string) => readFileSync(new URL(`../${path}`, pathToFileURL(__filename).href), 'utf8');
 const configFile = (): Record<string, string> => JSON.parse(read('scripts/update-data.config.json'));
 const realFetch = globalThis.fetch;
 const realExitCode = process.exitCode;
 const realConsole = { log: console.log, warn: console.warn, error: console.error };
 const realSetTimeout = globalThis.setTimeout;
-const defaultRoot = new URL('../api/wisdomtree/', import.meta.url);
+const defaultRoot = new URL('../api/wisdomtree/', pathToFileURL(__filename).href);
 const savedEnv = { ...process.env };
 const tempDirs: string[] = [];
 const isControlVar = (key: string): boolean =>
@@ -664,9 +664,9 @@ describe('pipeline', () => {
     writeFileSync(new URL('index.json', s.root), JSON.stringify(index));
     setApiRoot(s.root);
     const known = await readKnownRows();
-    expect([...known.keys()].sort()).toEqual(['AAA', 'BBB', 'CCC']);
+    expect(Array.from(known.keys()).sort()).toEqual(['AAA', 'BBB', 'CCC']);
     expect(known.get('AAA')!.name).toBe('Published AAA');
-    await writeIndex([...known.values()]);
+    await writeIndex(Array.from(known.values()));
     expect(s.index().counts.funds).toBe(3);
   });
 });
