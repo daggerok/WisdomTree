@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import {
-  CLOSED_FUNDS, CONTROL_NAMES, HISTORY_RANGE_PATTERN, HOLDINGS_GUARD_RELAX, RETURNS_BASIS_DERIVED, RETURNS_BASIS_OFFICIAL,
+  CLOSED_FUNDS, onValidExchange, takeOffExchange, CONTROL_NAMES, HISTORY_RANGE_PATTERN, HOLDINGS_GUARD_RELAX, RETURNS_BASIS_DERIVED, RETURNS_BASIS_OFFICIAL,
   annualizedToTotal, aumSource, catalogOnlyRow, closedFund, deriveMetrics, dividendYieldBasisFromKind, formatDate, hasConfiguredFilters, holdingsGuard, holdingsWeightCount, inferDistributionFrequency, installSystemCa,
   isCertError, isinFromCusip, looksLikeProductPage, mergeDistributionRecords, mergeOfficialReturns, nportHoldingsSheet, nportIsFresh, nportTickers, numberOrNull, parseAumRange,
   parseCatalogMarkdown, parseChart, parseFundListJson, parseNportFiling, parseOfficialDistributions, parseSecCompanyNames, parseSecFundTickers,
@@ -1148,6 +1148,36 @@ describe('pipeline 8', () => {
 });
 
 // ===========================================================================
+describe('pipeline 9', () => {
+  test('a fund listed off the valid exchanges leaves the feed with every file in a run without TICKERS, a TICKERS run keeps it, it does not come back', async () => {
+    expect(['NYSE Arca', 'NASDAQ - XNAS', 'Cboe BZX', 'NGM', 'PCX', 'BTS'].map(onValidExchange)).toEqual([true, true, true, true, true, true]);
+    expect(['TXSE', 'TEX', 'OTC Markets OTCQB', 'NYSE Texas', 'LSE', '', '—', null].map(onValidExchange)).toEqual([false, false, false, false, false, null, null, null]);
+    const many = Array.from({ length: 5 }, (_, i) => ({ ticker: `F${i}`, exchange: 'TXSE' }));
+    expect(takeOffExchange(many.slice(), many, { full: true })).toEqual([]); // most of the feed at once: a broken source
+    const blank = [{ ticker: 'AAA', exchange: '' }, { ticker: 'NEW', exchange: '' }];
+    expect([takeOffExchange(blank, [], { full: false, known: ['NEW'] }), blank.map((row) => row.ticker)]).toEqual([['NEW'], ['AAA']]);
+    const s = new Scenario(['AAA', 'BBB', 'CCC']);
+    await s.run();
+    const stamps = new URL('tradingview.json', s.root);
+    writeFileSync(stamps, JSON.stringify({ version: 1, tickers: { AAA: '2026-01-01T00:00:00.000Z', BBB: '2026-01-01T00:00:00.000Z' } }));
+    const base = s.handler;
+    s.handler = async (url, init) => {
+      const answer = await base(url, init);
+      return url.includes('/chart/BBB?') ? new Response((await answer.text()).split('"NGM"').join('"TEX"')) : answer;
+    };
+    const tickers = () => s.index().funds.map((row: any) => row.ticker);
+    await s.run({ TICKERS: 'BBB' });
+    expect([tickers(), s.index().funds[1].exchange]).toEqual([['AAA', 'BBB', 'CCC'], 'TEX']);
+    for (const controls of [{}, {}, { TICKERS: 'BBB' }] as Array<Record<string, string>>) {
+      await s.run(controls);
+      expect(tickers()).toEqual(['AAA', 'CCC']);
+      expect(s.files().filter((path) => path.includes('/BBB/'))).toEqual([]);
+      for (const file of ['ranges', 'candles']) expect(Object.keys(JSON.parse(readFileSync(new URL(`${file}.json`, s.root), 'utf8'))[file])).toEqual(['AAA', 'CCC']);
+      expect(Object.keys(JSON.parse(readFileSync(stamps, 'utf8')).tickers)).toEqual(['AAA']);
+    }
+  }, 30_000);
+});
+
 describe('network', () => {
   test('a blocked direct request latches, proxy starts are the configured gap apart and a failing page is retried once', async () => {
     const s = new Scenario();
