@@ -6,14 +6,14 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/alternative/wtip",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/alternative/wtip",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/WTIP",
     "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-042004, report period 2026-08-31)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
-    "distributionsSource": "WisdomTree official product page Recent Distributions table (4 most recent ex-dates; Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown) plus Yahoo Finance dividend events for 12 earlier ex-dates the official table does not cover (ex-date and total amount only)",
+    "distributionsSource": "WisdomTree official product page Recent Distributions table (4 most recent ex-dates; Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown) plus Yahoo Finance dividend events for 13 earlier ex-dates the official table does not cover (ex-date and total amount only)",
     "provider": "WisdomTree U.S. product catalog + official WisdomTree product page + SEC EDGAR Form N-PORT-P + Yahoo Finance public chart API"
   },
   "identifiers": {
@@ -32,21 +32,21 @@
   "nav": {
     "display": "$32.64",
     "value": 32.644,
-    "asOfDate": "Dec 25 2026"
+    "asOfDate": "Dec 24 2026"
   },
   "marketPrice": {
     "display": "$32.70",
-    "value": 32.7046,
+    "value": 32.705,
     "asOfDate": "Dec 24 2026"
   },
   "premiumDiscount": {
-    "display": "-0.09%",
-    "value": -0.09
+    "display": "0.19%",
+    "value": 0.187
   },
   "aum": {
-    "display": "$22.70 M",
-    "value": 22703800,
-    "asOfDate": "Dec 25 2026",
+    "display": "$22.85 M",
+    "value": 22850484,
+    "asOfDate": "Dec 24 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -55,8 +55,8 @@
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 0,
-    "secYield": 5.03,
-    "secYieldText": "5.03%",
+    "secYield": 4.55,
+    "secYieldText": "4.55%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -121,7 +121,7 @@
   "distributions": {
     "frequency": "Monthly",
     "paymentsPerYear": 12,
-    "source": "WisdomTree official product page Recent Distributions table (4 most recent ex-dates; Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown) plus Yahoo Finance dividend events for 12 earlier ex-dates the official table does not cover (ex-date and total amount only)",
+    "source": "WisdomTree official product page Recent Distributions table (4 most recent ex-dates; Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown) plus Yahoo Finance dividend events for 13 earlier ex-dates the official table does not cover (ex-date and total amount only)",
     "headers": [
       "Ex-Date",
       "Record Date",
@@ -255,12 +255,12 @@
       ],
       [
         "09/25/2026",
-        "09/25/2026",
-        "09/29/2026",
-        "0.025",
-        "0",
-        "0",
-        "0",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
         "0.025"
       ],
       [
@@ -292,6 +292,16 @@
         "0",
         "0",
         "0.00313"
+      ],
+      [
+        "12/28/2026",
+        "12/28/2026",
+        "12/30/2026",
+        "0.06517",
+        "0",
+        "0",
+        "0",
+        "0.06517"
       ]
     ]
   },

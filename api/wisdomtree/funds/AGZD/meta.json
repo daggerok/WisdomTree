@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/agzd",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/agzd",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -32,7 +32,7 @@
   "nav": {
     "display": "$22.54",
     "value": 22.537,
-    "asOfDate": "Dec 25 2026"
+    "asOfDate": "Dec 24 2026"
   },
   "marketPrice": {
     "display": "$22.54",
@@ -44,9 +44,9 @@
     "value": 0.013
   },
   "aum": {
-    "display": "$270.53 M",
-    "value": 270528000,
-    "asOfDate": "Dec 25 2026",
+    "display": "$270.45 M",
+    "value": 270446176,
+    "asOfDate": "Dec 24 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {

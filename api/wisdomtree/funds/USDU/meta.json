@@ -6,14 +6,14 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/currency/usdu",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/currency/usdu",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/USDU",
     "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-042014, report period 2026-08-31)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
-    "distributionsSource": "WisdomTree official product page Recent Distributions table (4 most recent ex-dates; Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown) plus Yahoo Finance dividend events for 6 earlier ex-dates the official table does not cover (ex-date and total amount only)",
+    "distributionsSource": "WisdomTree official product page Recent Distributions table (4 most recent ex-dates; Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown) plus Yahoo Finance dividend events for 7 earlier ex-dates the official table does not cover (ex-date and total amount only)",
     "provider": "WisdomTree U.S. product catalog + official WisdomTree product page + SEC EDGAR Form N-PORT-P + Yahoo Finance public chart API"
   },
   "identifiers": {
@@ -31,8 +31,8 @@
   },
   "nav": {
     "display": "$28.25",
-    "value": 28.253,
-    "asOfDate": "Dec 25 2026"
+    "value": 28.254,
+    "asOfDate": "Dec 24 2026"
   },
   "marketPrice": {
     "display": "$28.20",
@@ -40,13 +40,13 @@
     "asOfDate": "Dec 24 2026"
   },
   "premiumDiscount": {
-    "display": "0.01%",
-    "value": 0.01
+    "display": "-0.19%",
+    "value": -0.19
   },
   "aum": {
-    "display": "$392.04 M",
-    "value": 392038100,
-    "asOfDate": "Dec 25 2026",
+    "display": "$391.31 M",
+    "value": 391310944,
+    "asOfDate": "Dec 24 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -121,7 +121,7 @@
   "distributions": {
     "frequency": "Annual",
     "paymentsPerYear": 1,
-    "source": "WisdomTree official product page Recent Distributions table (4 most recent ex-dates; Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown) plus Yahoo Finance dividend events for 6 earlier ex-dates the official table does not cover (ex-date and total amount only)",
+    "source": "WisdomTree official product page Recent Distributions table (4 most recent ex-dates; Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown) plus Yahoo Finance dividend events for 7 earlier ex-dates the official table does not cover (ex-date and total amount only)",
     "headers": [
       "Ex-Date",
       "Record Date",
@@ -195,13 +195,13 @@
       ],
       [
         "12/23/2022",
-        "12/27/2022",
-        "12/29/2022",
-        "0.27535",
-        "0",
-        "0",
-        "0",
-        "0.27535"
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "0.275"
       ],
       [
         "12/22/2023",
@@ -232,6 +232,16 @@
         "0",
         "0",
         "0.98852"
+      ],
+      [
+        "12/28/2026",
+        "12/28/2026",
+        "12/30/2026",
+        "0.79027",
+        "0",
+        "0",
+        "0",
+        "0.79027"
       ]
     ]
   },

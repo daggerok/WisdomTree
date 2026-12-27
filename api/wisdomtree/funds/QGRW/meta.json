@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/qgrw",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/qgrw",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -32,7 +32,7 @@
   "nav": {
     "display": "$65.14",
     "value": 65.143,
-    "asOfDate": "Dec 25 2026"
+    "asOfDate": "Dec 24 2026"
   },
   "marketPrice": {
     "display": "$65.16",
@@ -40,13 +40,13 @@
     "asOfDate": "Dec 24 2026"
   },
   "premiumDiscount": {
-    "display": "0.00%",
-    "value": 0
+    "display": "0.03%",
+    "value": 0.026
   },
   "aum": {
-    "display": "$3,331.46 M",
-    "value": 3331462000,
-    "asOfDate": "Dec 25 2026",
+    "display": "$3.35 B",
+    "value": 3353226496,
+    "asOfDate": "Dec 24 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -158,16 +158,6 @@
     ],
     "rows": [
       [
-        "12/23/2022",
-        "12/27/2022",
-        "12/29/2022",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-      ],
-      [
         "12/22/2023",
         "12/26/2023",
         "12/28/2023",
@@ -196,6 +186,16 @@
         "0",
         "0",
         "0.05"
+      ],
+      [
+        "12/28/2026",
+        "12/28/2026",
+        "12/30/2026",
+        "0.07158",
+        "0",
+        "0",
+        "0",
+        "0.07158"
       ]
     ]
   },

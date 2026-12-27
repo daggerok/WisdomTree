@@ -6,14 +6,14 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/capital-efficient/cpmn",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/capital-efficient/cpmn",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "N/A",
     "holdingsDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/CPMN",
     "holdingsSource": "TradingView",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
-    "distributionsSource": "not available",
+    "distributionsSource": "WisdomTree official product page Recent Distributions table (Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown)",
     "provider": "WisdomTree U.S. product catalog + official WisdomTree product page + SEC EDGAR Form N-PORT-P + Yahoo Finance public chart API"
   },
   "identifiers": {
@@ -31,22 +31,22 @@
   },
   "nav": {
     "display": "$37.62",
-    "value": 37.6204,
-    "asOfDate": "Dec 25 2026"
+    "value": 37.62,
+    "asOfDate": "Dec 24 2026"
   },
   "marketPrice": {
     "display": "$37.69",
-    "value": 37.6895,
+    "value": 37.69,
     "asOfDate": "Dec 24 2026"
   },
   "premiumDiscount": {
-    "display": "0.73%",
-    "value": 0.73
+    "display": "0.18%",
+    "value": 0.183
   },
   "aum": {
-    "display": "$1.86 M",
-    "value": 1862125,
-    "asOfDate": "Dec 25 2026",
+    "display": "$1.88 M",
+    "value": 1881020,
+    "asOfDate": "Dec 24 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -119,9 +119,9 @@
     }
   },
   "distributions": {
-    "frequency": "—",
+    "frequency": "Unknown",
     "paymentsPerYear": null,
-    "source": "not available",
+    "source": "WisdomTree official product page Recent Distributions table (Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown)",
     "headers": [
       "Ex-Date",
       "Record Date",
@@ -132,7 +132,18 @@
       "Return of Capital",
       "Total Distribution"
     ],
-    "rows": []
+    "rows": [
+      [
+        "12/28/2026",
+        "12/28/2026",
+        "12/30/2026",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ]
   },
   "holdings": {
     "pages": [

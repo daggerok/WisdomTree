@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/ddls",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/ddls",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -31,12 +31,12 @@
   },
   "nav": {
     "display": "$45.08",
-    "value": 45.077,
-    "asOfDate": "Dec 25 2026"
+    "value": 45.078,
+    "asOfDate": "Dec 24 2026"
   },
   "marketPrice": {
     "display": "$45.37",
-    "value": 45.3699,
+    "value": 45.37,
     "asOfDate": "Dec 24 2026"
   },
   "premiumDiscount": {
@@ -44,9 +44,9 @@
     "value": 0.645
   },
   "aum": {
-    "display": "$407.84 M",
-    "value": 407843800,
-    "asOfDate": "Dec 25 2026",
+    "display": "$410.20 M",
+    "value": 410204928,
+    "asOfDate": "Dec 24 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {

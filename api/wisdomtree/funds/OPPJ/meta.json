@@ -6,14 +6,14 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/oppj",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/oppj",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/OPPJ",
     "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-048687, report period 2026-09-30)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
-    "distributionsSource": "WisdomTree official product page Recent Distributions table (4 most recent ex-dates; Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown) plus Yahoo Finance dividend events for 30 earlier ex-dates the official table does not cover (ex-date and total amount only)",
+    "distributionsSource": "WisdomTree official product page Recent Distributions table (4 most recent ex-dates; Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown) plus Yahoo Finance dividend events for 31 earlier ex-dates the official table does not cover (ex-date and total amount only)",
     "provider": "WisdomTree U.S. product catalog + official WisdomTree product page + SEC EDGAR Form N-PORT-P + Yahoo Finance public chart API"
   },
   "identifiers": {
@@ -32,21 +32,21 @@
   "nav": {
     "display": "$54.81",
     "value": 54.809,
-    "asOfDate": "Dec 25 2026"
+    "asOfDate": "Dec 24 2026"
   },
   "marketPrice": {
-    "display": "$54.99",
-    "value": 54.99,
+    "display": "$54.88",
+    "value": 54.88,
     "asOfDate": "Dec 24 2026"
   },
   "premiumDiscount": {
-    "display": "0.67%",
-    "value": 0.67
+    "display": "0.13%",
+    "value": 0.13
   },
   "aum": {
-    "display": "$289.27 M",
-    "value": 289274000,
-    "asOfDate": "Dec 25 2026",
+    "display": "$290.49 M",
+    "value": 290485952,
+    "asOfDate": "Dec 24 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -55,8 +55,8 @@
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 0,
-    "secYield": 1.99,
-    "secYieldText": "1.99%",
+    "secYield": 1.93,
+    "secYieldText": "1.93%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -145,7 +145,7 @@
   "distributions": {
     "frequency": "Quarterly",
     "paymentsPerYear": 4,
-    "source": "WisdomTree official product page Recent Distributions table (4 most recent ex-dates; Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown) plus Yahoo Finance dividend events for 30 earlier ex-dates the official table does not cover (ex-date and total amount only)",
+    "source": "WisdomTree official product page Recent Distributions table (4 most recent ex-dates; Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown) plus Yahoo Finance dividend events for 31 earlier ex-dates the official table does not cover (ex-date and total amount only)",
     "headers": [
       "Ex-Date",
       "Record Date",
@@ -459,13 +459,13 @@
       ],
       [
         "12/26/2025",
-        "12/26/2025",
-        "12/30/2025",
-        "0.23981",
-        "0",
-        "0",
-        "0",
-        "0.23981"
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "0.24"
       ],
       [
         "03/26/2026",
@@ -496,6 +496,16 @@
         "0",
         "0",
         "0"
+      ],
+      [
+        "12/28/2026",
+        "12/28/2026",
+        "12/30/2026",
+        "0.45684",
+        "0",
+        "0",
+        "0",
+        "0.45684"
       ]
     ]
   },

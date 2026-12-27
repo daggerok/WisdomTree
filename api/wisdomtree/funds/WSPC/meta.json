@@ -6,14 +6,14 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/megatrends/wspc",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/megatrends/wspc",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/WSPC",
     "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-048624, report period 2026-09-30)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
-    "distributionsSource": "not available",
+    "distributionsSource": "WisdomTree official product page Recent Distributions table (Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown)",
     "provider": "WisdomTree U.S. product catalog + official WisdomTree product page + SEC EDGAR Form N-PORT-P + Yahoo Finance public chart API"
   },
   "identifiers": {
@@ -31,8 +31,8 @@
   },
   "nav": {
     "display": "$25.41",
-    "value": 25.4132,
-    "asOfDate": "Dec 25 2026"
+    "value": 25.413,
+    "asOfDate": "Dec 24 2026"
   },
   "marketPrice": {
     "display": "$25.46",
@@ -40,13 +40,13 @@
     "asOfDate": "Dec 24 2026"
   },
   "premiumDiscount": {
-    "display": "0.29%",
-    "value": 0.29
+    "display": "0.18%",
+    "value": 0.176
   },
   "aum": {
     "display": "$1.27 M",
-    "value": 1273465,
-    "asOfDate": "Dec 25 2026",
+    "value": 1270660,
+    "asOfDate": "Dec 24 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -119,14 +119,31 @@
     }
   },
   "distributions": {
-    "frequency": "—",
+    "frequency": "Unknown",
     "paymentsPerYear": null,
-    "source": "not available",
+    "source": "WisdomTree official product page Recent Distributions table (Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown)",
     "headers": [
       "Ex-Date",
-      "Amount"
+      "Record Date",
+      "Payable Date",
+      "Ordinary Income",
+      "Short-Term Capital Gains",
+      "Long-Term Capital Gains",
+      "Return of Capital",
+      "Total Distribution"
     ],
-    "rows": []
+    "rows": [
+      [
+        "12/28/2026",
+        "12/28/2026",
+        "12/30/2026",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ]
   },
   "holdings": {
     "pages": [

@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/wdef",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/wdef",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -32,7 +32,7 @@
   "nav": {
     "display": "$30.55",
     "value": 30.551,
-    "asOfDate": "Dec 25 2026"
+    "asOfDate": "Dec 24 2026"
   },
   "marketPrice": {
     "display": "$30.91",
@@ -40,13 +40,13 @@
     "asOfDate": "Dec 24 2026"
   },
   "premiumDiscount": {
-    "display": "0.09%",
-    "value": 0.09
+    "display": "1.16%",
+    "value": 1.161
   },
   "aum": {
-    "display": "$79.81 M",
-    "value": 79807875,
-    "asOfDate": "Dec 25 2026",
+    "display": "$80.20 M",
+    "value": 80196768,
+    "asOfDate": "Dec 24 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -55,8 +55,8 @@
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 0.07,
-    "secYield": 0.6,
-    "secYieldText": "0.60%",
+    "secYield": 0.55,
+    "secYieldText": "0.55%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -143,8 +143,8 @@
     }
   },
   "distributions": {
-    "frequency": "Unknown",
-    "paymentsPerYear": null,
+    "frequency": "Annual",
+    "paymentsPerYear": 1,
     "source": "WisdomTree official product page Recent Distributions table (Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown)",
     "headers": [
       "Ex-Date",
@@ -166,6 +166,16 @@
         "0",
         "0",
         "0.02099"
+      ],
+      [
+        "12/28/2026",
+        "12/28/2026",
+        "12/30/2026",
+        "0.49634",
+        "0",
+        "0",
+        "0",
+        "0.49634"
       ]
     ]
   },

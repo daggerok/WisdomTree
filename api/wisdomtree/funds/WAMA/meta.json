@@ -1,12 +1,12 @@
 {
   "ticker": "WAMA",
-  "name": "WisdomTree US Adaptive Moving Average Fund",
+  "name": "WisdomTree U.S. Adaptive Moving Average Fund",
   "category": "Domestic Equity",
   "categoryPath": "Domestic Equity / Large Cap Core",
   "source": {
     "fundPage": "https://wisdomtree.com/us/products/equity/wama",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/wama",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -31,22 +31,22 @@
   },
   "nav": {
     "display": "$24.32",
-    "value": 24.3154,
-    "asOfDate": "Dec 25 2026"
+    "value": 24.315,
+    "asOfDate": "Dec 24 2026"
   },
   "marketPrice": {
     "display": "$24.32",
-    "value": 24.3151,
+    "value": 24.315,
     "asOfDate": "Dec 24 2026"
   },
   "premiumDiscount": {
-    "display": "0.00%",
-    "value": 0
+    "display": "-0.00%",
+    "value": -0.001
   },
   "aum": {
-    "display": "$185.69 M",
-    "value": 185685260.8164,
-    "asOfDate": "Dec 25 2026",
+    "display": "$185.77 M",
+    "value": 185769696,
+    "asOfDate": "Dec 24 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -162,6 +162,16 @@
         "0.65063",
         "0",
         "1.01816"
+      ],
+      [
+        "12/28/2026",
+        "12/28/2026",
+        "12/30/2026",
+        "0.13433",
+        "0",
+        "0",
+        "0",
+        "0.13433"
       ]
     ]
   },
