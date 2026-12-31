@@ -30,23 +30,23 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$50.76",
-    "value": 50.7628,
-    "asOfDate": "Dec 25 2026"
+    "display": "$50.54",
+    "value": 50.541,
+    "asOfDate": "Dec 30 2026"
   },
   "marketPrice": {
-    "display": "$50.71",
-    "value": 50.7092,
-    "asOfDate": "Dec 24 2026"
+    "display": "$50.50",
+    "value": 50.501,
+    "asOfDate": "Dec 30 2026"
   },
   "premiumDiscount": {
-    "display": "-0.01%",
-    "value": -0.011
+    "display": "-0.08%",
+    "value": -0.079
   },
   "aum": {
     "display": "$1.52 M",
-    "value": 1522884,
-    "asOfDate": "Dec 24 2026",
+    "value": 1516219.75,
+    "asOfDate": "Dec 30 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
@@ -140,8 +140,8 @@
     ],
     "pageSize": 250,
     "totalRows": 10,
-    "asOfDate": "2026-12-23",
-    "asOf": "Dec 23 2026",
+    "asOfDate": "2026-12-30",
+    "asOf": "Dec 30 2026",
     "source": "WisdomTree product page top holdings (issuer fallback; full N-PORT filing unavailable)"
   },
   "history": {

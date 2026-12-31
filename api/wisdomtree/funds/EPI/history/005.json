@@ -2,7 +2,7 @@
   "ticker": "EPI",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4739,
+  "totalRows": 4743,
   "headers": [
     "Date",
     "Close",
@@ -4443,6 +4443,30 @@
       "Close": "43.279998779296875",
       "Adj Close": "43.28",
       "Volume": "359600"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "42.970001220703125",
+      "Adj Close": "42.97",
+      "Volume": "801700"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "42.72999954223633",
+      "Adj Close": "42.73",
+      "Volume": "562300"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "42.279998779296875",
+      "Adj Close": "42.28",
+      "Volume": "690700"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "42.33000183105469",
+      "Adj Close": "42.33",
+      "Volume": "401596"
     }
   ]
 }

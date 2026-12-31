@@ -2,7 +2,7 @@
   "ticker": "QGRW",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1005,
+  "totalRows": 1009,
   "headers": [
     "Date",
     "Close",
@@ -13,32 +13,56 @@
     {
       "Date": "Dec 18 2026",
       "Close": "64.22000122070312",
-      "Adj Close": "64.22",
+      "Adj Close": "64.15",
       "Volume": "423400"
     },
     {
       "Date": "Dec 21 2026",
       "Close": "64.69999694824219",
-      "Adj Close": "64.7",
+      "Adj Close": "64.63",
       "Volume": "438200"
     },
     {
       "Date": "Dec 22 2026",
       "Close": "63.849998474121094",
-      "Adj Close": "63.85",
+      "Adj Close": "63.78",
       "Volume": "324500"
     },
     {
       "Date": "Dec 23 2026",
       "Close": "64.72000122070312",
-      "Adj Close": "64.72",
+      "Adj Close": "64.65",
       "Volume": "322600"
     },
     {
       "Date": "Dec 24 2026",
       "Close": "65.16000366210938",
-      "Adj Close": "65.16",
+      "Adj Close": "65.09",
       "Volume": "164300"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "64.87000274658203",
+      "Adj Close": "64.87",
+      "Volume": "218200"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "64.37000274658203",
+      "Adj Close": "64.37",
+      "Volume": "228900"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "63.83000183105469",
+      "Adj Close": "63.83",
+      "Volume": "544100"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "62.9900016784668",
+      "Adj Close": "62.99",
+      "Volume": "232022"
     }
   ]
 }

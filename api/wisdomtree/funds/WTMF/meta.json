@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/alternative/wtmf",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/alternative/wtmf",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,31 +30,31 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$38.05",
-    "value": 38.049,
-    "asOfDate": "Dec 24 2026"
+    "display": "$38.10",
+    "value": 38.098,
+    "asOfDate": "Dec 29 2026"
   },
   "marketPrice": {
-    "display": "$38.22",
-    "value": 38.223,
-    "asOfDate": "Dec 24 2026"
+    "display": "$38.08",
+    "value": 38.08,
+    "asOfDate": "Dec 29 2026"
   },
   "premiumDiscount": {
-    "display": "0.46%",
-    "value": 0.456
+    "display": "-0.05%",
+    "value": -0.047
   },
   "aum": {
-    "display": "$258.73 M",
-    "value": 258732208,
-    "asOfDate": "Dec 24 2026",
+    "display": "$260.16 M",
+    "value": 260162624,
+    "asOfDate": "Dec 30 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 8.25,
-    "dividendYieldText": "8.25%",
+    "dividendYield": 8.17,
+    "dividendYieldText": "8.17%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 0,
+    "distributionRate": 0.84,
     "secYield": 2.51,
     "secYieldText": "2.51%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
@@ -314,8 +314,8 @@
       "history/005.json"
     ],
     "pageSize": 1000,
-    "totalRows": 4017,
-    "asOf": "Dec 24 2026",
+    "totalRows": 4021,
+    "asOf": "Dec 31 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

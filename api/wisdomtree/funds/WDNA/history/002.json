@@ -2,7 +2,7 @@
   "ticker": "WDNA",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1398,
+  "totalRows": 1402,
   "headers": [
     "Date",
     "Close",
@@ -2397,6 +2397,30 @@
       "Close": "22.469999313354492",
       "Adj Close": "22.47",
       "Volume": "500"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "22.150999069213867",
+      "Adj Close": "22.15",
+      "Volume": "1500"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "22.142000198364258",
+      "Adj Close": "22.14",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "21.92799949645996",
+      "Adj Close": "21.93",
+      "Volume": "700"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "21.77280044555664",
+      "Adj Close": "21.77",
+      "Volume": "1429"
     }
   ]
 }

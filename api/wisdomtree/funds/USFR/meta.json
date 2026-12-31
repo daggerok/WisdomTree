@@ -13,7 +13,7 @@
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/USFR",
     "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-042013, report period 2026-08-31)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
-    "distributionsSource": "WisdomTree official product page Recent Distributions table (4 most recent ex-dates; Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown) plus Yahoo Finance dividend events for 114 earlier ex-dates the official table does not cover (ex-date and total amount only)",
+    "distributionsSource": "WisdomTree official product page Recent Distributions table (4 most recent ex-dates; Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown) plus Yahoo Finance dividend events for 115 earlier ex-dates the official table does not cover (ex-date and total amount only)",
     "provider": "WisdomTree U.S. product catalog + official WisdomTree product page + SEC EDGAR Form N-PORT-P + Yahoo Finance public chart API"
   },
   "identifiers": {
@@ -30,33 +30,33 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$50.50",
-    "value": 50.498,
-    "asOfDate": "Dec 25 2026"
+    "display": "$50.35",
+    "value": 50.352,
+    "asOfDate": "Dec 29 2026"
   },
   "marketPrice": {
-    "display": "$50.50",
-    "value": 50.5,
-    "asOfDate": "Dec 24 2026"
+    "display": "$50.35",
+    "value": 50.35,
+    "asOfDate": "Dec 29 2026"
   },
   "premiumDiscount": {
-    "display": "-0.03%",
-    "value": -0.03
+    "display": "-0.00%",
+    "value": -0.004
   },
   "aum": {
-    "display": "$23.41 B",
-    "value": 23406387200,
-    "asOfDate": "Dec 24 2026",
+    "display": "$23.48 B",
+    "value": 23477592064,
+    "asOfDate": "Dec 30 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 3.72,
-    "dividendYieldText": "3.72%",
+    "dividendYield": 3.77,
+    "dividendYieldText": "3.77%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 0,
-    "secYield": 4.15,
-    "secYieldText": "4.15%",
+    "distributionRate": 4.17,
+    "secYield": 4.19,
+    "secYieldText": "4.19%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -145,7 +145,7 @@
   "distributions": {
     "frequency": "Monthly",
     "paymentsPerYear": 12,
-    "source": "WisdomTree official product page Recent Distributions table (4 most recent ex-dates; Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown) plus Yahoo Finance dividend events for 114 earlier ex-dates the official table does not cover (ex-date and total amount only)",
+    "source": "WisdomTree official product page Recent Distributions table (4 most recent ex-dates; Ex-Date, Record Date, Payable Date and full Ordinary Income/Short-Term/Long-Term Capital Gains/Return of Capital breakdown) plus Yahoo Finance dividend events for 115 earlier ex-dates the official table does not cover (ex-date and total amount only)",
     "headers": [
       "Ex-Date",
       "Record Date",
@@ -1299,13 +1299,13 @@
       ],
       [
         "09/25/2026",
-        "09/25/2026",
-        "09/29/2026",
-        "0.15824",
-        "0",
-        "0",
-        "0",
-        "0.15824"
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "0.158"
       ],
       [
         "10/27/2026",
@@ -1336,6 +1336,16 @@
         "0.00132",
         "0",
         "0.02406"
+      ],
+      [
+        "12/28/2026",
+        "12/28/2026",
+        "12/30/2026",
+        "0.1751",
+        "0",
+        "0",
+        "0",
+        "0.1751"
       ]
     ]
   },
@@ -1357,8 +1367,8 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3243,
-    "asOf": "Dec 24 2026",
+    "totalRows": 3247,
+    "asOf": "Dec 31 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

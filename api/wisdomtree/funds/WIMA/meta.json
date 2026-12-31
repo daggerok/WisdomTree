@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://wisdomtree.com/us/products/equity/wima",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/wima",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,14 +44,14 @@
     "value": 0.332
   },
   "aum": {
-    "display": "$127.53 M",
-    "value": 127527320,
-    "asOfDate": "Dec 24 2026",
+    "display": "$127.00 M",
+    "value": 126999136,
+    "asOfDate": "Dec 30 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 1.75,
-    "dividendYieldText": "1.75%",
+    "dividendYield": 2.2,
+    "dividendYieldText": "2.20%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
     "distributionRate": 2.84,
@@ -181,8 +181,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 200,
-    "asOf": "Dec 24 2026",
+    "totalRows": 204,
+    "asOf": "Dec 31 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

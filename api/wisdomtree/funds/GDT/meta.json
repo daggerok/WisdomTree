@@ -30,33 +30,33 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$29.45",
-    "value": 29.4472,
-    "asOfDate": "Dec 25 2026"
+    "display": "$28.54",
+    "value": 28.538,
+    "asOfDate": "Dec 30 2026"
   },
   "marketPrice": {
-    "display": "$29.45",
-    "value": 29.455,
-    "asOfDate": "Dec 24 2026"
+    "display": "$28.54",
+    "value": 28.537,
+    "asOfDate": "Dec 30 2026"
   },
   "premiumDiscount": {
-    "display": "0.53%",
-    "value": 0.53
+    "display": "-0.00%",
+    "value": -0.003
   },
   "aum": {
-    "display": "$9.57 M",
-    "value": 9570337,
-    "asOfDate": "Dec 24 2026",
+    "display": "$9.99 M",
+    "value": 9988152,
+    "asOfDate": "Dec 30 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 5.25,
-    "dividendYieldText": "5.25%",
+    "dividendYield": 5.59,
+    "dividendYieldText": "5.59%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
-    "distributionRate": 8.82,
-    "secYield": 5.68,
-    "secYieldText": "5.68%",
+    "distributionRate": 2.98,
+    "secYield": 4.78,
+    "secYieldText": "4.78%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -184,16 +184,6 @@
         "0.245"
       ],
       [
-        "08/26/2026",
-        "08/26/2026",
-        "08/28/2026",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-      ],
-      [
         "09/25/2026",
         "09/25/2026",
         "09/29/2026",
@@ -222,6 +212,16 @@
         "0",
         "0",
         "0.215"
+      ],
+      [
+        "12/28/2026",
+        "12/28/2026",
+        "12/30/2026",
+        "0.07151",
+        "0",
+        "0",
+        "0",
+        "0.07151"
       ]
     ]
   },
@@ -240,8 +240,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 234,
-    "asOf": "Dec 24 2026",
+    "totalRows": 238,
+    "asOf": "Dec 31 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

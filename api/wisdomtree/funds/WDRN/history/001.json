@@ -2,7 +2,7 @@
   "ticker": "WDRN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 156,
+  "totalRows": 160,
   "headers": [
     "Date",
     "Close",
@@ -945,6 +945,30 @@
       "Close": "22.979999542236328",
       "Adj Close": "22.98",
       "Volume": "6800"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "22.860000610351562",
+      "Adj Close": "22.86",
+      "Volume": "98400"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "22.780000686645508",
+      "Adj Close": "22.78",
+      "Volume": "3900"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "22.540000915527344",
+      "Adj Close": "22.54",
+      "Volume": "16900"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "22.280000686645508",
+      "Adj Close": "22.28",
+      "Volume": "3731"
     }
   ]
 }

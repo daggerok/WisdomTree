@@ -13,7 +13,7 @@
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/WDRN",
     "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-048629, report period 2026-09-30)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
-    "distributionsSource": "not available",
+    "distributionsSource": "Yahoo Finance dividend events (ex-date and total amount only; the official WisdomTree Recent Distributions table was unavailable for this fund or the product-page fetch failed)",
     "provider": "WisdomTree U.S. product catalog + official WisdomTree product page + SEC EDGAR Form N-PORT-P + Yahoo Finance public chart API"
   },
   "identifiers": {
@@ -44,16 +44,16 @@
     "value": 0.27
   },
   "aum": {
-    "display": "$16.04 M",
-    "value": 16042412,
-    "asOfDate": "Dec 24 2026",
+    "display": "$15.83 M",
+    "value": 15828392,
+    "asOfDate": "Dec 30 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": null,
-    "dividendYieldText": "—",
-    "dividendYieldBasis": null,
-    "dividendYieldKind": "indicated (latest distribution x inferred frequency / market price)",
+    "dividendYield": 0.02,
+    "dividendYieldText": "0.02%",
+    "dividendYieldBasis": "official-trailing-12m",
+    "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 0,
     "secYield": 0.3,
     "secYieldText": "0.30%",
@@ -119,14 +119,31 @@
     }
   },
   "distributions": {
-    "frequency": "—",
+    "frequency": "Unknown",
     "paymentsPerYear": null,
-    "source": "not available",
+    "source": "Yahoo Finance dividend events (ex-date and total amount only; the official WisdomTree Recent Distributions table was unavailable for this fund or the product-page fetch failed)",
     "headers": [
       "Ex-Date",
-      "Amount"
+      "Record Date",
+      "Payable Date",
+      "Ordinary Income",
+      "Short-Term Capital Gains",
+      "Long-Term Capital Gains",
+      "Return of Capital",
+      "Total Distribution"
     ],
-    "rows": []
+    "rows": [
+      [
+        "12/28/2026",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "0.003"
+      ]
+    ]
   },
   "holdings": {
     "pages": [
@@ -143,8 +160,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 156,
-    "asOf": "Dec 24 2026",
+    "totalRows": 160,
+    "asOf": "Dec 31 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

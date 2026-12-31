@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/fixed-income/qig",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/fixed-income/qig",
-    "productPageStatus": "fetched through the read-only rendering proxy",
+    "productPageStatus": "unavailable this run; official values retained from the previous run",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -44,14 +44,14 @@
     "value": 0.291
   },
   "aum": {
-    "display": "$17.05 M",
-    "value": 17051394,
-    "asOfDate": "Dec 24 2026",
+    "display": "$16.95 M",
+    "value": 16953244,
+    "asOfDate": "Dec 30 2026",
     "source": "WisdomTree product table Assets Under Mgmt $(000)"
   },
   "yields": {
-    "dividendYield": 5.12,
-    "dividendYieldText": "5.12%",
+    "dividendYield": 5.17,
+    "dividendYieldText": "5.17%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
     "distributionRate": 5.07,
@@ -1488,8 +1488,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2682,
-    "asOf": "Dec 24 2026",
+    "totalRows": 2686,
+    "asOf": "Dec 31 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

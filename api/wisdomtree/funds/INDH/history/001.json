@@ -2,7 +2,7 @@
   "ticker": "INDH",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 660,
+  "totalRows": 664,
   "headers": [
     "Date",
     "Close",
@@ -3969,6 +3969,30 @@
       "Close": "38.529998779296875",
       "Adj Close": "38.53",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "38.63199996948242",
+      "Adj Close": "38.63",
+      "Volume": "5800"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "38.5260009765625",
+      "Adj Close": "38.53",
+      "Volume": "5900"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "38.22700119018555",
+      "Adj Close": "38.23",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "38.07170104980469",
+      "Adj Close": "38.07",
+      "Volume": "1929"
     }
   ]
 }
