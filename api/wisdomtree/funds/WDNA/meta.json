@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/megatrends/wdna",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/megatrends/wdna",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$22.08",
-    "value": 22.079,
-    "asOfDate": "Dec 30 2026"
+    "display": "$21.94",
+    "value": 21.941,
+    "asOfDate": "Dec 31 2026"
   },
   "marketPrice": {
-    "display": "$21.93",
-    "value": 21.928,
-    "asOfDate": "Dec 30 2026"
+    "display": "$21.80",
+    "value": 21.8,
+    "asOfDate": "Dec 31 2026"
   },
   "premiumDiscount": {
-    "display": "-0.69%",
-    "value": -0.689
+    "display": "-0.65%",
+    "value": -0.647
   },
   "aum": {
     "display": "$5.08 M",

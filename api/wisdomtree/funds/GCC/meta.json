@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/alternative/gcc",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/alternative/gcc",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$17.19",
-    "value": 17.194,
-    "asOfDate": "Dec 24 2026"
+    "display": "$16.95",
+    "value": 16.948,
+    "asOfDate": "Dec 31 2026"
   },
   "marketPrice": {
-    "display": "$17.16",
-    "value": 17.16,
-    "asOfDate": "Dec 24 2026"
+    "display": "$16.91",
+    "value": 16.91,
+    "asOfDate": "Dec 31 2026"
   },
   "premiumDiscount": {
-    "display": "-0.20%",
-    "value": -0.196
+    "display": "-0.23%",
+    "value": -0.227
   },
   "aum": {
     "display": "$174.03 M",
@@ -54,9 +54,9 @@
     "dividendYieldText": "40.40%",
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "trailing 12-month, published by WisdomTree catalog (a published 0.00% is kept as published)",
-    "distributionRate": 37.57,
-    "secYield": 2.66,
-    "secYieldText": "2.66%",
+    "distributionRate": 1.29,
+    "secYield": 2.76,
+    "secYieldText": "2.76%",
     "secYieldKind": "30-day SEC yield published on the official WisdomTree product page"
   },
   "returns": {
@@ -75,8 +75,8 @@
       "yr3Text": "14.25%",
       "yr5": 10.4,
       "yr5Text": "10.40%",
-      "yr10": 6.29,
-      "yr10Text": "6.29%",
+      "yr10": 6.13,
+      "yr10Text": "6.13%",
       "sinceInception": 11.52,
       "sinceInceptionText": "11.52%",
       "navReturns": {

@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/capital-efficient/cpmn",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/capital-efficient/cpmn",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "N/A",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$37.62",
-    "value": 37.62,
-    "asOfDate": "Dec 24 2026"
+    "display": "$42.01",
+    "value": 42.01,
+    "asOfDate": "Dec 31 2026"
   },
   "marketPrice": {
-    "display": "$37.69",
-    "value": 37.69,
-    "asOfDate": "Dec 24 2026"
+    "display": "$42.21",
+    "value": 42.214,
+    "asOfDate": "Dec 31 2026"
   },
   "premiumDiscount": {
-    "display": "0.18%",
-    "value": 0.183
+    "display": "0.48%",
+    "value": 0.485
   },
   "aum": {
     "display": "$1.83 M",

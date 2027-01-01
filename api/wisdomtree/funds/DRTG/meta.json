@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/alternative/drtg",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/alternative/drtg",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "N/A",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$48.51",
-    "value": 48.506,
-    "asOfDate": "Dec 29 2026"
+    "display": "$48.70",
+    "value": 48.703,
+    "asOfDate": "Dec 31 2026"
   },
   "marketPrice": {
-    "display": "$48.55",
-    "value": 48.554,
-    "asOfDate": "Dec 29 2026"
+    "display": "$48.59",
+    "value": 48.585,
+    "asOfDate": "Dec 31 2026"
   },
   "premiumDiscount": {
-    "display": "0.10%",
-    "value": 0.099
+    "display": "-0.24%",
+    "value": -0.243
   },
   "aum": {
     "display": "$1.93 M",
