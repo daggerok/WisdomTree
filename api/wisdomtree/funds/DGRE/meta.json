@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://www.wisdomtree.com/us/products/equity/dgre",
     "officialProductPage": "https://r.jina.ai/http://www.wisdomtree.com/us/products/equity/dgre",
-    "productPageStatus": "unavailable this run; official values retained from the previous run",
+    "productPageStatus": "fetched through the read-only rendering proxy",
     "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": null,
     "pricesDownload": null,
@@ -30,18 +30,18 @@
     "basis": "value is the net expense ratio (after waivers); grossValue is the gross expense ratio"
   },
   "nav": {
-    "display": "$34.77",
-    "value": 34.769,
-    "asOfDate": "Dec 30 2026"
+    "display": "$34.89",
+    "value": 34.886,
+    "asOfDate": "Dec 31 2026"
   },
   "marketPrice": {
-    "display": "$34.66",
-    "value": 34.655,
-    "asOfDate": "Dec 30 2026"
+    "display": "$35.86",
+    "value": 35.86,
+    "asOfDate": "Dec 31 2026"
   },
   "premiumDiscount": {
-    "display": "-0.33%",
-    "value": -0.328
+    "display": "2.72%",
+    "value": 2.716
   },
   "aum": {
     "display": "$135.60 M",
